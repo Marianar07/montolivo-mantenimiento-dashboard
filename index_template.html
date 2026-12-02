@@ -296,6 +296,23 @@ button.sev-row.sev-row-alerta:hover{border-color:var(--bad);background:var(--bad
 .kpi-card{position:relative;}
 .kpi-corner{position:absolute;top:14px;right:16px;text-align:right;line-height:1.2;display:flex;flex-direction:column;align-items:flex-end;}
 .kpi-corner b{font-size:15px;color:var(--ink);}
+.kpi-tab{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--maroon);background:#fff;color:var(--maroon);border-radius:12px;padding:3px 10px;font-size:11px;font-weight:700;cursor:pointer;font-family:inherit;}
+.kpi-tab:hover{background:var(--maroon);color:#fff;}
+.cg-panel{display:flex;flex-direction:column;gap:10px;margin-bottom:12px;padding:12px;border:1px solid var(--border);border-radius:8px;background:var(--cream);}
+.cg-panel input[type=date]{border:1px solid var(--border);border-radius:6px;padding:4px 8px;font-size:12px;font-family:inherit;}
+.cg-tot{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 12px;}
+.cg-tot div{flex:1 1 150px;border:1px solid var(--border);border-radius:8px;padding:8px 12px;background:#fff;}
+.cg-tot span{display:block;font-size:11px;color:var(--ink-3);font-weight:700;text-transform:uppercase;letter-spacing:.03em;}
+.cg-tot b{font-size:16px;color:var(--ink);}
+.cg-tot .sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px;}
+.costo-graf .chart-axis{width:50px;height:240px;}
+.costo-graf .chart-plot, .costo-graf .chartbox{height:240px;}
+.costo-graf .chartbox, .costo-graf .chart-xlabels{gap:10px;}
+.costo-graf .chart-xlabels{margin-left:58px;}
+.costo-graf .chartcol, .costo-graf .chart-xlabels .lbl{flex:1 1 0;min-width:0;}
+.costo-graf .bar-seg{width:80%;max-width:60px;}
+.costo-graf .chartbars.stacked .bar-in{font-size:9.5px;}
+.costo-graf .chart-axis-tick{white-space:nowrap;}
 .kpi-card.has-corner .kpi-label{padding-right:100px;}
 .kpi-corner span{font-size:10.5px;color:var(--ink-3);}
 .estado-chips{display:flex;flex-wrap:wrap;gap:6px 12px;margin:2px 0 8px;font-size:12px;color:var(--ink-2);}
@@ -848,24 +865,27 @@ function niceAxis(max, targetTicks){
 function groupedBarChart(categories, series, colors, opts){
   opts = opts || {};
   const labelFn = opts.labelFn || (c=>c);
-  const PLOT_H = 170;
+  const fv = opts.fmt || (v=>v);          // formato de valores (p. ej. dinero)
+  const ft = opts.fmtTick || fv;          // formato del eje Y
+  const tip = opts.fmtTip || fv;          // formato del tooltip / clic
+  const PLOT_H = opts.plotH || 170;
   const allVals = opts.stacked ? categories.map(c=>series.reduce((a,s)=>a+(s.values[c]||0),0))
     : categories.flatMap(c=>series.map(s=>s.values[c]||0));
   const rawMax = Math.max(...allVals, 0);
   const {niceMax, ticks} = niceAxis(rawMax);
-  const axisHtml = ticks.map(t=>`<div class="chart-axis-tick" style="bottom:${(t/niceMax*100).toFixed(2)}%">${t}</div>`).join('');
+  const axisHtml = ticks.map(t=>`<div class="chart-axis-tick" style="bottom:${(t/niceMax*100).toFixed(2)}%">${ft(t)}</div>`).join('');
   const gridHtml = ticks.map(t=>`<div class="chart-gridline" style="bottom:${(t/niceMax*100).toFixed(2)}%"></div>`).join('');
   const cols = categories.map(c=>{
     const bars = series.map((s,i)=>{
       const v = s.values[c]||0;
       const h = niceMax? Math.round(v/niceMax*PLOT_H) : 0;
-      if(opts.stacked) return h>0 ? `<div class="bar-seg" title="${esc(s.label)}: ${v}" style="height:${h}px;background:${colors[i]}">${opts.showValues && h>=14 ? `<span class="bar-in">${v}</span>` : ''}<span class="bar-val">${esc(s.label)}: ${v}</span></div>` : '';
-      return `<div class="bar-seg" title="${esc(s.label)}: ${v}" style="height:${h}px;background:${colors[i]}">${opts.showValues && v>0 ? `<span class="bar-num">${v}</span>` : ''}<span class="bar-val">${esc(s.label)}: ${v}</span></div>`;
+      if(opts.stacked) return h>0 ? `<div class="bar-seg" title="${esc(s.label)}: ${tip(v)}" style="height:${h}px;background:${colors[i]}">${opts.showValues && h>=(opts.minInH||14) ? `<span class="bar-in">${fv(v)}</span>` : ''}<span class="bar-val">${esc(s.label)}: ${tip(v)}</span></div>` : '';
+      return `<div class="bar-seg" title="${esc(s.label)}: ${tip(v)}" style="height:${Math.max(0,h)}px;background:${colors[i]}">${opts.showValues && v>0 ? `<span class="bar-num">${fv(v)}</span>` : ''}<span class="bar-val">${esc(s.label)}: ${tip(v)}</span></div>`;
     }).join('');
     if(opts.stacked){
       // Barras apiladas (primera serie abajo); total encima de la barra.
       const tot = series.reduce((a,s)=>a+(s.values[c]||0),0);
-      return `<div class="chartcol"><div class="chartbars stacked">${opts.showValues && tot>0 ? `<span class="stack-total">${tot}</span>` : ''}${bars}</div></div>`;
+      return `<div class="chartcol"><div class="chartbars stacked">${opts.showValues && tot>0 ? `<span class="stack-total">${fv(tot)}</span>` : ''}${bars}</div></div>`;
     }
     return `<div class="chartcol"><div class="chartbars">${bars}</div></div>`;
   }).join('');
@@ -1278,7 +1298,7 @@ function renderResumen(el){
   ${sectionTitle('Indicadores clave del periodo')}
 
   ${kpiGroup('Lo más importante', `
-    ${kpiCard({label:'Costo total mantenimiento', value:fmtMoney(costoTotal), sub:`Correctiva programada ${fmtMoney(costoCorrectivo)} · Sistemática ${fmtMoney(costoPreventivo)}<div class="sev-time" style="margin-top:4px;">Clic para ver el costo por lugar</div>`, hero:true, accent:'c2', id:'costoTotalCard', clickable:true})}
+    ${kpiCard({label:'Costo total mantenimiento', value:fmtMoney(costoTotal), sub:`Correctiva programada ${fmtMoney(costoCorrectivo)} · Sistemática ${fmtMoney(costoPreventivo)}<div class="sev-time" style="margin-top:4px;">Clic para ver el costo por lugar</div>`, hero:true, accent:'c2', id:'costoTotalCard', clickable:true, corner:`<button type="button" class="kpi-tab" id="costoGraficaBtn" title="Ver costos por semana: mano de obra, repuestos y proveedores"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><rect x="1" y="6" width="2.4" height="5" fill="currentColor"/><rect x="4.8" y="3" width="2.4" height="8" fill="currentColor"/><rect x="8.6" y="1" width="2.4" height="10" fill="currentColor"/></svg>Gráfica</button>`})}
     ${kpiCard({label:'Costo mano de obra', value:fmtMoney(costoManoObra), sub:`Correctiva programada ${fmtMoney(costoManoObraCorr)} · Sistemática ${fmtMoney(costoManoObraPrev)}<div class="sev-time" style="margin-top:4px;">Costo real menos repuestos · sin OT de proveedores · clic para ver por lugar</div>`, hero:true, accent:'c1', id:'costoManoObraCard', clickable:true})}
     ${kpiCard({label:'Costo repuestos', value:fmtMoney(costoRepuestos), sub:`Correctiva programada ${fmtMoney(costoRepuestosCorr)} · Sistemática ${fmtMoney(costoRepuestosPrev)}<div class="sev-time" style="margin-top:4px;">${otConRepuestos.length} OT con repuestos · clic para ver</div>`, hero:true, accent:'c2', id:'costoRepuestosCard', clickable:true})}
     ${kpiCard({label:'Costo servicios (proveedores)', value:fmtMoney(costoServicios), sub:`${tiposHtml(otProveedores)}OT de proveedores · clic para ver`, hero:true, accent:'c3', id:'costoServiciosCard', clickable:true})}
@@ -1459,6 +1479,8 @@ function renderResumen(el){
     ], {costo:true, filtros:[], placeholder:'Buscar lugar...'});
   };
   if(costoTotalEl) costoTotalEl.addEventListener('click', ()=>costoPorLugar('Costo de mantenimiento por lugar', ot));
+  const costoGrafBtn = document.getElementById('costoGraficaBtn');
+  if(costoGrafBtn) costoGrafBtn.addEventListener('click', e=>{ e.stopPropagation(); abrirGraficaCostos(); });
   const manoObraEl = document.getElementById('costoManoObraCard');
   if(manoObraEl) manoObraEl.addEventListener('click', ()=>costoPorLugar('Costo de mano de obra por lugar (sin proveedores, sin repuestos)', otManoObra, costoSinRep));
   const repuestosEl = document.getElementById('costoRepuestosCard');
@@ -1808,6 +1830,123 @@ function chartSemanal(rows, fechaKey, nombre, serie, filtrosPropios, apilar){
     + `<div style="overflow-x:auto;padding-top:18px">${apilar
         ? groupedBarChart(semanas, apilar.series.map((s,i)=>({label:s.label, values:porSerie[i]})), apilar.series.map(s=>s.color), {labelFn:etiqueta, fill:true, showValues:true, stacked:true})
         : groupedBarChart(semanas, [{label:serie, values:valores}], ['var(--chart-1)'], {labelFn:etiqueta, fill:true, showValues:true})}</div>`;
+}
+// Gráfica de costos por semana (Mariana, 2-dic-2026): pestañita "Gráfica" en
+// la tarjeta "Costo total mantenimiento". Barras apiladas por semana (lunes a
+// domingo) con Mano de obra / Repuestos / Servicios (proveedores), con el
+// mismo criterio de las tarjetas (Total Real − repuestos según haya o no
+// proveedor). Cada OT cuenta en la semana de su Fecha Creación (igual que el
+// filtro de fechas del tablero). Filtros propios: rango Desde/Hasta, o uno o
+// más meses con sus semanas (lunes a domingo, del mes en que cae el lunes),
+// mostrando por semana o por mes. No usa los filtros de arriba.
+const COSTO_GRAF = {modo:'rango', desde:null, hasta:null, meses:null, semanas:null, ver:'semana'};
+function fmtMoneyCorto(v){
+  const a = Math.abs(v), sg = v<0 ? '-' : '';
+  if(a>=1e6) return `${sg}$${(a/1e6).toFixed(a>=1e8?0:1).replace('.',',')} M`;
+  if(a>=1e3) return `${sg}$${Math.round(a/1e3)} mil`;
+  return `${sg}$${Math.round(a)}`;
+}
+function abrirGraficaCostos(){
+  openModal('Costos de mantenimiento por semana', '<div id="costoGrafBody"></div>');
+  renderGraficaCostos();
+}
+function renderGraficaCostos(){
+  const box = document.getElementById('costoGrafBody'); if(!box) return;
+  const ST = COSTO_GRAF;
+  const MESES_L = ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
+  const MESES_C = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+  const hoy = new Date(); hoy.setHours(0,0,0,0);
+  const dia = d => { const x = new Date(d); x.setHours(0,0,0,0); return x; };
+  const iso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+  const fmtDM = d => `${d.getDate()} ${MESES_C[d.getMonth()]}`;
+  const lunesDe = d => { const x = dia(d); x.setDate(x.getDate() - ((x.getDay()+6)%7)); return x; };
+  // Costo de cada OT en las tres categorías (mismo criterio de las tarjetas).
+  const internos = tecnicosInternosSetOf(), provs = proveedoresSetOf();
+  const filas = DATA.ot.filter(r=>r.fecha_creacion).map(r=>{
+    const sinRep = (r.costo_mano_obra ?? r.costo_real) || 0;
+    const esProv = esOTProveedor(r, internos, provs) || esOTOtro(r, internos, provs);
+    return {d: dia(parseD(r.fecha_creacion)), mo: esProv?0:sinRep, rep: r.costo_repuestos||0, prov: esProv?sinRep:0};
+  });
+  const primera = new Date(Math.max(Math.min(...filas.map(f=>f.d.getTime())), SS_SEMANAL_DESDE.getTime()));
+  // Meses disponibles (desde el primer mes con OT, desde ago-2026).
+  const mesesDisp = [];
+  for(let m = new Date(primera.getFullYear(), primera.getMonth(), 1); m <= hoy; m = new Date(m.getFullYear(), m.getMonth()+1, 1)) mesesDisp.push(`${m.getFullYear()}-${String(m.getMonth()+1).padStart(2,'0')}`);
+  if(!ST.desde) ST.desde = iso(primera);
+  if(!ST.hasta) ST.hasta = iso(hoy);
+  if(!ST.meses) ST.meses = new Set([mesesDisp[mesesDisp.length-1]]);
+  if(!ST.semanas) ST.semanas = new Set([1,2,3,4,5]);
+  // Semanas de un mes (Mariana, 2-dic-2026: ningún mes tiene 6 semanas):
+  // semanas completas de lunes a domingo; cada una pertenece al mes en que
+  // cae su lunes (máximo 5). Los días antes del primer lunes van en la última
+  // semana del mes anterior.
+  const semanasDelMes = k => {
+    const [y,m] = k.split('-').map(Number); const out = [];
+    const primero = new Date(y, m-1, 1);
+    let l = new Date(y, m-1, 1 + ((8 - primero.getDay()) % 7));
+    for(let n = 1; l.getMonth() === m-1; n++, l = new Date(l.getFullYear(), l.getMonth(), l.getDate()+7))
+      out.push({n, ini: new Date(l), fin: new Date(l.getFullYear(), l.getMonth(), l.getDate()+6)});
+    return out.filter(w=>w.ini <= hoy);
+  };
+  const diasW = w => w.ini.getMonth()===w.fin.getMonth() ? `${w.ini.getDate()}–${w.fin.getDate()}` : `${fmtDM(w.ini)}–${fmtDM(w.fin)}`;
+  // Grupos (barras) según el modo.
+  const grupos = [];
+  if(ST.modo==='rango'){
+    const d0 = dia(new Date(ST.desde+'T00:00:00')), d1 = dia(new Date(ST.hasta+'T00:00:00'));
+    if(d0 <= d1) for(let l = lunesDe(d0); l <= d1; l = new Date(l.getFullYear(), l.getMonth(), l.getDate()+7)){
+      const ini = l < d0 ? d0 : l; const f = new Date(l.getFullYear(), l.getMonth(), l.getDate()+6); const fin = f > d1 ? d1 : f;
+      grupos.push({k: iso(ini), ini, fin, label: `${fmtDM(ini)} – ${fmtDM(fin)}${f >= hoy && ini <= hoy ? ' (en curso)' : ''}`});
+    }
+  } else {
+    [...ST.meses].sort().forEach(k=>{
+      const [y,m] = k.split('-').map(Number);
+      const todas = semanasDelMes(k);
+      const ws = todas.filter(w=>ST.semanas.has(w.n));
+      if(ST.ver==='mes'){
+        if(ws.length) grupos.push({k, tramos: ws, label: `${MESES_L[m-1]} ${y}${ws.length < todas.length ? ` (sem. ${ws.map(w=>w.n).join(', ')})` : ''}`});
+      } else ws.forEach(w=>grupos.push({k:`${k}-s${w.n}`, ini:w.ini, fin:w.fin, label:`Sem ${w.n} ${MESES_C[m-1]} (${diasW(w)})`}));
+    });
+  }
+  grupos.forEach(g=>{ g.mo=0; g.rep=0; g.prov=0; g.n=0; if(!g.tramos) g.tramos=[{ini:g.ini, fin:g.fin}]; });
+  filas.forEach(f=>{
+    const g = grupos.find(g=>g.tramos.some(t=>f.d >= t.ini && f.d <= t.fin));
+    if(g){ g.mo += f.mo; g.rep += f.rep; g.prov += f.prov; g.n++; }
+  });
+  const tot = grupos.reduce((a,g)=>({mo:a.mo+g.mo, rep:a.rep+g.rep, prov:a.prov+g.prov}), {mo:0,rep:0,prov:0});
+  const SERIES = [{key:'mo', label:'Mano de obra', color:'var(--chart-1)'}, {key:'rep', label:'Repuestos', color:'var(--chart-2)'}, {key:'prov', label:'Servicios (proveedores)', color:'var(--chart-3)'}];
+  // --- Filtros ---
+  const chip = (attr, val, label, on) => `<span class="chip${on?' active':''}" ${attr}="${val}">${label}</span>`;
+  let filtrosHtml = `<div class="chip-row"><span class="chip-row-label">Ver:</span>${chip('data-cg-modo','rango','Rango de fechas',ST.modo==='rango')}${chip('data-cg-modo','meses','Por meses',ST.modo==='meses')}</div>`;
+  if(ST.modo==='rango'){
+    filtrosHtml += `<div class="chip-row"><span class="chip-row-label">Desde</span><input type="date" id="cgDesde" value="${ST.desde}" max="${iso(hoy)}"><span class="chip-row-label">Hasta</span><input type="date" id="cgHasta" value="${ST.hasta}" max="${iso(hoy)}"></div>`;
+  } else {
+    filtrosHtml += `<div class="chip-row"><span class="chip-row-label">Meses:</span>${mesesDisp.map(k=>{ const [y,m]=k.split('-').map(Number); return chip('data-cg-mes', k, `${MESES_L[m-1]} ${y}`, ST.meses.has(k)); }).join('')}</div>`;
+    const maxSem = Math.max(0, ...[...ST.meses].map(k=>semanasDelMes(k).length));
+    const unMes = ST.meses.size===1 ? [...ST.meses][0] : null;
+    const semLabel = n => { if(!unMes) return `Semana ${n}`; const w = semanasDelMes(unMes).find(w=>w.n===n); return `Semana ${n} (${diasW(w)})`; };
+    if(maxSem) filtrosHtml += `<div class="chip-row"><span class="chip-row-label">Semanas:</span>${chip('data-cg-sem','todas','Todas',[...Array(maxSem)].every((_,i)=>ST.semanas.has(i+1)))}${[...Array(maxSem)].map((_,i)=>chip('data-cg-sem', i+1, semLabel(i+1), ST.semanas.has(i+1))).join('')}</div>`;
+    filtrosHtml += `<div class="chip-row"><span class="chip-row-label">Mostrar:</span>${chip('data-cg-ver','semana','Por semana',ST.ver==='semana')}${chip('data-cg-ver','mes','Por mes',ST.ver==='mes')}</div>`;
+  }
+  const totHtml = `<div class="cg-tot">${SERIES.map(s=>`<div><span><i class="sw" style="background:${s.color}"></i>${s.label}</span><b>${fmtMoney(tot[s.key])}</b></div>`).join('')}<div><span>Total</span><b>${fmtMoney(tot.mo+tot.rep+tot.prov)}</b></div></div>`;
+  const chartHtml = grupos.length
+    ? `<div class="costo-graf" style="overflow-x:auto;padding-top:18px"><div style="min-width:${Math.max(grupos.length*62, 400)}px">${groupedBarChart(grupos.map(g=>g.k), SERIES.map(s=>({label:s.label, values:Object.fromEntries(grupos.map(g=>[g.k, Math.round(g[s.key])]))})), SERIES.map(s=>s.color), {labelFn:k=>grupos.find(g=>g.k===k).label, fill:true, showValues:true, stacked:true, fmt:fmtMoneyCorto, fmtTip:fmtMoney, plotH:240, minInH:16})}</div></div>`
+    : '<div class="empty">Elige un rango o al menos un mes</div>';
+  const tablaHtml = grupos.length ? `<div class="tablewrap" style="margin-top:14px"><table><thead><tr><th>${ST.modo==='meses'&&ST.ver==='mes'?'Mes':'Semana'}</th><th class="num">OT</th>${SERIES.map(s=>`<th class="num">${s.label}</th>`).join('')}<th class="num">Total</th></tr></thead><tbody>${grupos.map(g=>`<tr><td>${esc(g.label)}</td><td class="num">${g.n}</td>${SERIES.map(s=>`<td class="num">${fmtMoney(g[s.key])}</td>`).join('')}<td class="num"><b>${fmtMoney(g.mo+g.rep+g.prov)}</b></td></tr>`).join('')}</tbody></table></div>` : '';
+  box.innerHTML = `<div class="section-note" style="margin:0 0 10px;padding:0;">Cada OT cuenta en la semana de su <b>Fecha Creación</b> (lunes a domingo). Por meses, cada semana pertenece al mes en que cae su lunes. Mano de obra = Total Real − repuestos de las OT sin proveedor; Servicios = lo mismo en las OT con proveedor. Usa solo estos filtros (no los de arriba). Clic en una barra para ver su valor exacto.</div>
+    <div class="cg-panel">${filtrosHtml}</div>${totHtml}${chartHtml}${tablaHtml}`;
+  // --- Eventos ---
+  box.querySelectorAll('[data-cg-modo]').forEach(c=>c.addEventListener('click', ()=>{ ST.modo = c.dataset.cgModo; renderGraficaCostos(); }));
+  box.querySelectorAll('[data-cg-ver]').forEach(c=>c.addEventListener('click', ()=>{ ST.ver = c.dataset.cgVer; renderGraficaCostos(); }));
+  box.querySelectorAll('[data-cg-mes]').forEach(c=>c.addEventListener('click', ()=>{ const k=c.dataset.cgMes; ST.meses.has(k) ? ST.meses.delete(k) : ST.meses.add(k); renderGraficaCostos(); }));
+  box.querySelectorAll('[data-cg-sem]').forEach(c=>c.addEventListener('click', ()=>{
+    const v = c.dataset.cgSem;
+    if(v==='todas') ST.semanas = new Set([1,2,3,4,5]);
+    else { const n=+v; ST.semanas.has(n) ? ST.semanas.delete(n) : ST.semanas.add(n); }
+    renderGraficaCostos();
+  }));
+  const dEl = box.querySelector('#cgDesde'), hEl = box.querySelector('#cgHasta');
+  if(dEl) dEl.addEventListener('change', ()=>{ if(dEl.value){ ST.desde = dEl.value; renderGraficaCostos(); } });
+  if(hEl) hEl.addEventListener('change', ()=>{ if(hEl.value){ ST.hasta = hEl.value; renderGraficaCostos(); } });
+  const cw = box.querySelector('.chartwrap'); if(cw) wireBarClicks(cw);
 }
 // "OT por lugar y tipo de mantenimiento" (pedido de Mariana): una barra
 // horizontal por lugar, segmentada por tipo (mismos colores que el histórico

@@ -384,6 +384,15 @@ O.T.` (`estado==='Abierta'`).
 - **Costo total mantenimiento** es clicable → tabla de costo por lugar (OT,
   correctivo, preventivo, correctiva programada, total y % del total), con
   buscador; respeta el filtro de fechas/lugar como el resto del Resumen.
+- **Pestañita "Gráfica" en Costo total (2-dic-2026, Mariana)**:
+  `abrirGraficaCostos()`/`renderGraficaCostos()` (estado `COSTO_GRAF`).
+  Barras apiladas por semana lunes–domingo: Mano de obra / Repuestos /
+  Servicios (proveedores), mismo criterio que las tarjetas; cada OT en la
+  semana de su Fecha Creación. Filtros propios (no los de arriba): Rango de
+  fechas, o Por meses (uno o más) con Semana 1…5 y Mostrar por semana / por
+  mes. **Ningún mes tiene 6 semanas** (Mariana): cada semana pertenece al mes
+  en que cae su lunes (nov-2026: S1 = 2–8, S5 = 30 nov–6 dic). Debajo,
+  totales y tabla por semana. Arranca el 1-ago-2026.
 - **Costo repuestos (17-nov-2026, Mariana)**: sale de
   `...ExpoDataCostOT.xlsx` (nombre contiene "costot"; hoja `Costos`, fila 1 =
   periodo, encabezados en la fila 2; columnas `OT`, `Costo` = total de la
