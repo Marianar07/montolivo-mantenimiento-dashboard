@@ -335,8 +335,12 @@ PROVEEDORES_EXTRA = [
 # técnico, proveedor ni "otro") - Mariana, 23-oct-2026: "ignorar ese nombre
 # de consultor mantum" (aparece en la OT 000184). Se comparan sin
 # mayúsculas ni espacios dobles.
+# Mariana, 9-dic-2026: "ANDRÉS LEGARDA CANO" no es proveedor ni técnico,
+# quedó asignado por error al programar (OT 001030 y 001058, que tienen
+# otros técnicos).
 EJECUTORES_IGNORADOS = [
     "Consultor Mántum S.A.S",
+    "ANDRÉS LEGARDA CANO",
 ]
 
 

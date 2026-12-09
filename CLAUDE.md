@@ -751,6 +751,8 @@ en PROVEEDORES_EXTRA", preguntarle a Mariana si es proveedor y agregarlo ahí
 nombres que se quitan del campo `Ejecutores` antes de todo (no cuentan como
 técnico, proveedor ni "otro"). Mariana, 23-oct-2026: "ignorar ese nombre de
 consultor mantum" — "Consultor  Mántum S.A.S", apareció en la OT 000184.
+9-dic-2026: también "ANDRÉS LEGARDA CANO" (no es proveedor ni técnico,
+quedó asignado por error al programar las OT 001030 y 001058).
 
 **Técnicos inactivos:** `TECNICOS.xlsx` trae una columna `ESTADO`
 (ACTIVO/INACTIVO). INACTIVO = ya no trabaja en la compañía
