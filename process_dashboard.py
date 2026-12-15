@@ -85,7 +85,12 @@ def encontrar_archivos(carpeta: Path):
     exporta dos archivos con el mismo nombre por defecto)."""
     # excluye archivos temporales de bloqueo de Excel (p.ej. "~$TECNICOS.xlsx"
     # que Excel crea mientras el archivo real está abierto)
-    archivos = [a for a in carpeta.glob("*.xlsx") if not a.name.startswith("~$")]
+    # También excluye los reportes "OT de proveedores ....xlsx" que se le
+    # generan a Mariana (no son exports del CMMS y confundían la detección
+    # de OT y de Proveedores, 15-dic-2026).
+    archivos = [a for a in carpeta.glob("*.xlsx")
+                if not a.name.startswith("~$")
+                and not a.name.lower().startswith("ot de proveedores")]
     if not archivos:
         raise FileNotFoundError(
             f"No encontré ningún .xlsx en {carpeta}. "
