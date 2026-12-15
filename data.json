@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-15T08:27:52",
+  "generado": "2026-12-15T08:29:38",
   "periodo_datos": "Periodo: Desde 2026-01-01 Hasta 2026-12-11",
   "ot": [
     {
@@ -15424,8 +15424,8 @@
       "costo_real": 364720.11,
       "descripcion": "Entidad a intervenir:\nHORNO PROTEINAS RATIONAL\n\nActividad de mantenimiento incluida:\nReparación General: Realizar reparación según condición\n\nSS-01106 [Fecha Esperada] 2026-11-04 09:06 [Solicitante] PLAZA DE LAS AMERICAS PDV [Descripción] para solicitar el (caucho de el horno de proteínas rational)",
       "comentarios": "Ejecutores:\nDIEGO MAURICIO OCAMPO HERRERA\n\n\n[2026-11-13 08:20 a 09:20]\n\n-Actividades Realizadas:\nHP-0034-C-001 | Reparación General\n\n-Descripcion:\nse solicito a Alejandro cauchos para horno rational PDV plaza de las Américas \n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 364720.11
+      "costo_repuestos": 347710.86,
+      "costo_mano_obra": 17009.25
     },
     {
       "ot": "000645",
@@ -15449,8 +15449,8 @@
       "costo_real": 169435.65,
       "descripcion": "Entidad a intervenir:\nGRANIZADORA 2T\n\nActividad de mantenimiento incluida:\nReparación General: Realizar reparación según condición\n\nSS-01112 [Solicitante] TITÁN PLAZA PDV [Descripción] Urgente empaque",
       "comentarios": "Ejecutores:\nDIEGO MAURICIO OCAMPO HERRERA\n\n\n[2026-11-13 08:20 a 09:20]\n\n-Actividades Realizadas:\nGZ0041-C-001 | Reparación General\n\n-Descripcion:\nse solicito y se entregaron empaques para granizadora PDV titán plaza \n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 169435.65
+      "costo_repuestos": 152426.4,
+      "costo_mano_obra": 17009.25
     },
     {
       "ot": "000646",
@@ -15474,8 +15474,8 @@
       "costo_real": 176320.5,
       "descripcion": "Entidad a intervenir:\nHORNO DE LASAÑAS\n\nActividad de mantenimiento incluida:\nReparación General: Realizar reparación según condición\n\nSS-01072 [Fecha Esperada] 2026-10-30 13:00 [Solicitante] SANTAFE BOGOTÁ PDV [Descripción] mantenimiento de cambios  de cauchos",
       "comentarios": "Ejecutores:\nDIEGO MAURICIO OCAMPO HERRERA\n\n\n[2026-11-13 07:00 a 08:00]\n\n-Actividades Realizadas:\nHL-0045-C-001 | Reparación General\n\n-Descripcion:\nse solicito y se entregó cauchos para horno de lasaña PDV santafe \n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 176320.5
+      "costo_repuestos": 159311.25,
+      "costo_mano_obra": 17009.25
     },
     {
       "ot": "000647",
@@ -21199,8 +21199,8 @@
       "costo_real": 163382.45,
       "descripcion": "Entidad a intervenir:\nHORNO DE LASAÑAS\n\nActividad de mantenimiento incluida:\nReparación General: Realizar reparación según condición\n\nSS-01162 [Fecha Esperada] 2026-11-05 11:37 [Solicitante] MALL PLAZA MANIZALES PDV [Descripción] SE SOLICITA CAUCHO PARA HORNO DE LASAGNAS, MUCHAS GRACIAS",
       "comentarios": "Ejecutores:\nALEJANDRO DE JESUS CARDONA CARMONA\n\n\n[2026-11-18 07:00 a 07:10]\n\n-Actividades Realizadas:\nHL-0040-C-001 | Reparación General\n\n-Descripcion:\nSe hace entrega empaque puerta Anna a logística para envío a pdv\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 163382.45
+      "costo_repuestos": 159311.25,
+      "costo_mano_obra": 4071.2000000000116
     },
     {
       "ot": "000881",
@@ -22674,8 +22674,8 @@
       "costo_real": 248484.49,
       "descripcion": "BODEGA: REPARAR OLLA SOPERA\n\nEntidad a intervenir:\nBODEGAS\n\nActividad de mantenimiento incluida:\nReparación Locativa General: Realizar reparación según condición",
       "comentarios": "Ejecutores:\nYOHAN ESTIBEN SANCHEZ NARANJO\n\n\n[2026-11-17 15:00 a 16:00]\n\n-Actividades Realizadas:\nMTV-BG-C-001 | Reparación Locativa General\n\n-Descripcion:\nse realiza reparacion de holla sopera ta que la resistencia se encontraba quemada y no permitía el sobrecalentamiento se deja óptima te funcionable para la operación.\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 248484.49
+      "costo_repuestos": 235025.0,
+      "costo_mano_obra": 13459.48999999999
     },
     {
       "ot": "000940",
@@ -23899,8 +23899,8 @@
       "costo_real": 161554.5,
       "descripcion": "Entidad a intervenir:\nHORNO DE LASAÑAS\n\nActividad de mantenimiento incluida:\nReparación General: Realizar reparación según condición\n\nSS-01163 [Fecha Esperada] 2026-12-21 07:30 [Solicitante] PARQUE ARBOLEDA PDV [Descripción] solicitamos un caucho para el horno , ya que se encuentra dañado",
       "comentarios": "Ejecutores:\nARLEY  ECHAVARRIA CALLE\n\n\n[2026-11-19 12:00 a 12:10]\n\n-Actividades Realizadas:\nHL-0039-C-001 | Reparación General\n\n-Descripcion:\nse despacha empaque Anna \n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 161554.5
+      "costo_repuestos": 159311.25,
+      "costo_mano_obra": 2243.25
     },
     {
       "ot": "000992",
@@ -23924,8 +23924,8 @@
       "costo_real": 307478.25,
       "descripcion": "Entidad a intervenir:\nHORNO PROTEINAS UNOX\n\nActividad de mantenimiento incluida:\nReparación General: Realizar reparación según condición\n\nSS-01160 [Fecha Esperada] 2026-11-05 11:27 [Solicitante] MALL PLAZA MANIZALES PDV [Descripción] SE SOLCITA UN CAUCHO PARA HORNO UNOX, GRACIAS",
       "comentarios": "Ejecutores:\nARLEY  ECHAVARRIA CALLE\n\n\n[2026-11-19 12:10 a 12:20]\n\n-Actividades Realizadas:\nHP-0018-C-001 | Reparación General\n\n-Descripcion:\nse despacha burlete para MALL plaza Manizales \n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 307478.25
+      "costo_repuestos": 305235.0,
+      "costo_mano_obra": 2243.25
     },
     {
       "ot": "000993",
@@ -24799,8 +24799,8 @@
       "costo_real": 239738.59,
       "descripcion": "SOLICITAR A ALEJO\nGZ0051\n\nEntidad a intervenir:\nGRANIZADORA 2T\n\nActividad de mantenimiento incluida:\nReparación General: Realizar reparación según condición\n\nSS-01535 [Fecha Esperada] 2026-11-18 12:28 [Solicitante] LA COLINA PDV [Descripción] Se necesitan Cauchos, silicona y los repuestos de las Granizadoras",
       "comentarios": "Ejecutores:\nDIEGO MAURICIO OCAMPO HERRERA\n\n\n[2026-12-14 06:00 a 07:00]\n\n-Actividades Realizadas:\nGZ0051-C-001 | Reparación General\n\n-Descripcion:\nse entregan 8 empaques de granizadora y una Vaselina PDV colina \n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 239738.59
+      "costo_repuestos": 203235.2,
+      "costo_mano_obra": 36503.389999999985
     },
     {
       "ot": "001029",
@@ -26299,8 +26299,8 @@
       "costo_real": 321057.46,
       "descripcion": "OVIEDO: SOLICITUDES\nSE RELACIONAN LOS EQUIPOS: GZ0001 | GRANIZADORA 2T, GZ0002 | GRANIZADORA 2T\nEntidades a intervenir:\nOVIEDO\n\nActividades de mantenimiento incluidas:\nReparación Locativa General: Realizar reparación según condición\n\n---------------------------------------------------------------------------------------------\n\nEntidades a intervenir:\nGRANIZADORA 2T, MESON LAVAPLATOS\n\nActividades de mantenimiento incluidas:\nReparación General: Realizar reparación según condición\n\nSS-01393 [Fecha Esperada] 2026-11-14 07:43 [Solicitante] OVIEDO PDV [Descripción] puesta de gabinete se dañó, por favor reparar a la brevedad posible. Gracias\nSS-01478 [Fecha Esperada] 2026-11-17 15:16 [Solicitante] OVIEDO PDV [Descripción] se solicita grasa y caucho para la granizadora, gracias\nSS-01479 [Fecha Esperada] 2026-11-17 15:16 [Solicitante] OVIEDO PDV [Descripción] se solicita grasa y caucho para la granizadora, gracias\nSS-01529 [Fecha Esperada] 2026-11-19 14:00 [Solicitante] OVIEDO PDV [Descripción] Se solicita tapar desagüe qué ta ni se encuentra en uso sobre la parte de steward\nSS-01606 [Fecha Esperada] 2026-11-20 13:00 [Solicitante] OVIEDO PDV [Descripción] se requiere cambio de canillas de fregaderos\nSS-01607 [Fecha Esperada] 2026-11-20 11:00 [Solicitante] OVIEDO PDV [Descripción] se necesita reparar acordeón de desague de la poseta hacia la trampa, tiene un hueco y bota agua",
       "comentarios": "Ejecutores:\nYOHAN ESTIBEN SANCHEZ NARANJO\n\n\n[2026-11-26 07:00 a 08:21]\n\n-Actividades Realizadas:\nGZ0001-C-001 | Reparación General\n\n-Descripcion:\nse realiza el cambio de un sifón sencillo que venía presentando fuga, se instalan 2 canaletas para lavaplatos,se realiza cambio de 2 llaves de lavaplatos ,se tapa desagüe para evitar plagas, se pega baldosa que se encontraba despegada  y por último se ajusta tornillería del gabinete.\n\n---------------------------------------------------------------------------------------------\nEjecutores:\nYOHAN ESTIBEN SANCHEZ NARANJO\n\n\n[2026-11-26 08:21 a 12:25]\n\n-Actividades Realizadas:\nGZ0002-C-001 | Reparación General\nML-0022-C-001 | Reparación General\nMTV-PV-AN-OV-C-001 | Reparación Locativa General\n\n-Descripcion:\n\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 281567.44,
-      "costo_mano_obra": 39490.02000000002
+      "costo_repuestos": 511778.54,
+      "costo_mano_obra": -190721.07999999996
     },
     {
       "ot": "001090",
@@ -26824,8 +26824,8 @@
       "costo_real": 770727.9,
       "descripcion": "REPARAR: MICROONDAS, MOTOR DE LICUADORA, OLLA SOPERA,\n\nEntidad a intervenir:\nBASE DE OPERACIONES\n\nActividad de mantenimiento incluida:\nReparación Locativa General: Realizar reparación según condición",
       "comentarios": "Ejecutores:\nYOHAN ESTIBEN SANCHEZ NARANJO\n\n\n[2026-11-25 13:30 a 16:00]\n\n-Actividades Realizadas:\nMTV-BO-C-001 | Reparación Locativa General\n\n-Descripcion:\nse realiza el cambio de rodamiento de uno de los motores de licuadora , se realiza cambio de magnetrón de un microondas ya que no permitía el paso del calentamiento y por último se revisa holla sopera se evidencia que la resistencia se encuentra mala por la cual no calienta la cual queda pendiente por qué no hay resistencias para hollas pequeñas , también se les colabora a subir unas tejas A los compañeros que estaban trabando en los andamios \n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 770727.9
+      "costo_repuestos": 972104.17,
+      "costo_mano_obra": -201376.27000000002
     },
     {
       "ot": "001112",
@@ -27624,8 +27624,8 @@
       "costo_real": 558778.3400000001,
       "descripcion": "VIVA BARRANQUILLA\nENVIAR EMPAQUES: HP-0050, HL-0047, GZ0071\nEntidades a intervenir:\nGRANIZADORA 2T, HORNO PROTEINAS RATIONAL, HORNO DE LASAÑAS\n\nActividades de mantenimiento incluidas:\nReparación General: Realizar reparación según condición\n\nSS-01474 [Fecha Esperada] 2026-11-17 12:43 [Solicitante] VIVA BARRANQUILLA PDV [Descripción] Grasa y cauchos para la granizadora\nSS-01683 [Fecha Esperada] 2026-11-24 12:41 [Solicitante] VIVA BARRANQUILLA PDV [Descripción] se solicita empaque de horno de lasaña  para contingencia\nSS-01684 [Fecha Esperada] 2026-11-24 08:47 [Solicitante] VIVA BARRANQUILLA PDV [Descripción] se solicita empaque para horno de proteínas se solicita urgente ya que el que está en uso está bastante deteriorado y en cualquier momento se parte",
       "comentarios": "Ejecutores:\nALEJANDRO DE JESUS CARDONA CARMONA\n\n\n[2026-11-30 15:34 a 15:36]\n\n-Actividades Realizadas:\nGZ0071-C-001 | Reparación General\n\n-Descripcion:\nse entregan repuestos a logística para envío a pdv \n\n---------------------------------------------------------------------------------------------\nEjecutores:\nALEJANDRO DE JESUS CARDONA CARMONA\n\n\n[2026-11-30 15:35 a 15:38]\n\n-Actividades Realizadas:\nGZ0071-C-001 | Reparación General\n\n-Descripcion:\nEntrega repuesto a logística para envío a pdv\n\n---------------------------------------------------------------------------------------------\nEjecutores:\nALEJANDRO DE JESUS CARDONA CARMONA\n\n\n[2026-11-30 15:36 a 15:45]\n\n-Actividades Realizadas:\nHP-0050-C-001 | Reparación General\nHL-0047-C-001 | Reparación General\n\n-Descripcion:\n\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 558778.3400000001
+      "costo_repuestos": 552264.4199999999,
+      "costo_mano_obra": 6513.920000000158
     },
     {
       "ot": "001145",
@@ -27724,8 +27724,8 @@
       "costo_real": 64603.48,
       "descripcion": "BODEGA: REPARAR MOTORES LICUADORA, Y MICROONDAS (TOMAR FOTOS DONDE SE VEAN LOS CODIGOS)\nEntidades a intervenir:\nBASE DE OPERACIONES, OFICINAS\n\nActividades de mantenimiento incluidas:\nReparación Locativa General: Realizar reparación según condición",
       "comentarios": "Ejecutores:\nANDRES FELIPE LONDOÑO GUERRA\n\n\n[2026-11-30 13:00 a 13:30]\n\n-Actividades Realizadas:\nMTV-BO-C-001 | Reparación Locativa General\n\n-Descripcion:\nse inicia con reparación de motores de licuadora \n\n---------------------------------------------------------------------------------------------\nEjecutores:\nANDRES FELIPE LONDOÑO GUERRA\n\n\n[2026-11-30 13:30 a 14:00]\n\n-Actividades Realizadas:\nMTV-BO-OF-C-001 | Reparación Locativa General\n\n-Descripcion:\n\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 64603.48
+      "costo_repuestos": 47594.22,
+      "costo_mano_obra": 17009.260000000002
     },
     {
       "ot": "001149",
@@ -27949,8 +27949,8 @@
       "costo_real": 165214.46,
       "descripcion": "SANTAFE: MTTO DE GRANIZADORAS\nGZ0012\nGZ0013\n\nEntidad a intervenir:\nGRANIZADORA 2T\n\nActividades de mantenimiento incluidas:\nReparación General: Realizar reparación según condición",
       "comentarios": "Ejecutores:\nYOHAN ESTIBEN SANCHEZ NARANJO\n\n\n[2026-12-07 07:00 a 09:07]\n\n-Actividades Realizadas:\nGZ0012-C-001 | Reparación General\n\n-Descripcion:\nse realiza mantenimiento correctivo y preventivo de los 2 equipos , se le hacen limpieza interna,cambio de empaques,lubricación , se limpian mangueras de drenaje para cumplir su correcto funcionamiento de operación.\n\n---------------------------------------------------------------------------------------------\nEjecutores:\nYOHAN ESTIBEN SANCHEZ NARANJO\n\n\n[2026-12-07 09:07 a 11:15]\n\n-Actividades Realizadas:\nGZ0013-C-001 | Reparación General\n\n-Descripcion:\n\n\n---------------------------------------------------------------------------------------------\nEjecutores:\nARLEY  ECHAVARRIA CALLE\n\n\n[2026-12-07 07:00 a 09:07]\n\n-Actividades Realizadas:\nGZ0012-C-001 | Reparación General\n\n-Descripcion:\nse realiza mantenimiento correctivo y preventivo de los 2 equipos , se le hacen limpieza interna,cambio de empaques,lubricación , se limpian mangueras de drenaje para cumplir su correcto funcionamiento de operación.\n\n---------------------------------------------------------------------------------------------\nEjecutores:\nARLEY  ECHAVARRIA CALLE\n\n\n[2026-12-07 09:07 a 11:15]\n\n-Actividades Realizadas:\nGZ0013-C-001 | Reparación General\n\n-Descripcion:\n\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 165214.46
+      "costo_repuestos": 50808.8,
+      "costo_mano_obra": 114405.65999999999
     },
     {
       "ot": "001159",
@@ -28749,8 +28749,8 @@
       "costo_real": 122086.44,
       "descripcion": "Entidad a intervenir:\nGRANIZADORA 2T\n\nActividad de mantenimiento incluida:\nReparación General: Realizar reparación según condición\n\nSS-01513 [Fecha Esperada] 2026-11-18 12:23 [Solicitante] PLAZA DE LAS AMERICAS PDV [Descripción] botón de apagado dañado",
       "comentarios": "Ejecutores:\nDIEGO MAURICIO OCAMPO HERRERA\n\n\n[2026-12-05 13:00 a 14:03]\n\n-Actividades Realizadas:\nGZ0044-C-001 | Reparación General\n\n-Descripcion:\nse cambió swiche de granizadora PDV plaza de las Américas \n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 122086.44
+      "costo_repuestos": 101617.6,
+      "costo_mano_obra": 20468.839999999997
     },
     {
       "ot": "001191",
@@ -28824,8 +28824,8 @@
       "costo_real": 1337759.36,
       "descripcion": "Entidad a intervenir:\nHORNO PROTEINAS UNOX\n\nActividad de mantenimiento incluida:\nReparación General: Realizar reparación según condición\n\nSS-01579 [Fecha Esperada] 2026-11-19 13:00 [Solicitante] MALL PLAZA MANIZALES PDV [Descripción] SE SOLICITA CAMBIO DE PARRILAS HORNO PROTEINAS, SE CAEN LAS 3 PARRILAS DEL MEDIO AFECTANDO LA EFICIENTE OPERACION",
       "comentarios": "Ejecutores:\nALEJANDRO DE JESUS CARDONA CARMONA\n\n\n[2026-12-02 13:10 a 13:20]\n\n-Actividades Realizadas:\nHP-0018-C-001 | Reparación General\n\n-Descripcion:\nEntrega repuestos a logística para envío a pdv \n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 1337759.36
+      "costo_repuestos": 1333688.16,
+      "costo_mano_obra": 4071.2000000001863
     },
     {
       "ot": "001194",
@@ -29199,8 +29199,8 @@
       "costo_real": 350967.82,
       "descripcion": "FABRICATO: ENVIAR CON MERCADO\nEntidades a intervenir:\nVIVA LAURELES\n\nActividades de mantenimiento incluidas:\nReparación Locativa General: Realizar reparación según condición\n\n---------------------------------------------------------------------------------------------\n\nEntidades a intervenir:\nHORNO PROTEINAS RATIONAL\n\nActividades de mantenimiento incluidas:\nReparación General: Realizar reparación según condición\n\nSS-01652 [Fecha Esperada] 2026-11-23 11:00 [Solicitante] VIVA LAURELES PDV [Descripción] cambio de caucho esta muy feo y se esta regando residuo en el lavado\nSS-01773 [Fecha Esperada] 2026-11-30 11:00 [Solicitante] VIVA LAURELES PDV [Descripción] me colaboran con 2 rejillas para poseta muchas gracias",
       "comentarios": "Ejecutores:\nALEJANDRO DE JESUS CARDONA CARMONA\n\n\n[2026-12-01 15:36 a 15:40]\n\n-Actividades Realizadas:\nMTV-PV-AN-VL-C-001 | Reparación Locativa General\n\n-Descripcion:\nSe entregan repuestos a logística  para envío a pdv \n\n---------------------------------------------------------------------------------------------\nEjecutores:\nALEJANDRO DE JESUS CARDONA CARMONA\n\n\n[2026-12-01 15:41 a 15:45]\n\n-Actividades Realizadas:\nHP-0055-C-001 | Reparación General\n\n-Descripcion:\nSe entregan repuestos a logística para envío a pdv\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 350967.82
+      "costo_repuestos": 364439.88,
+      "costo_mano_obra": -13472.059999999998
     },
     {
       "ot": "001209",
@@ -29224,8 +29224,8 @@
       "costo_real": 349339.34,
       "descripcion": "Entidad a intervenir:\nHORNO PROTEINAS RATIONAL\n\nActividad de mantenimiento incluida:\nReparación General: Realizar reparación según condición\n\nSS-01808 [Fecha Esperada] 2026-12-01 12:48 [Solicitante] PARQUE FABRICATO PDV [Descripción] buenos dias, se solicita cambio de cauchos ya que esta muy desgastado",
       "comentarios": "Ejecutores:\nALEJANDRO DE JESUS CARDONA CARMONA\n\n\n[2026-12-01 15:46 a 15:50]\n\n-Actividades Realizadas:\nHP-0029-C-001 | Reparación General\n\n-Descripcion:\nSe entregan repuestos a logística para envío a pdv \n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 349339.34
+      "costo_repuestos": 347710.86,
+      "costo_mano_obra": 1628.4800000000396
     },
     {
       "ot": "001210",
@@ -29274,8 +29274,8 @@
       "costo_real": 914913.24,
       "descripcion": "MTTO CORRECTIVO DE HORNO\n\nEntidad a intervenir:\nHORNO PROTEINAS RATIONAL\n\nActividad de mantenimiento incluida:\nReparación General: Realizar reparación según condición\n\nSS-01797 [Fecha Esperada] 2026-12-01 07:58 [Solicitante] EL TESORO PDV [Descripción] SE REPORTA HORNO DE PROTEINA POR EL TEMA DE QUE ESTA FILTRANDO AGUA DESDE EL MISMO HORNO, TIENEN UNA FUGA Y NOS MANTIENE EL PUNTO DE VENTA ENCHARCADO",
       "comentarios": "Ejecutores:\nALEJANDRO DE JESUS CARDONA CARMONA\n\n\n[2026-12-02 08:30 a 12:00]\n\n-Actividades Realizadas:\nHP-0045-C-001 | Reparación General\n\n-Descripcion:\nEquipo con resistencia generador de vapor con la Junta deteriorada, se hace reparación, dejando el equipo operativo \n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 914913.24
+      "costo_repuestos": 829418.0,
+      "costo_mano_obra": 85495.23999999999
     },
     {
       "ot": "001212",
@@ -29649,8 +29649,8 @@
       "costo_real": 383470.63,
       "descripcion": "MOLINOS: CONTINUAR CON TRABAJO LOCATIVO NOCTURNO\n\nEntidad a intervenir:\nLOS MOLINOS\n\nActividad de mantenimiento incluida:\nReparación Locativa General: Realizar reparación según condición",
       "comentarios": "Ejecutores:\nJEFFERSON ANDRES OSORIO BUSTAMANTE\n\n\n[2026-12-01 08:00 a 11:59]\n\n-Actividades Realizadas:\nMTV-PV-AN-LM-C-001 | Reparación Locativa General\n\n-Descripcion:\nse realiza pintura del PDV molinos .\n\n---------------------------------------------------------------------------------------------\nEjecutores:\nJEFFERSON ANDRES OSORIO BUSTAMANTE\n\n\n[2026-12-01 20:00 a 23:59]\n\n-Actividades Realizadas:\nMTV-PV-AN-LM-C-001 | Reparación Locativa General\n\n-Descripcion:\n\n\n---------------------------------------------------------------------------------------------\nEjecutores:\nYOHAN ESTIBEN SANCHEZ NARANJO\n\n\n[2026-12-01 08:00 a 11:59]\n\n-Actividades Realizadas:\nMTV-PV-AN-LM-C-001 | Reparación Locativa General\n\n-Descripcion:\nse realiza pintura del PDV molinos .\n\n---------------------------------------------------------------------------------------------\nEjecutores:\nJEFFERSON ANDRES OSORIO BUSTAMANTE\n\n\n[2026-12-02 00:01 a 05:00]\n\n-Actividades Realizadas:\nMTV-PV-AN-LM-C-001 | Reparación Locativa General\n\n-Descripcion:\n\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 383470.63
+      "costo_repuestos": 13736.17,
+      "costo_mano_obra": 369734.46
     },
     {
       "ot": "001228",
@@ -29699,8 +29699,8 @@
       "costo_real": 64027.31,
       "descripcion": "Entidad a intervenir:\nESTUFA\n\nActividad de mantenimiento incluida:\nReparación General: Realizar reparación según condición\n\nSS-01611 [Fecha Esperada] 2026-11-20 14:01 [Solicitante] VIVA LAURELES PDV [Descripción] mantenimiento de estufa y cambio de manguera de estufa q esta muy fea",
       "comentarios": "Ejecutores:\nJUAN JOSE MOSQUERA VARGAS\n\n\n[2026-12-02 09:00 a 12:00]\n\n-Actividades Realizadas:\nES-0017-C-001 | Reparación General\n\n-Descripcion:\nse realizó corrección de fugas y cambio de manguera de conexión.\nse dejó la estufa en buenas condiciones y funcionamiento.\nse cambió burlete de horno de proteínas y de deja en buenas condiciones.\nse entregó canastillas para lavaplatos.\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 64027.31
+      "costo_repuestos": 12999.56,
+      "costo_mano_obra": 51027.75
     },
     {
       "ot": "001230",
@@ -29824,8 +29824,8 @@
       "costo_real": 206848.76,
       "descripcion": "VIVA ENVIGADO:\nGZ0021\nEntidades a intervenir:\nGRANIZADORA 2T, NEVERA REFRIGERACION VERTICAL 1P IMBERA\n\nActividades de mantenimiento incluidas:\nReparación General: Realizar reparación según condición\n\nSS-01781 [Fecha Esperada] 2026-11-30 11:00 [Solicitante] VIVA ENVIGADO PDV [Descripción] se detuvieron y no quieren funcionar\nSS-01816 [Fecha Esperada] 2026-12-02 11:00 [Solicitante] VIVA ENVIGADO PDV [Descripción] se desprendió el temporizador y se apagó la nevera, nevera de proteínas!",
       "comentarios": "Ejecutores:\nANDRES FELIPE LONDOÑO GUERRA\n\n\n[2026-12-02 10:45 a 11:35]\n\n-Actividades Realizadas:\nGZ0021-C-001 | Reparación General\n\n-Descripcion:\nse cambia controlador de nevera de refrigeración \nse revisa granizadora y estaba en buen estado \n\n---------------------------------------------------------------------------------------------\nEjecutores:\nANDRES FELIPE LONDOÑO GUERRA\n\n\n[2026-12-02 11:35 a 12:25]\n\n-Actividades Realizadas:\nNR-0028-C-001 | Reparación General\n\n-Descripcion:\n\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 206848.76
+      "costo_repuestos": 178500.0,
+      "costo_mano_obra": 28348.76000000001
     },
     {
       "ot": "001235",
@@ -30149,8 +30149,8 @@
       "costo_real": 27391.95,
       "descripcion": "ES-0014\n\nEntidad a intervenir:\nESTUFA\n\nActividad de mantenimiento incluida:\nReparación General: Realizar reparación según condición\n\nSS-01828 [Fecha Esperada] 2026-12-03 09:26 [Solicitante] EL TESORO PDV [Descripción] estufa con fuga",
       "comentarios": "Ejecutores:\nALEJANDRO DE JESUS CARDONA CARMONA\n\n\n[2026-12-02 12:03 a 12:40]\n\n-Actividades Realizadas:\nES-0014-C-001 | Reparación General\n\n-Descripcion:\nReparación de estufa con fuga de gas\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 27391.95
+      "costo_repuestos": 60659.04,
+      "costo_mano_obra": -33267.09
     },
     {
       "ot": "001248",
@@ -30199,8 +30199,8 @@
       "costo_real": 440591.53,
       "descripcion": "OVIEDO: TRABAJO LOCATIVO NOCTURNO\n\nEntidad a intervenir:\nOVIEDO\n\nActividad de mantenimiento incluida:\nReparación Locativa General: Realizar reparación según condición\n\nSS-00407 [Fecha Esperada] 2026-09-26 10:16 [Solicitante] OVIEDO PDV [Descripción] el techo de la cocina requiere pintura\nSS-01346 [Fecha Esperada] 2026-11-11 14:44 [Solicitante] OVIEDO PDV [Descripción] se necesita por favor nos colaboren con esta losa que se despegó\nSS-01391 [Fecha Esperada] 2026-11-14 09:41 [Solicitante] OVIEDO PDV [Descripción] solicito pintura para el techo de la cocina\nSS-01440 [Fecha Esperada] 2026-11-17 13:00 [Solicitante] OVIEDO PDV [Descripción] losa partida se necesita por favor cambiarla\nSS-01527 [Fecha Esperada] 2026-11-19 14:00 [Solicitante] OVIEDO PDV [Descripción] Se solicita tapar abertura de la parte de atrás donde se encuentra el televisor d el a publicidad de las tortas\nSS-01530 [Fecha Esperada] 2026-11-18 11:00 [Solicitante] OVIEDO PDV [Descripción] se solicita rejillas para los extractores del punto",
       "comentarios": "Ejecutores:\nYOHAN ESTIBEN SANCHEZ NARANJO\n\n\n[2026-12-02 20:30 a 23:59]\n\n-Actividades Realizadas:\nMTV-PV-AN-OV-C-001 | Reparación Locativa General\n\n-Descripcion:\nse recogen materiales en planta y en bodega para realizar trabajo de pintura del pvd junto con resanes y pegada de baldosa, se deja con 2 manos de pintura la cual queda pendiente darle otra mano por qué se encontraba muy engrasado el cielo \n\n---------------------------------------------------------------------------------------------\nEjecutores:\nJEFFERSON ANDRES OSORIO BUSTAMANTE\n\n\n[2026-12-02 20:30 a 23:59]\n\n-Actividades Realizadas:\nMTV-PV-AN-OV-C-001 | Reparación Locativa General\n\n-Descripcion:\nse recogen materiales en planta y en bodega para realizar trabajo de pintura del pvd junto con resanes y pegada de baldosa, se deja con 2 manos de pintura la cual queda pendiente darle otra mano por qué se encontraba muy engrasado el cielo \n\n---------------------------------------------------------------------------------------------\nEjecutores:\nYOHAN ESTIBEN SANCHEZ NARANJO\n\n\n[2026-12-03 00:01 a 05:00]\n\n-Actividades Realizadas:\nMTV-PV-AN-OV-C-001 | Reparación Locativa General\n\n-Descripcion:\nse realiza pintura \n\n---------------------------------------------------------------------------------------------\nEjecutores:\nJEFFERSON ANDRES OSORIO BUSTAMANTE\n\n\n[2026-12-03 00:01 a 05:00]\n\n-Actividades Realizadas:\nMTV-PV-AN-OV-C-001 | Reparación Locativa General\n\n-Descripcion:\nse realiza pintura \n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 440591.53
+      "costo_repuestos": 27472.34,
+      "costo_mano_obra": 413119.19
     },
     {
       "ot": "001250",
@@ -30224,8 +30224,8 @@
       "costo_real": 176725.62,
       "descripcion": "OVIEDO: ADECUACIONES DE TOMA ELECTRICO PARA LA INSTALACION DE PANATALLA KDS\n\nEntidad a intervenir:\nOVIEDO\n\nActividad de mantenimiento incluida:\nReparación Locativa General: Realizar reparación según condición",
       "comentarios": "Ejecutores:\nJUAN JOSE MOSQUERA VARGAS\n\n\n[2026-12-03 07:00 a 11:45]\n\n-Actividades Realizadas:\nMTV-PV-AN-OV-C-001 | Reparación Locativa General\n\n-Descripcion:\nse realizó instalación de circuito independiente con breker para comanderas digitales .\nse dejan tres puntos de tomacorriente en buenas condiciones y funcionamiento.\n\n---------------------------------------------------------------------------------------------\nEjecutores:\nARLEY  ECHAVARRIA CALLE\n\n\n[2026-12-03 07:00 a 11:45]\n\n-Actividades Realizadas:\nMTV-PV-AN-OV-C-001 | Reparación Locativa General\n\n-Descripcion:\nse realizó instalación de circuito independiente con breker para comanderas digitales .\nse dejan tres puntos de tomacorriente en buenas condiciones y funcionamiento.\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 176725.62
+      "costo_repuestos": 63999.16,
+      "costo_mano_obra": 112726.45999999999
     },
     {
       "ot": "001251",
@@ -30324,8 +30324,8 @@
       "costo_real": 634608.71,
       "descripcion": "SAN DIEGO: MTTO GRANIZADORA Y REPARAR MICROONDAS\n\nEntidad a intervenir:\nSAN DIEGO\n\nActividad de mantenimiento incluida:\nReparación Locativa General: Realizar reparación según condición",
       "comentarios": "Ejecutores:\nJONATHAN RESTREPO RAMIREZ\n\n\n[2026-12-03 07:30 a 12:10]\n\n-Actividades Realizadas:\nMTV-PV-AN-SD-C-001 | Reparación Locativa General\n\n-Descripcion:\nse arregla horno microondas malo y se hace mantenimiento a granizadora \n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 634608.71
+      "costo_repuestos": 555232.21,
+      "costo_mano_obra": 79376.5
     },
     {
       "ot": "001255",
@@ -30349,8 +30349,8 @@
       "costo_real": 166819.73,
       "descripcion": "LLEVAR EMPAQUE Y GRASA\nREALIZAR MTTO GZ0015\n\nEntidad a intervenir:\nGRANIZADORA 2T\n\nActividad de mantenimiento incluida:\nReparación General: Realizar reparación según condición\n\nSS-01492 [Fecha Esperada] 2026-11-18 09:47 [Solicitante] MAYORCA ET 2 PDV [Descripción] solicitar cauchos y grasas para granizadora",
       "comentarios": "Ejecutores:\nANDRES FELIPE LONDOÑO GUERRA\n\n\n[2026-12-03 08:30 a 12:20]\n\n-Actividades Realizadas:\nGZ0015-C-001 | Reparación General\n\n-Descripcion:\nse hace mantenimiento preventivo a granizadora \nse recoje material en ferretería (alejo)\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 166819.73
+      "costo_repuestos": 101617.6,
+      "costo_mano_obra": 65202.130000000005
     },
     {
       "ot": "001256",
@@ -30824,8 +30824,8 @@
       "costo_real": 181542.46,
       "descripcion": "OVIEDO: CONTINUAR TRABAJOS LOCATIVOS NOCTURNOS\n\nEntidad a intervenir:\nOVIEDO\n\nActividad de mantenimiento incluida:\nReparación Locativa General: Realizar reparación según condición",
       "comentarios": "Ejecutores:\nYOHAN ESTIBEN SANCHEZ NARANJO\n\n\n[2026-12-05 00:01 a 05:00]\n\n-Actividades Realizadas:\nMTV-PV-AN-OV-C-001 | Reparación Locativa General\n\n-Descripcion:\nse termina actividades pendientes \n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 181542.46
+      "costo_repuestos": 89999.7,
+      "costo_mano_obra": 91542.76
     },
     {
       "ot": "001275",
@@ -30899,8 +30899,8 @@
       "costo_real": 322244.25,
       "descripcion": "Entidad a intervenir:\nHORNO PROTEINAS UNOX\n\nActividad de mantenimiento incluida:\nReparación General: Realizar reparación según condición\n\nSS-01860 [Fecha Esperada] 2026-12-04 13:11 [Solicitante] AVENTURA PDV [Descripción] hola buenos dias me pueden colaborar con el caucho del horno lo mas urgente ya q no encaja en las esquinas gracias",
       "comentarios": "Ejecutores:\nJONATHAN RESTREPO RAMIREZ\n\n\n[2026-12-05 09:30 a 10:30]\n\n-Actividades Realizadas:\nHP-0025-C-001 | Reparación General\n\n-Descripcion:\nse envía empaque unox de horno proteínas a punto de venta aventura \nNOTA: RECIBE JUAN JOSE \n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 322244.25
+      "costo_repuestos": 305235.0,
+      "costo_mano_obra": 17009.25
     },
     {
       "ot": "001277",
@@ -30949,8 +30949,8 @@
       "costo_real": 58601.38,
       "descripcion": "FABRICATO: MICROONDAS HI0083  - GRANIZADORA GZ0025\nEntidades a intervenir:\nHORNO MICROONDAS INDUSTRIAL, GRANIZADORA 2T\n\nActividades de mantenimiento incluidas:\nReparación General: Realizar reparación según condición\n\nSS-01831 [Fecha Esperada] 2026-12-03 11:00 [Solicitante] PARQUE FABRICATO PDV [Descripción] microondas q mandan de cambio a fabricato no enciende no funciona nada\nSS-01844 [Fecha Esperada] 2026-12-03 14:35 [Solicitante] PARQUE FABRICATO PDV [Descripción] granizadora el botón de encendido nonse sostiene",
       "comentarios": "Ejecutores:\nANDRES FELIPE LONDOÑO GUERRA\n\n\n[2026-12-04 11:15 a 12:12]\n\n-Actividades Realizadas:\nHI-0083-C-001 | Reparación General\n\n-Descripcion:\nse cambia suichet de granizadora y se deja en total funcionamiento \nse revisa horno microondas \n\n---------------------------------------------------------------------------------------------\nEjecutores:\nANDRES FELIPE LONDOÑO GUERRA\n\n\n[2026-12-04 12:12 a 13:10]\n\n-Actividades Realizadas:\nGZ0025-C-001 | Reparación General\n\n-Descripcion:\n\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 58601.38
+      "costo_repuestos": 26000.309999999998,
+      "costo_mano_obra": 32601.07
     },
     {
       "ot": "001281",
@@ -31049,8 +31049,8 @@
       "costo_real": 892382.4,
       "descripcion": "ENVIAR CON MERCADO\n\nEntidad a intervenir:\nHORNO PROTEINAS RATIONAL\n\nActividad de mantenimiento incluida:\nReparación General: Realizar reparación según condición\n\nSS-01859 [Fecha Esperada] 2026-12-04 13:02 [Solicitante] OVIEDO PDV [Descripción] solicito 2 parrillas para horno",
       "comentarios": "Ejecutores:\nALEJANDRO DE JESUS CARDONA CARMONA\n\n\n[2026-12-04 09:02 a 09:10]\n\n-Actividades Realizadas:\nHP-0013-C-001 | Reparación General\n\n-Descripcion:\nSe deja parrillas diamantadas en pdv\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 892382.4
+      "costo_repuestos": 889125.44,
+      "costo_mano_obra": 3256.960000000079
     },
     {
       "ot": "001286",
@@ -31149,8 +31149,8 @@
       "costo_real": 98845.19,
       "descripcion": "GRAN PLAZA: ACORDEON Y GRANIZADORA GZ0008\nEntidades a intervenir:\nGRAN PLAZA\n\nActividades de mantenimiento incluidas:\nReparación Locativa General: Realizar reparación según condición\n\n---------------------------------------------------------------------------------------------\n\nEntidades a intervenir:\nGRANIZADORA 2T\n\nActividades de mantenimiento incluidas:\nReparación General: Realizar reparación según condición\n\nSS-01853 [Fecha Esperada] 2026-12-04 11:00 [Solicitante] GRAN PLAZA PDV [Descripción] no graniza ya la avía reportado y se parte parte de adentro\nSS-01875 [Fecha Esperada] 2026-12-05 11:00 [Solicitante] GRAN PLAZA PDV [Descripción] acordion roto y tubo que no encaja bien",
       "comentarios": "Ejecutores:\nJUAN JOSE MOSQUERA VARGAS\n\n\n[2026-12-06 07:00 a 08:30]\n\n-Actividades Realizadas:\nGZ0008-C-001 | Reparación General\n\n-Descripcion:\nse realizó cambio de sifones flexibles y se dejan en buenas condiciones y funcionamiento.\nse realizó revisión de granizadora y se encontró swiche principal en malas condiciones, se cambió y se dejó el equipo funcionando en buenas condiciones.\n\n---------------------------------------------------------------------------------------------\nEjecutores:\nJUAN JOSE MOSQUERA VARGAS\n\n\n[2026-12-06 08:30 a 10:00]\n\n-Actividades Realizadas:\nMTV-PV-AN-GP-C-001 | Reparación Locativa General\n\n-Descripcion:\n\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 98845.19
+      "costo_repuestos": 17998.75,
+      "costo_mano_obra": 80846.44
     },
     {
       "ot": "001291",
@@ -31174,8 +31174,8 @@
       "costo_real": 117377.41,
       "descripcion": "MOLINOS:\nNEVERA: GZ0019\nGRANIZADORA: NR-0039\nEntidades a intervenir:\nGRANIZADORA 2T, NEVERA REFRIGERACION VERTICAL 1P IMBERA\n\nActividades de mantenimiento incluidas:\nReparación General: Realizar reparación según condición\n\nSS-01877 [Fecha Esperada] 2026-12-05 11:00 [Solicitante] LOS MOLINOS PDV [Descripción] Nevera votando mucha agua y daña las lasañas\nSS-01880 [Solicitante] LOS MOLINOS PDV [Descripción] Maquina con botón de encendido mal",
       "comentarios": "Ejecutores:\nJEFFERSON ANDRES OSORIO BUSTAMANTE\n\n\n[2026-12-05 07:00 a 08:30]\n\n-Actividades Realizadas:\nGZ0019-C-001 | Reparación General\n\n-Descripcion:\nse revisa nevera y se encuentra con falta de mantenimiento y con su ventilación obstruida por productos tener en cuenta que no se debe obstruir el ventilador del evaporador. se realiza limpieza y se deja funcional. \nse revisa granizadora y se encuentra con suiche malo se cambia y se deja funcional. \n\n---------------------------------------------------------------------------------------------\nEjecutores:\nJEFFERSON ANDRES OSORIO BUSTAMANTE\n\n\n[2026-12-05 08:30 a 10:00]\n\n-Actividades Realizadas:\nNR-0039-C-001 | Reparación General\n\n-Descripcion:\n\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 117377.41
+      "costo_repuestos": 76998.95000000001,
+      "costo_mano_obra": 40378.45999999999
     },
     {
       "ot": "001292",
@@ -31674,8 +31674,8 @@
       "costo_real": 349411.78,
       "descripcion": "Entidad a intervenir:\nHORNO PROTEINAS RATIONAL\n\nActividad de mantenimiento incluida:\nReparación General: Realizar reparación según condición\n\nSS-01905 [Solicitante] PREMIUM PLAZA PDV [Descripción] burlete del horno está malo",
       "comentarios": "Ejecutores:\nJUAN JOSE MOSQUERA VARGAS\n\n\n[2026-12-07 12:02 a 12:05]\n\n-Actividades Realizadas:\nHP-0059-C-001 | Reparación General\n\n-Descripcion:\nse cambió burlete sin novedad , se deja en buenas condiciones y funcionamiento.\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 349411.78
+      "costo_repuestos": 347710.86,
+      "costo_mano_obra": 1700.920000000042
     },
     {
       "ot": "001312",
@@ -31724,8 +31724,8 @@
       "costo_real": 111017.45000000001,
       "descripcion": "REPARAR GRANIZADORAS GZ0029 - GZ0028\n\nEntidad a intervenir:\nGRANIZADORA 2T\n\nActividades de mantenimiento incluidas:\nReparación General: Realizar reparación según condición\n\nSS-01907 [Fecha Esperada] 2026-12-07 12:28 [Solicitante] DE MODA PDV [Descripción] granizadora no enciende\nSS-01908 [Fecha Esperada] 2026-12-07 12:27 [Solicitante] DE MODA PDV [Descripción] granizadora no enciende",
       "comentarios": "Ejecutores:\nJONATHAN RESTREPO RAMIREZ\n\n\n[2026-12-07 08:30 a 09:30]\n\n-Actividades Realizadas:\nGZ0029-C-001 | Reparación General\n\n-Descripcion:\nse repara granizadora con suiche malo \n\n---------------------------------------------------------------------------------------------\nEjecutores:\nJONATHAN RESTREPO RAMIREZ\n\n\n[2026-12-07 09:30 a 10:30]\n\n-Actividades Realizadas:\nGZ0028-C-001 | Reparación General\n\n-Descripcion:\n\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 111017.45000000001
+      "costo_repuestos": 76998.95000000001,
+      "costo_mano_obra": 34018.5
     },
     {
       "ot": "001314",
@@ -31874,8 +31874,8 @@
       "costo_real": 39252.59,
       "descripcion": "PLANTA: ENTREGAR PIÑON PARA GRANIZADORA GZ0071 VIVA BQUILLA\n\nEntidad a intervenir:\nGRANIZADORA 2T\n\nActividad de mantenimiento incluida:\nReparación General: Realizar reparación según condición",
       "comentarios": "Ejecutores:\nJONATHAN RESTREPO RAMIREZ\n\n\n[2026-12-07 11:00 a 11:15]\n\n-Actividades Realizadas:\nGZ0071-C-001 | Reparación General\n\n-Descripcion:\nse entrega piñon de granizadora a Manuela mercado \n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 39252.59
+      "costo_repuestos": 35000.28,
+      "costo_mano_obra": 4252.309999999998
     },
     {
       "ot": "001319",
@@ -32099,8 +32099,8 @@
       "costo_real": 188334.19,
       "descripcion": "ARKADIA: MTTO PREVENTIVO Y CORRECTIVO DE HORNO\nLLEVAR ENPAQUES GRANIZADORA GZ0026\nEntidades a intervenir:\nHORNO PROTEINAS RATIONAL\n\nActividades de mantenimiento incluidas:\nMANTENIMIENTO HORNOS DE PROTEINA: MANTENIMIENTO PREVENTIVO AL HORNO DE PROTEINAS\n\n---------------------------------------------------------------------------------------------\n\nEntidades a intervenir:\nGRANIZADORA 2T\n\nActividades de mantenimiento incluidas:\nReparación General: Realizar reparación según condición\n\nSS-01904 [Fecha Esperada] 2026-12-07 11:00 [Solicitante] ARKADIA PDV [Descripción] solicitar respuestos de cauchos pequeños para las granizadoras",
       "comentarios": "Ejecutores:\nALEJANDRO DE JESUS CARDONA CARMONA\n\n\n[2026-12-10 08:15 a 11:20]\n\n-Actividades Realizadas:\nHP-0043-AMG-0004 | MANTENIMIENTO HORNOS DE PROTEINA\n\n-Descripcion:\nPreventivo \n\n---------------------------------------------------------------------------------------------\nEjecutores:\nALEJANDRO DE JESUS CARDONA CARMONA\n\n\n[2026-12-10 11:22 a 11:50]\n\n-Actividades Realizadas:\nGZ0026-C-001 | Reparación General\n\n-Descripcion:\nSe hace entrega empaques transparente palanca granizadora, y se revisa granizadora ya que se encontraba congelado\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 188334.19
+      "costo_repuestos": 101617.6,
+      "costo_mano_obra": 86716.59
     },
     {
       "ot": "001329",
@@ -32324,8 +32324,8 @@
       "costo_real": 251576.61,
       "descripcion": "DE MODA: MANTENIMIENTO GRANIZADORAS  GZ0028 - GZ0029- LLEVAR GRASA Y EMPAQUES\nARREGLO DE TOMAS, LAMPARA, INSTALAR BOTIQUIN\nEntidades a intervenir:\nGRANIZADORA 2T\n\nActividades de mantenimiento incluidas:\nReparación General: Realizar reparación según condición\n\n---------------------------------------------------------------------------------------------\n\nEntidades a intervenir:\nDE MODA\n\nActividades de mantenimiento incluidas:\nReparación Locativa General: Realizar reparación según condición\n\nSS-01520 [Fecha Esperada] 2026-11-19 12:52 [Solicitante] DE MODA PDV [Descripción] se solicita por favor cauchos y grasa para la granizadora.\nSS-01521 [Fecha Esperada] 2026-11-18 11:53 [Solicitante] DE MODA PDV [Descripción] Buenas tardes. Se solicita por favor cauchos y grasa para la granizadora.\nSS-01596 [Fecha Esperada] 2026-11-20 13:00 [Solicitante] DE MODA PDV [Descripción] Una de las lámparas del punto se cayó, por lo que se solicita por favor ayuda con la reinstalación de la misma.\nSS-01732 [Fecha Esperada] 2026-11-28 08:49 [Solicitante] DE MODA PDV [Descripción] Buen día, solicito por favor ayuda con la instalación de un botiquín.\nSS-01786 [Fecha Esperada] 2026-11-30 13:00 [Solicitante] DE MODA PDV [Descripción] Buenas tardes, tres de los enchufes del local necesitan tapas",
       "comentarios": "Ejecutores:\nJUAN JOSE MOSQUERA VARGAS\n\n\n[2026-12-09 07:00 a 08:50]\n\n-Actividades Realizadas:\nGZ0028-C-001 | Reparación General\n\n-Descripcion:\nmantenimiento de granizadoras preventivo y correctivos, cambio de empaques limpieza de condensadoras, suiches lubricación,cambio de lámpara organización de tomas de corrientes.\n\n---------------------------------------------------------------------------------------------\nEjecutores:\nJUAN JOSE MOSQUERA VARGAS\n\n\n[2026-12-09 08:50 a 12:30]\n\n-Actividades Realizadas:\nGZ0029-C-001 | Reparación General\nMTV-PV-AN-DM-C-001 | Reparación Locativa General\n\n-Descripcion:\n\n\n---------------------------------------------------------------------------------------------\nEjecutores:\nARLEY  ECHAVARRIA CALLE\n\n\n[2026-12-09 07:00 a 08:50]\n\n-Actividades Realizadas:\nGZ0028-C-001 | Reparación General\n\n-Descripcion:\nmantenimiento de granizadoras preventivo y correctivos, cambio de empaques limpieza de condensadoras, suiches lubricación,cambio de lámpara organización de tomas de corrientes.\n\n---------------------------------------------------------------------------------------------\nEjecutores:\nARLEY  ECHAVARRIA CALLE\n\n\n[2026-12-09 08:50 a 12:30]\n\n-Actividades Realizadas:\nGZ0029-C-001 | Reparación General\nMTV-PV-AN-DM-C-001 | Reparación Locativa General\n\n-Descripcion:\n\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 251576.61
+      "costo_repuestos": 209208.93,
+      "costo_mano_obra": 42367.67999999999
     },
     {
       "ot": "001338",
@@ -32349,8 +32349,8 @@
       "costo_real": 216519.5,
       "descripcion": "CAMBIAR TODAS LAS VALVULAS DE LA ESTUFA\n\nEntidad a intervenir:\nESTUFA\n\nActividad de mantenimiento incluida:\nReparación General: Realizar reparación según condición\n\nSS-01938 [Solicitante] UNICENTRO MEDELLÍN PDV [Descripción] por favor me podrían colaborar con la estufa que tiene fuga",
       "comentarios": "Ejecutores:\nJONATHAN RESTREPO RAMIREZ\n\n\n[2026-12-09 09:00 a 12:30]\n\n-Actividades Realizadas:\nES-0018-C-001 | Reparación General\n\n-Descripcion:\nse cambian válvulas de gas \n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 216519.5
+      "costo_repuestos": 181977.12,
+      "costo_mano_obra": 34542.380000000005
     },
     {
       "ot": "001339",
@@ -32374,8 +32374,8 @@
       "costo_real": 231434.86,
       "descripcion": "LA CENTRAL: REVISAR NEVERA, EMPAQUES DE HORNO PROTEINAS Y HORNO LASAÑAS, EMPAQUES Y GRASA DE GRANIZADORAS GZ0039 - GZ0040\nEntidades a intervenir:\nHORNO PROTEINAS RATIONAL, NEVERA CONGELACION VERTICAL 2P DUKERS, HORNO DE LASAÑAS, GRANIZADORA 2T\n\nActividades de mantenimiento incluidas:\nReparación General: Realizar reparación según condición\n\nSS-01936 [Fecha Esperada] 2026-12-09 11:00 [Solicitante] LA CENTRAL PDV [Descripción] buenas, por favor colaborarme en el horno de proteinas se encuentra el empaque de horno de muy desgastado y está botando agua todas las noches\nSS-01937 [Fecha Esperada] 2026-12-09 11:00 [Solicitante] LA CENTRAL PDV [Descripción] buenas vuelvo y coloco un el mismo tiket para que porfavor me envíen la grasa para las granizadoras y que no sea pequeña por que eso no fuera nin8 días  8 cauchos transparentes estilo anillos  1 grasa para las granizadoras pero grande\nSS-01941 [Fecha Esperada] 2026-12-09 11:00 [Solicitante] LA CENTRAL PDV [Descripción] por favor colaborar con el empaque del horno de lasañas .\nSS-01979 [Fecha Esperada] 2026-12-09 11:00 [Solicitante] LA CENTRAL PDV [Descripción] HOLA BUENAS,  POR FAVOR ME COLABORAN CON EL CONGELADOR QUE SE ENCUENTRA BOTANDO HUMO Y SE TUVO QUE DESCONECTAR Y PASAR EL PRODUCTO A OTRA NEVERA.",
       "comentarios": "Ejecutores:\nJEFFERSON ANDRES OSORIO BUSTAMANTE\n\n\n[2026-12-09 07:30 a 08:12]\n\n-Actividades Realizadas:\nHP-0026-C-001 | Reparación General\n\n-Descripcion:\nse revisa nevera y se encuentra en corto en su parte de control. se realiza cambio de sistema de control y se deja funcional. \nse cambia empaque horno rational. \nse dejan 8 empaques para granizadora. \n\n---------------------------------------------------------------------------------------------\nEjecutores:\nJEFFERSON ANDRES OSORIO BUSTAMANTE\n\n\n[2026-12-09 08:12 a 11:00]\n\n-Actividades Realizadas:\nNC-0054-C-001 | Reparación General\nHL-0028-C-001 | Reparación General\nGZ0040-C-001 | Reparación General\nGZ0039-C-001 | Reparación General\n\n-Descripcion:\n\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 231434.86
+      "costo_repuestos": 653882.02,
+      "costo_mano_obra": -422447.16000000003
     },
     {
       "ot": "001340",
@@ -32599,8 +32599,8 @@
       "costo_real": 191912.32,
       "descripcion": "TESORO: CAMBIO DE ACORDEON Y CAMBIO DE EMPAQUE DE LASAÑAS\nEntidades a intervenir:\nTRAMPA DE GRASA POZUELO, HORNO DE LASAÑAS\n\nActividades de mantenimiento incluidas:\nReparación General: Realizar reparación según condición\n\nSS-01719 [Fecha Esperada] 2026-11-25 10:56 [Solicitante] EL TESORO PDV [Descripción] Hacer cambio de tuverias de acordeón porque están en mal estado\nSS-01984 [Fecha Esperada] 2026-12-09 11:00 [Solicitante] EL TESORO PDV [Descripción] cambio de caucho, esta en mal estado, se revento",
       "comentarios": "Ejecutores:\nANDRES FELIPE LONDOÑO GUERRA\n\n\n[2026-12-09 09:20 a 10:17]\n\n-Actividades Realizadas:\nTG-0013-C-001 | Reparación General\n\n-Descripcion:\nse cambia empaque Anna de horno \nse cambia desagües de trampa de grasa y lava trapero \n\n---------------------------------------------------------------------------------------------\nEjecutores:\nANDRES FELIPE LONDOÑO GUERRA\n\n\n[2026-12-09 10:17 a 11:15]\n\n-Actividades Realizadas:\nHL-0015-C-001 | Reparación General\n\n-Descripcion:\n\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 191912.32
+      "costo_repuestos": 195308.75,
+      "costo_mano_obra": -3396.429999999993
     },
     {
       "ot": "001349",
@@ -32874,8 +32874,8 @@
       "costo_real": 52990.29,
       "descripcion": "Entidad a intervenir:\nCENTRO DE PRODUCCIÓN\n\nActividad de mantenimiento incluida:\nReparación Locativa General: Realizar reparación según condición\n\nSS-01988 [Fecha Esperada] 2026-12-09 11:04 [Solicitante] JUAN FELIPE ZAPATA [Descripción] Tubo reventado en cocina caliente",
       "comentarios": "Ejecutores:\nYOHAN ESTIBEN SANCHEZ NARANJO\n\n\n[2026-12-09 13:00 a 14:30]\n\n-Actividades Realizadas:\nMTV-BO-CP-C-001 | Reparación Locativa General\n\n-Descripcion:\nse realiza conexión para llave de poseta que habían solicitado ya que habían dañado una en el transcurso de la operación se deja todo en condiciones de seguir operando y quedar en buenas condiciones, se revisa la parte del condensador de procesos 2 , por último se revisa el malaca que también estaba presentando inconvenientes en el funcionamiento.\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 52990.29
+      "costo_repuestos": 32801.06,
+      "costo_mano_obra": 20189.230000000003
     },
     {
       "ot": "001360",
@@ -33049,8 +33049,8 @@
       "costo_real": 177810.89,
       "descripcion": "VEGAS PLAZA: MTTO AL SOSTEMA DE EXTRACCION - LLEVAR MOTOR DE LICUADORA (TOMAR FOTO AL CODIGO)\nEntidades a intervenir:\nLICUADORA\n\nActividades de mantenimiento incluidas:\nReparación General: Realizar reparación según condición\n\n---------------------------------------------------------------------------------------------\n\nEntidades a intervenir:\nSISTEMA DE EXTRACCION\n\nActividades de mantenimiento incluidas:\nMTTO PREVENTIVO SISTEMA EXTRACCION: MTTO PREVENTIVO SISTEMA DE EXTRACCION PARA TODOS LOS PUNTOS DE VENTA\nLISTA DE TAREAS SE ENCUENTRA ADJUNTA PARA SU DILIGENCIAMIENTO.\n\nSS-01798 [Fecha Esperada] 2026-11-30 15:40 [Solicitante] VEGAS PLAZA PDV [Descripción] solicitar amablemente sea estudiada la posibilidad de cambio de equipo licuadora código LC-0008 perteneciente al punto de venta VEGAS PLAZA  motivado a que la misma presenta tapa deteriorada, falta del visor, motor con sonido fuerte, el vaso ya no se le distingue la zona de medida, cuchilla sin filo y bese de motor rosca mala",
       "comentarios": "Ejecutores:\nYOHAN ESTIBEN SANCHEZ NARANJO\n\n\n[2026-12-10 07:00 a 09:37]\n\n-Actividades Realizadas:\nSE-0007-AMG-0002 | MTTO PREVENTIVO SISTEMA EXTRACCION\n\n-Descripcion:\nse recogen materiales en planta para  realizar mantenimiento general del sistema de extracción ya que se encontraba muy engrasada la campa y los filtros , se realiza ajuste mecánico,lubricación para garantizar un mayor funcionamiento eficiente en l operación.\npor último se organiza el motor completo de licuadora que requerían en el punto se deja instalada y totalmente funcionable.\n\n---------------------------------------------------------------------------------------------\nEjecutores:\nYOHAN ESTIBEN SANCHEZ NARANJO\n\n\n[2026-12-10 09:37 a 12:15]\n\n-Actividades Realizadas:\nLC-0008-C-001 | Reparación General\n\n-Descripcion:\n\n\n---------------------------------------------------------------------------------------------\nEjecutores:\nJUAN JOSE MOSQUERA VARGAS\n\n\n[2026-12-10 07:00 a 09:37]\n\n-Actividades Realizadas:\nSE-0007-AMG-0002 | MTTO PREVENTIVO SISTEMA EXTRACCION\n\n-Descripcion:\nse recogen materiales en planta para  realizar mantenimiento general del sistema de extracción ya que se encontraba muy engrasada la campa y los filtros , se realiza ajuste mecánico,lubricación para garantizar un mayor funcionamiento eficiente en l operación.\npor último se organiza el motor completo de licuadora que requerían en el punto se deja instalada y totalmente funcionable.\n\n---------------------------------------------------------------------------------------------\nEjecutores:\nJUAN JOSE MOSQUERA VARGAS\n\n\n[2026-12-10 09:37 a 12:15]\n\n-Actividades Realizadas:\nLC-0008-C-001 | Reparación General\n\n-Descripcion:\n\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 177810.89
+      "costo_repuestos": 17850.0,
+      "costo_mano_obra": 159960.89
     },
     {
       "ot": "001367",
@@ -33424,8 +33424,8 @@
       "costo_real": 243791.27999999997,
       "descripcion": "MOLINOS: RETIRAR SELLADORA DE JUGOS, MTTO A LAS GRANIZADORAS GZ0018 - GZ0019\nEntidades a intervenir:\nSELLADORA DE JUGOS\n\nActividades de mantenimiento incluidas:\nReparación General: Realizar reparación según condición\n\n---------------------------------------------------------------------------------------------\n\nEntidades a intervenir:\nGRANIZADORA 2T\n\nActividades de mantenimiento incluidas:\nMTTO PREVENTIVO GRANIZADORAS: MTTO PREVENTIVO GRANIZADORAS\n\nSS-02030 [Fecha Esperada] 2026-12-11 11:16 [Solicitante] LOS MOLINOS PDV [Descripción] Buenas tardes. me ayudan lo más pronto posible por favor con la máquina selladora que está presentando problemas con la palanca. no quiere bajar y no tengo tapas para los jugos de llevar. gracias",
       "comentarios": "Ejecutores:\nJONATHAN RESTREPO RAMIREZ\n\n\n[2026-12-11 07:00 a 08:50]\n\n-Actividades Realizadas:\nGZ0018-AMG-0036 | MTTO PREVENTIVO GRANIZADORAS\n\n-Descripcion:\nmantenimiento de granizadoras preventivo y correctivo \n\n---------------------------------------------------------------------------------------------\nEjecutores:\nJONATHAN RESTREPO RAMIREZ\n\n\n[2026-12-11 08:50 a 12:30]\n\n-Actividades Realizadas:\nGZ0019-AMG-0036 | MTTO PREVENTIVO GRANIZADORAS\nSJ-0012-C-001 | Reparación General\n\n-Descripcion:\n\n\n---------------------------------------------------------------------------------------------\nEjecutores:\nARLEY  ECHAVARRIA CALLE\n\n\n[2026-12-11 07:00 a 08:50]\n\n-Actividades Realizadas:\nGZ0018-AMG-0036 | MTTO PREVENTIVO GRANIZADORAS\n\n-Descripcion:\nmantenimiento de granizadoras preventivo y correctivo \n\n---------------------------------------------------------------------------------------------\nEjecutores:\nARLEY  ECHAVARRIA CALLE\n\n\n[2026-12-11 08:50 a 12:30]\n\n-Actividades Realizadas:\nGZ0019-AMG-0036 | MTTO PREVENTIVO GRANIZADORAS\nSJ-0012-C-001 | Reparación General\n\n-Descripcion:\n\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 243791.27999999997
+      "costo_repuestos": 76213.20000000001,
+      "costo_mano_obra": 167578.07999999996
     },
     {
       "ot": "001384",
@@ -33549,8 +33549,8 @@
       "costo_real": 72230.08,
       "descripcion": "ARKADIA: CORRECTIVO DE HORNO\n\nEntidad a intervenir:\nHORNO PROTEINAS RATIONAL\n\nActividad de mantenimiento incluida:\nReparación General: Realizar reparación según condición",
       "comentarios": "Ejecutores:\nALEJANDRO DE JESUS CARDONA CARMONA\n\n\n[2026-12-11 08:20 a 10:15]\n\n-Actividades Realizadas:\nHP-0043-C-001 | Reparación General\n\n-Descripcion:\nCambio bomba cleanjet de lavado automático, manguera succión de limpieza, y adaptador drenaje, equipo queda operativo.\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 72230.08
+      "costo_repuestos": 137176.06,
+      "costo_mano_obra": -64945.979999999996
     },
     {
       "ot": "001389",
@@ -33574,8 +33574,8 @@
       "costo_real": 40851.49,
       "descripcion": "Entidad a intervenir:\nCENTRO DE PRODUCCIÓN\n\nActividad de mantenimiento incluida:\nReparación Locativa General: Realizar reparación según condición\n\nSS-02063 [Fecha Esperada] 2026-12-11 13:43 [Solicitante] JUAN FELIPE ZAPATA [Descripción] Toma reventado",
       "comentarios": "Ejecutores:\nYOHAN ESTIBEN SANCHEZ NARANJO\n\n\n[2026-12-11 13:00 a 14:20]\n\n-Actividades Realizadas:\nMTV-BO-CP-C-001 | Reparación Locativa General\n\n-Descripcion:\nse realiza el cambio de clavija 220v por qué se encontraba sulfatada y esto ocasionaba corto en las líneas , se realiza también el cambio de la caja ya que la habían quebrado, se deja todo en condiciones de operación.\n\n---------------------------------------------------------------------------------------------",
-      "costo_repuestos": 0.0,
-      "costo_mano_obra": 40851.49
+      "costo_repuestos": 40905.44,
+      "costo_mano_obra": -53.950000000004366
     },
     {
       "ot": "001390",
