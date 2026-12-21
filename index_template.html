@@ -2548,8 +2548,8 @@ function inactivosSetOf(){ return new Set(DATA.tecnicos_inactivos || []); }
    "Capacidad y ocupación", horas de la bitácora SIN OT por técnico y por
    actividad (nombres de Mantum tal cual: Capacitación, Reunión, Incapacidad,
    Permiso Médico...), con inicio en el rango. Las que no son trabajo
-   (b.trabajo=false: incapacidad, permiso médico) se marcan "no suma al
-   tiempo trabajado". Suma simple de bloques por actividad. */
+   (b.trabajo=false: incapacidad, permiso médico) van primero con su total
+   aparte (sin etiqueta "No suma": Mariana la quitó). Suma simple de bloques por actividad. */
 function tablaOtrasOcupaciones(desde, hasta, tecnicos){
   if(!DATA.bitacora) return '';
   const incluir = new Set(tecnicos);
@@ -2576,7 +2576,7 @@ function tablaOtrasOcupaciones(desde, hasta, tecnicos){
   const nNoSuma = acts.filter(a=>!actividades.get(a)).length;
   const cols = [
     {key:'tecnico', label:'Técnico'},
-    ...acts.slice(0,nNoSuma).map(a=>({key:a, num:true, fmt:fmtHC, label: esc(a) + '<br><span class="badge bad" style="white-space:nowrap" title="No suma al tiempo trabajado">No suma</span>'})),
+    ...acts.slice(0,nNoSuma).map(a=>({key:a, num:true, fmt:fmtHC, label: esc(a)})),
     {key:'_nosuma', label:'Total incapacidades y permisos', num:true, fmt:fmtHC},
     ...acts.slice(nNoSuma).map(a=>({key:a, num:true, fmt:fmtHC, label: esc(a)})),
     {key:'_suma', label:'Total que suma al trabajo', num:true, fmt:fmtHC},
@@ -2775,18 +2775,14 @@ function renderTecnicos(el){
   ${bitMap ? `
   <div class="card">
     <div class="card-head"><h3>Otras ocupaciones (bitácora)</h3></div>
-    <div class="section-note" style="margin:0 0 10px;">Horas registradas en la bitácora de Mantum que no son de una OT, por técnico y actividad, con inicio en el rango seleccionado. Capacitaciones, reuniones y demás <b>sí suman</b> a "Horas trabajadas según bitácora"; las marcadas <b>No suma</b> (incapacidades y permisos) no cuentan como tiempo trabajado.</div>
+    <div class="section-note" style="margin:0 0 10px;">Horas registradas en la bitácora de Mantum que no son de una OT, por técnico y actividad, con inicio en el rango seleccionado. Capacitaciones, reuniones y demás <b>sí suman</b> a "Horas trabajadas según bitácora"; incapacidades y permisos no cuentan como tiempo trabajado.</div>
     ${tablaOtrasOcupaciones(desde, hasta, capRows.map(r=>r.tecnico))}
   </div>` : ''}
-  <div class="card">
-    <div class="card-head"><h3>Horas laborales vs. horas trabajadas por semana</h3></div>
-    <div class="section-note" style="margin:0 0 10px;">Cada barra: horas trabajadas del técnico en la semana (lunes a domingo); la línea negra marca las horas laborales de esa semana (42 h; menos si la semana queda cortada por el rango). Cada OT cuenta en la semana de su Fecha Inicio Real, con su duración completa — una OT de varios días suma toda en esa semana.</div>
-    ${graficaHorasSemanales(capRows, desde, hasta, inactivosSetOf())}
-  </div>
+  <!-- "Horas laborales vs. horas trabajadas por semana": quitada de esta pestaña (Mariana, 21-dic-2026) -->
   ${tecnicosInternosSet ? `
   <div class="card section-block">
     <div class="card-head"><h3>Servicios de proveedores</h3></div>
-    <div class="section-note" style="margin:0 0 10px;">Ejecutores que no están en el maestro TECNICOS.xlsx de planta: proveedores de <b>Datos Generales de Proveedores.xlsx</b> y personas que trabajan a nombre de un proveedor — no tienen horario ni capacidad de 42h/semana asignada, solo se muestra el trabajo que registraron.</div>
+    <div class="section-note" style="margin:0 0 10px;">Ejecutores que no son técnicos de mantenimiento en <b>Datos Generales de Personal</b>: proveedores de <b>Datos Generales de Proveedores.xlsx</b> y personas que trabajan a nombre de un proveedor — no tienen horario ni capacidad de 42h/semana asignada, solo se muestra el trabajo que registraron.</div>
     <div id="tercerosWrap"></div>
   </div>
 ` : ''}

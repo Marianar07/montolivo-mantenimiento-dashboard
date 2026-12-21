@@ -691,8 +691,9 @@ rango, en h/día. Ambos solo sobre técnicos internos que aparecen en alguna
 OT del histórico (los de TECNICOS.xlsx sin ninguna OT no bajan el promedio).
 
 **"Horas laborales vs. horas trabajadas por semana"** (pedido de Mariana,
-1-oct-2026; pestaña Técnicos, debajo de "Capacidad y ocupación"). En la
-pestaña es una **gráfica** (`graficaHorasSemanales()`, Mariana pidió cambiar
+1-oct-2026). **Quitada de la pestaña Técnicos** (Mariana, 21-dic-2026:
+"elimina la tabla"); sigue solo en el modal "Ver detalle por semana" del
+Resumen. Antes, en la pestaña era una **gráfica** (`graficaHorasSemanales()`, Mariana pidió cambiar
 la tabla por gráfica): por técnico y semana, barra de horas trabajadas con
 línea negra en las laborales (escala hasta 150%; si pasa, barra llena con
 borde y el número real). La versión en tabla (`tablaHorasSemanales()`)
@@ -731,8 +732,8 @@ según OT / según bitácora y % Ocupación según OT / según bitácora (Marian
 "no necesitaba dos tablas"; primero se hicieron dos cuadros aparte y se
 quitaron). Debajo, **"Otras ocupaciones (bitácora)"** (`tablaOtrasOcupaciones()`,
 Mariana 21-dic-2026): horas de bitácora sin OT por técnico y actividad
-(nombre de Mantum), primero Incapacidad / Permiso Médico (marcadas "No
-suma") y su total, luego Capacitación, Reunión, etc. y "Total que suma al
+(nombre de Mantum), primero Incapacidad / Permiso Médico y su total (sin
+etiqueta "No suma", Mariana la quitó), luego Capacitación, Reunión, etc. y "Total que suma al
 trabajo". `horasBitacoraPorTecnico()`: bloques con inicio en el rango,
 sin Incapacidad ni Permiso médico (`BITACORA_NO_TRABAJO`), **sin contar dos
 veces la misma hora** (220 bloques se cruzan: misma OT sobre dos equipos);
