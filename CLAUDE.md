@@ -725,11 +725,11 @@ en `git stash` ("Propuesta bitacora tecnicos").
 del export, encabezados en la 2; Ejecutor "CÉDULA | NOMBRE", Fecha / Hora
 "2026-12-19 [07:50 - 09:40]", Actividad Realizada "OT-001460 - …" o
 Capacitación/Reunión/Incapacidad…). `cargar_bitacora()` → `DATA.bitacora`;
-`encontrar_archivos()` la excluye. En la pestaña Técnicos, debajo del aviso
-de horas, dos cuadros (pedido de ella): **"Horas trabajadas: OT vs.
-bitácora"** (Técnico, OT con duración, Horas laborales, Según OT, Según
-bitácora, Último registro en bitácora) y **"% de ocupación: OT vs.
-bitácora"**. `horasBitacoraPorTecnico()`: bloques con inicio en el rango,
+`encontrar_archivos()` la excluye. Va **dentro de la tabla "Capacidad y
+ocupación por técnico"** (pestaña Técnicos) como columnas Horas trabajadas
+según OT / según bitácora y % Ocupación según OT / según bitácora (Mariana:
+"no necesitaba dos tablas"; primero se hicieron dos cuadros aparte y se
+quitaron). `horasBitacoraPorTecnico()`: bloques con inicio en el rango,
 sin Incapacidad ni Permiso médico (`BITACORA_NO_TRABAJO`), **sin contar dos
 veces la misma hora** (220 bloques se cruzan: misma OT sobre dos equipos);
 con filtro de lugar global, solo bloques de OT de ese lugar. Cobertura

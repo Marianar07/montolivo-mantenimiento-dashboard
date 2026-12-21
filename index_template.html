@@ -391,6 +391,7 @@ tbody tr:nth-child(even):hover{background:var(--maroon-wash);}
 .badge.info{background:var(--info-bg);color:var(--info-text);border:1px solid var(--info-border);}
 
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+#capTecnicosWrap th{white-space:normal;min-width:80px;vertical-align:bottom;} /* muchas columnas (OT y bitácora): títulos en dos renglones */
 .grid-costos{grid-template-columns:2fr 3fr;} /* el top de equipos lleva lugar y mantenimientos */
 .grid2 > *{min-width:0;} /* deja que las tablas anchas hagan scroll dentro de su tarjeta */
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
@@ -2687,15 +2688,14 @@ function renderTecnicos(el){
   // Solo técnicos internos - los terceros se excluyen de esta tabla.
   const {rows: ubicacionRows, ahora} = calcularUbicacionTecnicos(referenciaFiltro());
 
-  // Cuadros "OT vs. bitácora" (Mariana, 21-dic-2026): mismos técnicos que
-  // "Capacidad y ocupación" (capRows), horas en un cuadro y % en otro.
+  // Horas y % de ocupación según la bitácora (Mariana, 21-dic-2026): van
+  // como columnas dentro de "Capacidad y ocupación por técnico", junto a las
+  // de "según OT" (no en cuadros aparte: ella pidió una sola tabla).
   const bitMap = horasBitacoraPorTecnico(desde, hasta);
-  const inactivosBit = inactivosSetOf();
-  const bitRows = bitMap ? capRows.map(r=>{
-    const b = bitMap.get(r.tecnico) || {horas:0, ultima:null};
-    return {...r, horasBit:b.horas, ultimaBit:b.ultima, ocupBit: r.horasDisp ? b.horas/r.horasDisp*100 : null};
-  }) : null;
-  const colTecBit = {key:'tecnico', label:'Técnico', fmt:v=> esc(v) + (inactivosBit.has(v) ? ' <span class="badge neutral">Inactivo</span>' : '')};
+  const capRowsTabla = bitMap ? capRows.map(r=>{
+    const b = bitMap.get(r.tecnico) || {horas:0};
+    return {...r, horasBit:b.horas, ocupBit: r.horasDisp ? b.horas/r.horasDisp*100 : null};
+  }) : capRows;
   const badgeOcup = v=>{ if(v==null) return '—'; const cls = v>110?'bad':v>90?'warn':'good'; return `<span class="badge ${cls}">${fmtPct(v)}</span>`; };
 
   el.innerHTML = `
@@ -2728,32 +2728,9 @@ function renderTecnicos(el){
     ], {scroll:true})}
   </div>
   <div class="callout info"><b>Horas disponibles</b> = suma de las horas hábiles de cada día del rango seleccionado: lunes a jueves 8 h, viernes 7 h, sábado 3 h (42 h/semana en total). El domingo no es laborable y no suma horas disponibles. <b>Horas trabajadas</b> = suma de la duración real completa (Fecha Fin Real − Fecha Inicio Real) de las OT del rango donde aparece el técnico en el campo Ejecutores, sin tope por jornada y domingos incluidos — por eso la ocupación puede pasar de 100%. <b>Nota:</b> cuando una OT tiene varios técnicos asignados, se cuenta la duración completa para cada uno — es una aproximación, no un reparto exacto del tiempo entre ellos.</div>
-  ${bitRows ? `
-  <div class="section-note" style="margin:0 0 10px;"><b>Según OT</b> = duración real de las OT (Fecha Fin Real − Fecha Inicio Real), como en "Capacidad y ocupación"; una OT abierta varios días suma también las noches. <b>Según bitácora</b> = bloques de trabajo que el técnico registró en la bitácora de Mantum con inicio en el rango (OT, capacitación, reunión, etc.; sin Incapacidad ni Permiso médico), sin contar dos veces la misma hora. % = horas trabajadas / horas laborales del rango (${fmtH(horasDisponibles)} por técnico).</div>
-  <div>
-    <div class="card">
-      <div class="card-head"><h3>Horas trabajadas: OT vs. bitácora</h3></div>
-      ${simpleTable(bitRows, [
-        colTecBit,
-        {key:'ot', label:'OT con duración', num:true},
-        {key:'horasDisp', label:'Horas laborales', num:true, fmt:fmtH},
-        {key:'horasTrab', label:'Según OT', num:true, fmt:fmtH},
-        {key:'horasBit', label:'Según bitácora', num:true, fmt:fmtH},
-        {key:'ultimaBit', label:'Último registro en bitácora', fmt:v=> v? v.slice(8,10)+'/'+v.slice(5,7)+'/'+v.slice(0,4) : '—'},
-      ])}
-    </div>
-    <div class="card">
-      <div class="card-head"><h3>% de ocupación: OT vs. bitácora</h3></div>
-      ${simpleTable(bitRows, [
-        colTecBit,
-        {key:'ot', label:'OT con duración', num:true},
-        {key:'ocupacion', label:'Según OT', num:true, fmt:badgeOcup},
-        {key:'ocupBit', label:'Según bitácora', num:true, fmt:badgeOcup},
-      ])}
-    </div>
-  </div>` : ''}
   <div class="card">
     <div class="card-head"><h3>Capacidad y ocupación por técnico</h3></div>
+    ${bitMap ? `<div class="section-note" style="margin:0 0 10px;"><b>Según OT</b> = duración real de las OT (Fecha Fin Real − Fecha Inicio Real); una OT abierta varios días suma también las noches. <b>Según bitácora</b> = bloques de trabajo que el técnico registró en la bitácora de Mantum con inicio en el rango (OT, capacitación, reunión, etc.; sin Incapacidad ni Permiso médico), sin contar dos veces la misma hora. % de ocupación = horas trabajadas / horas disponibles.</div>` : ''}
     <div id="capTecnicosWrap"></div>
   </div>
   <div class="card">
@@ -2775,15 +2752,22 @@ function renderTecnicos(el){
     {key:'tecnico', label:'Técnico', fmt:v=> esc(v) + (inactivosSet.has(v) ? ' <span class="badge neutral">Inactivo</span>' : '')},
     {key:'ot', label:'OT con duración', num:true},
     {key:'horasDisp', label:'Horas disponibles', num:true, fmt:fmtH},
-    {key:'horasTrab', label:'Horas trabajadas', num:true, fmt:fmtH},
-    {key:'ocupacion', label:'% Ocupación', num:true, fmt:v=>{ if(v==null) return '—'; const cls = v>110?'bad':v>90?'warn':'good'; return `<span class="badge ${cls}">${fmtPct(v)}</span>`; }},
+    ...(bitMap ? [
+      {key:'horasTrab', label:'Horas trabajadas según OT', num:true, fmt:fmtH},
+      {key:'horasBit', label:'Horas trabajadas según bitácora', num:true, fmt:fmtH},
+      {key:'ocupacion', label:'% Ocupación según OT', num:true, fmt:badgeOcup},
+      {key:'ocupBit', label:'% Ocupación según bitácora', num:true, fmt:badgeOcup},
+    ] : [
+      {key:'horasTrab', label:'Horas trabajadas', num:true, fmt:fmtH},
+      {key:'ocupacion', label:'% Ocupación', num:true, fmt:badgeOcup},
+    ]),
     {key:'libres', label:'Horas libres', num:true, fmt:fmtH},
     {key:'otsList', label:'Filtrar OT trabajada', fmt:(v,row)=> row.otsList.length
       ? `<select class="tec-ot-select" style="font-size:12px;padding:3px 6px;"><option value="">Selecciona OT...</option>${row.otsList.map(o=>`<option value="${esc(o.codigo)}" data-dur="${o.dur!=null?o.dur:''}">${esc(o.codigo)}${o.extra?' (domingo)':''}</option>`).join('')}</select>`
       : `<span style="color:var(--ink-3);font-size:12px;">Sin OT</span>` },
     {key:'_dur', label:'Duración O.T.', fmt:()=> `<span class="tec-dur">—</span>` },
   ];
-  buildPagedTable('capTecnicosWrap', capRows, capCols, {pageSize:15});
+  buildPagedTable('capTecnicosWrap', capRowsTabla, capCols, {pageSize:15});
   wireOtSelectDur(document.getElementById('capTecnicosWrap'));
 
   if(tecnicosInternosSet){
