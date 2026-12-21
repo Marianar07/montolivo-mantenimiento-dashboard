@@ -57,12 +57,25 @@ redespliega automáticamente en el mismo enlace.
    19-oct-2026: 2447 activos; Mariana eliminó a propósito 30 "ADECUACIÓN E
    INSTALACIÓN" (AI-0101, AI-0103, …).
 
-   Además, opcionalmente, **`TECNICOS.xlsx`** (nombre contiene "tecnicos")
-   — maestro de técnicos de planta, columnas `NOMBRE`, `CEDULA`, `CIUDAD`.
-   No es uno de los 4 exports periódicos del CMMS — es una lista de
-   personal que cambia poco, así que no hace falta pedirlo cada vez; solo
-   volver a colocarlo si hay altas/bajas de técnicos. Si no está, el
-   tablero simplemente no separa "trabajo de terceros" (ver más abajo).
+   Además, opcionalmente, **`Datos Generales de Personal.xlsx`** (nombre
+   contiene "datos generales de personal") — export de Personal de Mantum.
+   **Reemplazó a `TECNICOS.xlsx`** (Mariana, 21-dic-2026: "ya no vamos a
+   utilizar el archivo de técnicos"). `cargar_personal()`: técnicos internos
+   = filas con **Cargo "Técnico de mantenimiento"** (sin importar tildes/
+   mayúsculas, `CARGO_TECNICO`); solo los **activos** (columna de estado)
+   cuentan hoy; los inactivos con ese cargo van a `tecnicos_inactivos`
+   (siguen internos para su trabajo pasado). Detecta sola la fila de
+   encabezados (Mantum pone la fecha en la fila 1) y las columnas Nombre /
+   Apellidos / Cargo / Estado; `alinear_con_ejecutores()` usa la escritura
+   de `Ejecutores` si el nombre coincide sin tildes ni dobles espacios.
+   Cambia poco, no hace falta pedirlo cada vez. Si no está o no trae
+   columna Cargo, el script avisa y el tablero no separa "trabajo de
+   terceros" (ver más abajo). Columnas del export: `Nombre`, `Apellido`,
+   `Código Cargo`, `Nombre Cargo`, `Tipo Cargo`, `Estado Personal`
+   (Activo/Inactivo)… Mantum lo baja como `Informe.xlsx` (mismo nombre que
+   el de SS): hay que renombrarlo. 21-dic-2026: 12 técnicos, 11 activos
+   (nuevo: Sebastián Álvarez Marín, sin OT aún) + Oscar Darío inactivo.
+   Donde abajo dice `TECNICOS.xlsx`, léase este archivo.
 
    También opcional: **`Datos Generales de Proveedores.xlsx`** (nombre
    contiene "proveedores") — maestro de proveedores del CMMS, hoja única
@@ -706,9 +719,24 @@ para el tiempo trabajado (desde 1-sep: 886 h vs. 1243 h por duración de OT;
 Juan José 127 h vs. 317 h) y para "último registro" en Ubicación del
 técnico, pero a Mariana le pareció confuso. No sirve para el "ahora": se
 registra después (mediana ~19 h, solo 47% el mismo día). La propuesta quedó
-en `git stash` ("Propuesta bitacora tecnicos"). El script no la lee; no
-integrarla sin que Mariana lo pida. Opción simple que se le ofreció: solo
-una columna "Horas en bitácora" junto a "Horas trabajadas" para comparar.
+en `git stash` ("Propuesta bitacora tecnicos").
+**21-dic-2026 — se integró para comparar** (Mariana): archivo
+`ListaBitacoraLD.xlsx` (nombre contiene "bitacora", opcional; fila 1 = fecha
+del export, encabezados en la 2; Ejecutor "CÉDULA | NOMBRE", Fecha / Hora
+"2026-12-19 [07:50 - 09:40]", Actividad Realizada "OT-001460 - …" o
+Capacitación/Reunión/Incapacidad…). `cargar_bitacora()` → `DATA.bitacora`;
+`encontrar_archivos()` la excluye. En la pestaña Técnicos, debajo del aviso
+de horas, dos cuadros (pedido de ella): **"Horas trabajadas: OT vs.
+bitácora"** (Técnico, OT con duración, Horas laborales, Según OT, Según
+bitácora, Último registro en bitácora) y **"% de ocupación: OT vs.
+bitácora"**. `horasBitacoraPorTecnico()`: bloques con inicio en el rango,
+sin Incapacidad ni Permiso médico (`BITACORA_NO_TRABAJO`), **sin contar dos
+veces la misma hora** (220 bloques se cruzan: misma OT sobre dos equipos);
+con filtro de lugar global, solo bloques de OT de ese lugar. Cobertura
+revisada: 94% de las OT terminadas por internos (1-sep a 19-dic) tienen
+bitácora. Desde 1-sep: ~3.300 h por bitácora vs. 6.650 h por OT. "Capacidad y
+ocupación", la tarjeta Técnicos y la gráfica semanal **siguen por OT** hasta
+que Mariana decida cambiarlas.
 
 **No volver a un modelo de horas uniformes por día** (p. ej. dividir 42h
 entre 6 o 7 días parejo) — el horario real no es uniforme (8h L-J, 7h V,

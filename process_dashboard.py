@@ -26,6 +26,7 @@ conocidas del CMMS.
 import sys
 import re
 import json
+import unicodedata
 from pathlib import Path
 from datetime import datetime, date
 
@@ -90,7 +91,8 @@ def encontrar_archivos(carpeta: Path):
     # de OT y de Proveedores, 15-dic-2026).
     archivos = [a for a in carpeta.glob("*.xlsx")
                 if not a.name.startswith("~$")
-                and not a.name.lower().startswith("ot de proveedores")]
+                and not a.name.lower().startswith("ot de proveedores")
+                and "bitacora" not in a.name.lower()]  # la bitácora se busca aparte (buscar_bitacora)
     if not archivos:
         raise FileNotFoundError(
             f"No encontré ningún .xlsx en {carpeta}. "
@@ -122,8 +124,8 @@ def encontrar_archivos(carpeta: Path):
 
     disp_path = elegir("Disponibilidad", disp_candidatos)
     crit_path = elegir("Criticidad de equipos", crit_candidatos)
-    tecnicos_candidatos = buscar(["tecnicos"])
-    tecnicos_path = elegir("TECNICOS", tecnicos_candidatos) if tecnicos_candidatos else None
+    tecnicos_candidatos = buscar(["datos generales de personal"])
+    tecnicos_path = elegir("Datos Generales de Personal", tecnicos_candidatos) if tecnicos_candidatos else None
     proveedores_candidatos = buscar(["proveedores"])
     proveedores_path = elegir("Datos Generales de Proveedores", proveedores_candidatos) if proveedores_candidatos else None
     activos_candidatos = buscar(["datos generales activos"])
@@ -302,30 +304,85 @@ ALIAS_TECNICOS = {
 TECNICOS_OCULTOS = ["OSCAR DARIO CASTAÑEDA GARAY"]
 
 
-def cargar_tecnicos(path):
-    """TECNICOS.xlsx - maestro de técnicos internos (planta), hoja única,
-    columnas NOMBRE/CEDULA/CIUDAD. Un técnico que aparece en el campo
-    Ejecutores de una OT pero NO está en este maestro (ni en ALIAS_TECNICOS)
-    se trata como trabajo de tercero en la pestaña "Técnicos" - ver
-    renderTecnicos() en index_template.html y la nota en CLAUDE.md."""
-    df = pd.read_excel(path, sheet_name=0, dtype=str)
-    nombres = [str(n).strip() for n in df["NOMBRE"].dropna()]
-    # normaliza al nombre "largo" (como aparece en Ejecutores) vía alias
-    return sorted({ALIAS_TECNICOS.get(n, n) for n in nombres})
+def _norm_txt(s):
+    """Mayúsculas, sin tildes y con espacios simples (para comparar nombres
+    y cargos sin que fallen por tildes o dobles espacios de Mantum)."""
+    s = unicodedata.normalize("NFKD", str(s))
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    return re.sub(r"\s+", " ", s).strip().upper()
 
 
-def cargar_tecnicos_inactivos(path):
-    """Técnicos de TECNICOS.xlsx con ESTADO = INACTIVO (ya no trabajan en la
-    compañía). Siguen siendo internos - su trabajo pasado se muestra en
-    "Capacidad y ocupación" - pero el tablero los saca de "Ubicación del
-    técnico" y del conteo de técnicos en sitio. Si el archivo no trae la
-    columna ESTADO, nadie se considera inactivo."""
-    df = pd.read_excel(path, sheet_name=0, dtype=str)
-    if "ESTADO" not in df.columns:
-        return []
-    inactivos = df[df["ESTADO"].astype(str).str.strip().str.upper() == "INACTIVO"]
-    nombres = [str(n).strip() for n in inactivos["NOMBRE"].dropna()]
-    return sorted({ALIAS_TECNICOS.get(n, n) for n in nombres})
+# Cargo de "Datos Generales de Personal" que identifica a un técnico interno
+# (Mariana, 21-dic-2026: "los distingues por el cargo, dice técnico de
+# mantenimiento").
+CARGO_TECNICO = "TECNICO DE MANTENIMIENTO"
+
+
+def cargar_personal(path):
+    """'Datos Generales de Personal.xlsx' - export de Personal de Mantum.
+    Reemplaza a TECNICOS.xlsx (Mariana, 21-dic-2026). Técnicos internos =
+    personas con Cargo "Técnico de mantenimiento". Activos = los que cuentan
+    hoy (Ubicación del técnico, tarjeta Técnicos, tiempo programado); los
+    inactivos con ese cargo se devuelven aparte para que su trabajo pasado no
+    pase a proveedores (salen "Inactivo" en Capacidad y ocupación).
+
+    Los exports de Mantum a veces traen una fila de fecha/periodo antes de
+    los encabezados: se busca la fila que tenga una columna de cargo.
+    Devuelve (activos, inactivos) o (None, []) si el archivo no tiene el
+    formato esperado."""
+    raw = pd.read_excel(path, sheet_name=0, header=None, dtype=str)
+    fila_enc = None
+    for i in range(min(10, len(raw))):
+        celdas = [_norm_txt(v) for v in raw.iloc[i].tolist() if pd.notna(v)]
+        if any("CARGO" in c for c in celdas):
+            fila_enc = i
+            break
+    if fila_enc is None:
+        print(f"AVISO: '{path.name}' no trae columna de Cargo - no parece el export de "
+              f"Datos Generales de Personal. No se separan técnicos internos de proveedores.")
+        return None, []
+    df = raw.iloc[fila_enc + 1:].copy()
+    df.columns = [str(c).strip() if pd.notna(c) else f"col{j}" for j, c in enumerate(raw.iloc[fila_enc])]
+    cols = {c: _norm_txt(c) for c in df.columns}
+
+    def col(*patrones, excluir=()):
+        for c, n in cols.items():
+            if any(p in n for p in patrones) and not any(e in n for e in excluir):
+                return c
+        return None
+
+    # Export de Mantum (21-dic-2026): Nombre, Apellido, Código Cargo,
+    # Nombre Cargo, Tipo Cargo, Estado Personal (Activo/Inactivo)...
+    c_cargo = col("NOMBRE CARGO") or col("CARGO", excluir=("CODIGO", "COD.", "TIPO"))
+    c_estado = col("ESTADO", "ACTIVO")
+    c_nombre = col("NOMBRE COMPLETO") or col("NOMBRE", excluir=("USUARIO", "CARGO", "AREA", "NOM."))
+    c_apellido = col("APELLIDO")
+    if c_nombre is None:
+        print(f"AVISO: '{path.name}' no trae columna de Nombre. Columnas: {list(df.columns)}")
+        return None, []
+    nombre = df[c_nombre].fillna("").astype(str).str.strip()
+    if c_apellido and c_apellido != c_nombre:
+        nombre = (nombre + " " + df[c_apellido].fillna("").astype(str).str.strip()).str.strip()
+    df["_nombre"] = nombre
+    df = df[df["_nombre"] != ""]
+    tecnicos = df[df[c_cargo].map(lambda v: CARGO_TECNICO in _norm_txt(v) if pd.notna(v) else False)]
+    if c_estado:
+        est = tecnicos[c_estado].map(lambda v: _norm_txt(v) if pd.notna(v) else "")
+        es_activo = est.isin({"ACTIVO", "SI", "S", "TRUE", "1", "VERDADERO"})
+    else:
+        print(f"AVISO: '{path.name}' no trae columna de Estado - se toman todos los técnicos como activos.")
+        es_activo = pd.Series(True, index=tecnicos.index)
+    activos = sorted({ALIAS_TECNICOS.get(n, n) for n in tecnicos.loc[es_activo, "_nombre"]})
+    inactivos = sorted({ALIAS_TECNICOS.get(n, n) for n in tecnicos.loc[~es_activo, "_nombre"]} - set(activos))
+    return activos, inactivos
+
+
+def alinear_con_ejecutores(nombres, nombres_en_ot):
+    """Usa la escritura exacta de Ejecutores (OT) cuando el nombre del maestro
+    coincide sin contar tildes/mayúsculas/espacios dobles (p. ej. "ARLEY
+    ECHAVARRIA CALLE" vs "ARLEY  ECHAVARRIA CALLE" en Mantum)."""
+    por_norm = {_norm_txt(n): n for n in nombres_en_ot}
+    return sorted({por_norm.get(_norm_txt(n), n) for n in nombres})
 
 
 # Personas que ejecutan OT a nombre de un proveedor sin estar dadas de alta
@@ -728,6 +785,47 @@ def lugar_ot_anm_desde_ss(ot_df, ss_df):
 # PAROS (informe de paros de Mantum)
 # ============================================================
 
+# Registros de bitácora que NO son tiempo trabajado (Mariana, 21-dic-2026:
+# tiempo trabajado según bitácora; incapacidad y permiso médico no cuentan).
+BITACORA_NO_TRABAJO = ["INCAPACIDAD", "PERMISO MEDICO"]
+
+
+def buscar_bitacora():
+    """'ListaBitacoraLD.xlsx' (nombre contiene "bitacora"), opcional. Se busca
+    en datos_nuevos/ y luego en la carpeta raíz; el más reciente."""
+    for carpeta in (CARPETA_DATOS, CARPETA_BASE):
+        cands = [a for a in carpeta.glob("*.xlsx") if "bitacora" in a.name.lower() and not a.name.startswith("~$")]
+        if cands:
+            return sorted(cands, key=lambda a: a.stat().st_mtime, reverse=True)[0]
+    return None
+
+
+def cargar_bitacora(path):
+    """Bitácora de Mantum (ListaBitacoraLD.xlsx, Mariana 21-dic-2026): fila 1 =
+    fecha del export, encabezados en la fila 2. Columnas: Ejecutor ("CÉDULA |
+    NOMBRE"), Fecha / Hora ("2026-12-19 [07:50 - 09:40]"), Entidad, Actividad
+    Realizada ("OT-001460 - ..." o "Capacitación", "Reunión"...), Descripción,
+    Personal Registro. Un bloque de trabajo por fila. Devuelve una lista de
+    bloques {tecnico, ini, fin, ot, actividad, trabajo}; 	rabajo = False para
+    BITACORA_NO_TRABAJO. El tablero suma las horas sin contar dos veces la
+    misma hora de un técnico (bloques que se cruzan)."""
+    b = pd.read_excel(path, header=1, dtype=str)
+    b["tecnico"] = b["Ejecutor"].fillna("").str.split("|").str[-1].str.strip()
+    m = b["Fecha / Hora"].fillna("").str.extract(r"(\d{4}-\d{2}-\d{2})\s*\[(\d{1,2}:\d{2})\s*-\s*(\d{1,2}:\d{2})\]")
+    malas = int(m[0].isna().sum())
+    b = b[m[0].notna()].copy(); m = m[m[0].notna()]
+    b["ini"] = m[0] + "T" + m[1].str.zfill(5) + ":00"
+    b["fin"] = m[0] + "T" + m[2].str.zfill(5) + ":00"
+    act = b["Actividad Realizada"].fillna("").str.strip()
+    b["ot"] = act.str.extract(r"OT-(\d+)")[0]
+    b["actividad"] = act.where(b["ot"].isna(), "OT")
+    b["trabajo"] = ~b["actividad"].map(lambda v: any(x in _norm_txt(v) for x in BITACORA_NO_TRABAJO))
+    b = b[(b["tecnico"] != "") & (b["fin"] > b["ini"])]
+    if malas:
+        print(f"  AVISO: {malas} filas de la bitácora sin fecha/hora legible (se omiten)")
+    return b[["tecnico", "ini", "fin", "ot", "actividad", "trabajo"]].to_dict(orient="records")
+
+
 def cargar_repuestos(path):
     """'...ExpoDataCostOT.xlsx' (Mariana, 17-nov-2026) - salidas de repuestos
     por OT de Mantum, hoja 'Costos'. La fila 1 es el periodo ("Periodo: Desde
@@ -864,7 +962,7 @@ def construir_criticidad_totales(crit):
 # ENSAMBLAJE FINAL
 # ============================================================
 
-def construir_data_json(ot_path, ss_path, disp_path, crit_path, tecnicos_path=None, proveedores_path=None, activos_path=None, paros_path=None, repuestos_path=None):
+def construir_data_json(ot_path, ss_path, disp_path, crit_path, tecnicos_path=None, proveedores_path=None, activos_path=None, paros_path=None, repuestos_path=None, bitacora_path=None):
     ot_raw = cargar_ot(ot_path)
     ss_raw = cargar_ss(ss_path)
     disp, periodo_texto = cargar_disponibilidad(disp_path)
@@ -872,8 +970,12 @@ def construir_data_json(ot_path, ss_path, disp_path, crit_path, tecnicos_path=No
     resumen_activos = None
     if activos_path or {"Código Instalación de Proceso", "Nombre Instalación de Proceso"} <= set(crit.columns):
         disp, crit, resumen_activos = integrar_activos(activos_path, disp, crit)
-    tecnicos_internos = cargar_tecnicos(tecnicos_path) if tecnicos_path else None
-    tecnicos_inactivos = cargar_tecnicos_inactivos(tecnicos_path) if tecnicos_path else []
+    # Técnicos internos: personal con cargo "Técnico de mantenimiento" en
+    # Datos Generales de Personal (reemplaza a TECNICOS.xlsx, 21-dic-2026).
+    # tecnicos_internos = activos + inactivos (los inactivos siguen siendo
+    # internos para su trabajo pasado); se alinean más abajo con Ejecutores.
+    tec_activos, tecnicos_inactivos = cargar_personal(tecnicos_path) if tecnicos_path else (None, [])
+    tecnicos_internos = sorted(set(tec_activos) | set(tecnicos_inactivos)) if tec_activos is not None else None
     proveedores = cargar_proveedores(proveedores_path) if proveedores_path else None
     if proveedores is not None or PROVEEDORES_EXTRA:
         proveedores = sorted(set(proveedores or []) | set(PROVEEDORES_EXTRA))
@@ -904,6 +1006,12 @@ def construir_data_json(ot_path, ss_path, disp_path, crit_path, tecnicos_path=No
     criticidad_totales = construir_criticidad_totales(crit)
 
     ot_records = ot_df.drop(columns=["_tipo_match"]).to_dict(orient="records")
+    bitacora = cargar_bitacora(bitacora_path) if bitacora_path else None
+    if tecnicos_internos is not None:
+        nombres_ot = {n.strip() for r in ot_records if isinstance(r.get("tecnico"), str)
+                      for n in r["tecnico"].split(",") if n.strip()}
+        tecnicos_internos = alinear_con_ejecutores(tecnicos_internos, nombres_ot)
+        tecnicos_inactivos = alinear_con_ejecutores(tecnicos_inactivos, nombres_ot)
 
     data = {
         "generado": datetime.now().isoformat(timespec="seconds"),
@@ -912,6 +1020,9 @@ def construir_data_json(ot_path, ss_path, disp_path, crit_path, tecnicos_path=No
         "ss": ss_df.to_dict(orient="records"),
         "paros": paros,
         "paros_programados": paros_programados,
+        # Bloques de la bitácora de Mantum (horas trabajadas según bitácora en
+        # la pestaña Técnicos). None si no se encontró el archivo.
+        "bitacora": bitacora,
         "equipos": equipos,
         "criticidad_totales": criticidad_totales,
         "total_equipos_maestro": total_maestro,
@@ -970,7 +1081,7 @@ def construir_data_json(ot_path, ss_path, disp_path, crit_path, tecnicos_path=No
             for n in r["tecnico"].split(",")
         }
         terceros = sorted(nombres_en_ot - set(tecnicos_internos))
-        print(f"Técnicos internos (TECNICOS.xlsx): {len(tecnicos_internos)} "
+        print(f"Técnicos internos (Datos Generales de Personal, cargo Técnico de mantenimiento): {len(tecnicos_internos)} "
               f"(inactivos: {tecnicos_inactivos or 'ninguno'})")
         print(f"Nombres en OT no reconocidos como internos (van como tercero): {terceros}")
         if proveedores is not None:
@@ -1024,7 +1135,7 @@ def main():
             candidatos_act = [a for a in carpeta.glob("*.xlsx") if "datos generales activos" in a.name.lower()]
             if candidatos_act and activos_path is None:
                 activos_path = sorted(candidatos_act, key=lambda a: a.stat().st_mtime, reverse=True)[0]
-            candidatos = [a for a in carpeta.glob("*.xlsx") if "tecnicos" in a.name.lower()]
+            candidatos = [a for a in carpeta.glob("*.xlsx") if "datos generales de personal" in a.name.lower()]
             if candidatos and tecnicos_path is None:
                 tecnicos_path = sorted(candidatos, key=lambda a: a.stat().st_mtime, reverse=True)[0]
             candidatos_prov = [a for a in carpeta.glob("*.xlsx") if "proveedores" in a.name.lower()]
@@ -1046,9 +1157,9 @@ def main():
     print(f"Datos Generales de Equipos: {crit_path.name}")
     print(f"Datos Generales Activos: {activos_path.name if activos_path else 'no encontrado - se usa Datos Generales de Equipos como maestro'}")
     if tecnicos_path:
-        print(f"Técnicos:     {tecnicos_path.name}")
+        print(f"Personal:     {tecnicos_path.name}")
     else:
-        print("Técnicos:     no encontrado (TECNICOS.xlsx) - la pestaña Técnicos no separará terceros")
+        print("Personal:     no encontrado (Datos Generales de Personal.xlsx) - la pestaña Técnicos no separará terceros")
     if proveedores_path:
         print(f"Proveedores:  {proveedores_path.name}")
     else:
@@ -1061,9 +1172,11 @@ def main():
         print(f"Repuestos:    {repuestos_path.name}")
     else:
         print("Repuestos:    no encontrado (ExpoDataCostOT) - costo repuestos = 0, mano de obra = Total Real")
+    bitacora_path = buscar_bitacora()
+    print(f"Bitácora:     {bitacora_path.name if bitacora_path else 'no encontrada (ListaBitacoraLD) - sin horas según bitácora'}")
     print()
 
-    data = construir_data_json(ot_path, ss_path, disp_path, crit_path, tecnicos_path, proveedores_path, activos_path, paros_path, repuestos_path)
+    data = construir_data_json(ot_path, ss_path, disp_path, crit_path, tecnicos_path, proveedores_path, activos_path, paros_path, repuestos_path, bitacora_path)
     data = limpiar_nan(data)
 
     SALIDA_JSON.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")

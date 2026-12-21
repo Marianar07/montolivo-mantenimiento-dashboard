@@ -2535,6 +2535,38 @@ function chartHorasTecnicos(rows, horasLab, inactivosSet){
   </div>`;
 }
 function inactivosSetOf(){ return new Set(DATA.tecnicos_inactivos || []); }
+/* Horas trabajadas según la bitácora de Mantum (Mariana, 21-dic-2026; ver
+   cargar_bitacora en process_dashboard.py). Por técnico: bloques de la
+   bitácora cuyo inicio cae en el rango, sin Incapacidad ni Permiso médico
+   (b.trabajo=false), sumados SIN contar dos veces la misma hora (la misma OT
+   registrada sobre dos equipos a la misma hora). Con filtro de lugar global,
+   solo los bloques de OT de ese lugar. `ultima` = último registro del
+   técnico en toda la bitácora (para ver si está al día). Devuelve null si no
+   se cargó la bitácora. */
+function horasBitacoraPorTecnico(desde, hasta){
+  if(!DATA.bitacora) return null;
+  const lugarOT = (FILTER.lugarGlobal && FILTER.lugar) ? new Map(DATA.ot.map(r=>[r.ot, r.lugar])) : null;
+  const bloques = new Map(), ultima = new Map();
+  DATA.bitacora.forEach(b=>{
+    if(!ultima.has(b.tecnico) || b.ini > ultima.get(b.tecnico)) ultima.set(b.tecnico, b.ini);
+    if(!b.trabajo || !inRange(b.ini, desde, hasta)) return;
+    if(lugarOT && (!b.ot || lugarOT.get(b.ot) !== FILTER.lugar)) return;
+    if(!bloques.has(b.tecnico)) bloques.set(b.tecnico, []);
+    bloques.get(b.tecnico).push([new Date(b.ini).getTime(), new Date(b.fin).getTime()]);
+  });
+  const res = new Map();
+  new Set([...bloques.keys(), ...ultima.keys()]).forEach(t=>{
+    const bs = (bloques.get(t)||[]).sort((a,b)=>a[0]-b[0]);
+    let ms = 0, s = null, e = null;
+    bs.forEach(([a,b])=>{
+      if(e===null || a>e){ if(e!==null) ms += e-s; s=a; e=b; }
+      else if(b>e) e=b;
+    });
+    if(e!==null) ms += e-s;
+    res.set(t, {horas: ms/3600000, ultima: ultima.get(t)||null});
+  });
+  return res;
+}
 /* "Horas laborales vs. horas trabajadas por semana" (pedido de Mariana,
    1-oct-2026): filas = técnicos internos (capRows de calcularCapacidadTecnicos,
    mismos totales que "Capacidad y ocupación"), columnas = semanas lunes-domingo
@@ -2655,6 +2687,17 @@ function renderTecnicos(el){
   // Solo técnicos internos - los terceros se excluyen de esta tabla.
   const {rows: ubicacionRows, ahora} = calcularUbicacionTecnicos(referenciaFiltro());
 
+  // Cuadros "OT vs. bitácora" (Mariana, 21-dic-2026): mismos técnicos que
+  // "Capacidad y ocupación" (capRows), horas en un cuadro y % en otro.
+  const bitMap = horasBitacoraPorTecnico(desde, hasta);
+  const inactivosBit = inactivosSetOf();
+  const bitRows = bitMap ? capRows.map(r=>{
+    const b = bitMap.get(r.tecnico) || {horas:0, ultima:null};
+    return {...r, horasBit:b.horas, ultimaBit:b.ultima, ocupBit: r.horasDisp ? b.horas/r.horasDisp*100 : null};
+  }) : null;
+  const colTecBit = {key:'tecnico', label:'Técnico', fmt:v=> esc(v) + (inactivosBit.has(v) ? ' <span class="badge neutral">Inactivo</span>' : '')};
+  const badgeOcup = v=>{ if(v==null) return '—'; const cls = v>110?'bad':v>90?'warn':'good'; return `<span class="badge ${cls}">${fmtPct(v)}</span>`; };
+
   el.innerHTML = `
   ${sectionTitle('Disponibilidad de tiempo de los técnicos', `Rango efectivo: ${desde.toLocaleDateString('es-CO')} → ${hasta.toLocaleDateString('es-CO')} (${semanas.toFixed(1)} semanas)`)}
   <div class="kpi-row">
@@ -2685,6 +2728,30 @@ function renderTecnicos(el){
     ], {scroll:true})}
   </div>
   <div class="callout info"><b>Horas disponibles</b> = suma de las horas hábiles de cada día del rango seleccionado: lunes a jueves 8 h, viernes 7 h, sábado 3 h (42 h/semana en total). El domingo no es laborable y no suma horas disponibles. <b>Horas trabajadas</b> = suma de la duración real completa (Fecha Fin Real − Fecha Inicio Real) de las OT del rango donde aparece el técnico en el campo Ejecutores, sin tope por jornada y domingos incluidos — por eso la ocupación puede pasar de 100%. <b>Nota:</b> cuando una OT tiene varios técnicos asignados, se cuenta la duración completa para cada uno — es una aproximación, no un reparto exacto del tiempo entre ellos.</div>
+  ${bitRows ? `
+  <div class="section-note" style="margin:0 0 10px;"><b>Según OT</b> = duración real de las OT (Fecha Fin Real − Fecha Inicio Real), como en "Capacidad y ocupación"; una OT abierta varios días suma también las noches. <b>Según bitácora</b> = bloques de trabajo que el técnico registró en la bitácora de Mantum con inicio en el rango (OT, capacitación, reunión, etc.; sin Incapacidad ni Permiso médico), sin contar dos veces la misma hora. % = horas trabajadas / horas laborales del rango (${fmtH(horasDisponibles)} por técnico).</div>
+  <div>
+    <div class="card">
+      <div class="card-head"><h3>Horas trabajadas: OT vs. bitácora</h3></div>
+      ${simpleTable(bitRows, [
+        colTecBit,
+        {key:'ot', label:'OT con duración', num:true},
+        {key:'horasDisp', label:'Horas laborales', num:true, fmt:fmtH},
+        {key:'horasTrab', label:'Según OT', num:true, fmt:fmtH},
+        {key:'horasBit', label:'Según bitácora', num:true, fmt:fmtH},
+        {key:'ultimaBit', label:'Último registro en bitácora', fmt:v=> v? v.slice(8,10)+'/'+v.slice(5,7)+'/'+v.slice(0,4) : '—'},
+      ])}
+    </div>
+    <div class="card">
+      <div class="card-head"><h3>% de ocupación: OT vs. bitácora</h3></div>
+      ${simpleTable(bitRows, [
+        colTecBit,
+        {key:'ot', label:'OT con duración', num:true},
+        {key:'ocupacion', label:'Según OT', num:true, fmt:badgeOcup},
+        {key:'ocupBit', label:'Según bitácora', num:true, fmt:badgeOcup},
+      ])}
+    </div>
+  </div>` : ''}
   <div class="card">
     <div class="card-head"><h3>Capacidad y ocupación por técnico</h3></div>
     <div id="capTecnicosWrap"></div>
