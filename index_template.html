@@ -391,7 +391,7 @@ tbody tr:nth-child(even):hover{background:var(--maroon-wash);}
 .badge.info{background:var(--info-bg);color:var(--info-text);border:1px solid var(--info-border);}
 
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
-#capTecnicosWrap th{white-space:normal;min-width:80px;vertical-align:bottom;} /* muchas columnas (OT y bitácora): títulos en dos renglones */
+#capTecnicosWrap th, #otrasOcupWrap th{white-space:normal;min-width:80px;vertical-align:bottom;} /* muchas columnas (OT y bitácora): títulos en dos renglones */
 .grid-costos{grid-template-columns:2fr 3fr;} /* el top de equipos lleva lugar y mantenimientos */
 .grid2 > *{min-width:0;} /* deja que las tablas anchas hagan scroll dentro de su tarjeta */
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
@@ -2544,6 +2544,45 @@ function inactivosSetOf(){ return new Set(DATA.tecnicos_inactivos || []); }
    solo los bloques de OT de ese lugar. `ultima` = último registro del
    técnico en toda la bitácora (para ver si está al día). Devuelve null si no
    se cargó la bitácora. */
+/* "Otras ocupaciones (bitácora)" (Mariana, 21-dic-2026): debajo de
+   "Capacidad y ocupación", horas de la bitácora SIN OT por técnico y por
+   actividad (nombres de Mantum tal cual: Capacitación, Reunión, Incapacidad,
+   Permiso Médico...), con inicio en el rango. Las que no son trabajo
+   (b.trabajo=false: incapacidad, permiso médico) se marcan "no suma al
+   tiempo trabajado". Suma simple de bloques por actividad. */
+function tablaOtrasOcupaciones(desde, hasta, tecnicos){
+  if(!DATA.bitacora) return '';
+  const incluir = new Set(tecnicos);
+  const porTec = new Map(), actividades = new Map(); // actividad -> trabajo?
+  DATA.bitacora.forEach(b=>{
+    if(b.ot || !incluir.has(b.tecnico) || !inRange(b.ini, desde, hasta)) return;
+    const h = (new Date(b.fin) - new Date(b.ini))/3600000;
+    actividades.set(b.actividad, b.trabajo);
+    if(!porTec.has(b.tecnico)) porTec.set(b.tecnico, {});
+    const m = porTec.get(b.tecnico); m[b.actividad] = (m[b.actividad]||0) + h;
+  });
+  if(!porTec.size) return '<div class="empty">Sin otras ocupaciones registradas en la bitácora en el rango seleccionado</div>';
+  // primero incapacidad/permiso (lo que Mariana quiere ver), luego las que suman; cada grupo por horas
+  const totAct = a => [...porTec.values()].reduce((s,m)=>s+(m[a]||0),0);
+  const acts = [...actividades.keys()].sort((a,b)=> (actividades.get(a)-actividades.get(b)) || (totAct(b)-totAct(a)));
+  const rows = [...porTec.entries()].map(([tecnico,m])=>{
+    const r = {tecnico};
+    acts.forEach(a=> r[a] = m[a]||0);
+    r._suma = acts.filter(a=>actividades.get(a)).reduce((s,a)=>s+r[a],0);
+    r._nosuma = acts.filter(a=>!actividades.get(a)).reduce((s,a)=>s+r[a],0);
+    return r;
+  }).sort((a,b)=>(b._suma+b._nosuma)-(a._suma+a._nosuma));
+  const fmtHC = v=> v ? fmtH(v) : '<span style="color:var(--ink-3)">—</span>';
+  const nNoSuma = acts.filter(a=>!actividades.get(a)).length;
+  const cols = [
+    {key:'tecnico', label:'Técnico'},
+    ...acts.slice(0,nNoSuma).map(a=>({key:a, num:true, fmt:fmtHC, label: esc(a) + '<br><span class="badge bad" style="white-space:nowrap" title="No suma al tiempo trabajado">No suma</span>'})),
+    {key:'_nosuma', label:'Total incapacidades y permisos', num:true, fmt:fmtHC},
+    ...acts.slice(nNoSuma).map(a=>({key:a, num:true, fmt:fmtHC, label: esc(a)})),
+    {key:'_suma', label:'Total que suma al trabajo', num:true, fmt:fmtHC},
+  ];
+  return `<div id="otrasOcupWrap">${simpleTable(rows, cols)}</div>`;
+}
 function horasBitacoraPorTecnico(desde, hasta){
   if(!DATA.bitacora) return null;
   const lugarOT = (FILTER.lugarGlobal && FILTER.lugar) ? new Map(DATA.ot.map(r=>[r.ot, r.lugar])) : null;
@@ -2733,6 +2772,12 @@ function renderTecnicos(el){
     ${bitMap ? `<div class="section-note" style="margin:0 0 10px;"><b>Según OT</b> = duración real de las OT (Fecha Fin Real − Fecha Inicio Real); una OT abierta varios días suma también las noches. <b>Según bitácora</b> = bloques de trabajo que el técnico registró en la bitácora de Mantum con inicio en el rango (OT, capacitación, reunión, etc.; sin Incapacidad ni Permiso médico), sin contar dos veces la misma hora. % de ocupación = horas trabajadas / horas disponibles.</div>` : ''}
     <div id="capTecnicosWrap"></div>
   </div>
+  ${bitMap ? `
+  <div class="card">
+    <div class="card-head"><h3>Otras ocupaciones (bitácora)</h3></div>
+    <div class="section-note" style="margin:0 0 10px;">Horas registradas en la bitácora de Mantum que no son de una OT, por técnico y actividad, con inicio en el rango seleccionado. Capacitaciones, reuniones y demás <b>sí suman</b> a "Horas trabajadas según bitácora"; las marcadas <b>No suma</b> (incapacidades y permisos) no cuentan como tiempo trabajado.</div>
+    ${tablaOtrasOcupaciones(desde, hasta, capRows.map(r=>r.tecnico))}
+  </div>` : ''}
   <div class="card">
     <div class="card-head"><h3>Horas laborales vs. horas trabajadas por semana</h3></div>
     <div class="section-note" style="margin:0 0 10px;">Cada barra: horas trabajadas del técnico en la semana (lunes a domingo); la línea negra marca las horas laborales de esa semana (42 h; menos si la semana queda cortada por el rango). Cada OT cuenta en la semana de su Fecha Inicio Real, con su duración completa — una OT de varios días suma toda en esa semana.</div>

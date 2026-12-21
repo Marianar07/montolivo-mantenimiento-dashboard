@@ -729,7 +729,11 @@ Capacitación/Reunión/Incapacidad…). `cargar_bitacora()` → `DATA.bitacora`;
 ocupación por técnico"** (pestaña Técnicos) como columnas Horas trabajadas
 según OT / según bitácora y % Ocupación según OT / según bitácora (Mariana:
 "no necesitaba dos tablas"; primero se hicieron dos cuadros aparte y se
-quitaron). `horasBitacoraPorTecnico()`: bloques con inicio en el rango,
+quitaron). Debajo, **"Otras ocupaciones (bitácora)"** (`tablaOtrasOcupaciones()`,
+Mariana 21-dic-2026): horas de bitácora sin OT por técnico y actividad
+(nombre de Mantum), primero Incapacidad / Permiso Médico (marcadas "No
+suma") y su total, luego Capacitación, Reunión, etc. y "Total que suma al
+trabajo". `horasBitacoraPorTecnico()`: bloques con inicio en el rango,
 sin Incapacidad ni Permiso médico (`BITACORA_NO_TRABAJO`), **sin contar dos
 veces la misma hora** (220 bloques se cruzan: misma OT sobre dos equipos);
 con filtro de lugar global, solo bloques de OT de ese lugar. Cobertura
