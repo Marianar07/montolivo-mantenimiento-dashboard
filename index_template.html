@@ -1207,7 +1207,8 @@ function renderResumen(el){
   const capT = calcularCapacidadTecnicos();
   const inactivosT = new Set(DATA.tecnicos_inactivos || []);
   const tecConsiderados = capT.capRows.filter(r=>!inactivosT.has(r.tecnico) || r.horasTrab>0);
-  const horasLegales = capT.horasDisponibles * tecConsiderados.length;
+  // Por técnico, ya sin sus incapacidades/permisos médicos (r.horasDisp).
+  const horasLegales = tecConsiderados.reduce((a,r)=>a+r.horasDisp,0);
   const horasTrabajadas = tecConsiderados.reduce((a,r)=>a+r.horasTrab,0);
   const ocupacionTec = horasLegales ? horasTrabajadas/horasLegales*100 : null;
   const fmtHoras = h => Math.round(h).toLocaleString('es-CO')+' h';
@@ -2440,6 +2441,33 @@ function calcularUbicacionTecnicos(referencia){
   }).sort((a,b)=> ESTADO_PRIORIDAD[a.estado]-ESTADO_PRIORIDAD[b.estado]);
   return {rows, ahora};
 }
+/* Horas de Incapacidad / Permiso médico de la bitácora (b.trabajo=false) por
+   técnico, con inicio en el rango. Por día se unen los bloques que se cruzan
+   y se topan a la jornada de ese día (HORAS_POR_DIA): una incapacidad de
+   07:00 a 16:00 un lunes resta 8 h, no 9. Map vacío si no hay bitácora. */
+function horasNoTrabajoPorTecnico(desde, hasta){
+  const res = new Map();
+  if(!DATA.bitacora) return res;
+  const porDia = new Map(); // tecnico|día -> [[ini,fin],...]
+  DATA.bitacora.forEach(b=>{
+    if(b.trabajo || !inRange(b.ini, desde, hasta)) return;
+    const ini = new Date(b.ini), k = b.tecnico+'|'+ini.toDateString();
+    if(!porDia.has(k)) porDia.set(k, {tecnico:b.tecnico, dow:ini.getDay(), bs:[]});
+    porDia.get(k).bs.push([ini.getTime(), new Date(b.fin).getTime()]);
+  });
+  porDia.forEach(({tecnico, dow, bs})=>{
+    bs.sort((a,b)=>a[0]-b[0]);
+    let ms = 0, s = null, e = null;
+    bs.forEach(([a,b])=>{
+      if(e===null || a>e){ if(e!==null) ms += e-s; s=a; e=b; }
+      else if(b>e) e=b;
+    });
+    if(e!==null) ms += e-s;
+    const h = Math.min(ms/3600000, HORAS_POR_DIA[dow]);
+    res.set(tecnico, (res.get(tecnico)||0) + h);
+  });
+  return res;
+}
 /* Capacidad y horas trabajadas por técnico (42 h/semana, tope por jornada
    diaria). Compartido por la pestaña Técnicos y la tarjeta de técnicos del
    Resumen Gerencial, para que ambos muestren los mismos números. */
@@ -2492,11 +2520,17 @@ function calcularCapacidadTecnicos(){
       c.otsList.push({codigo:r.ot, dur, extra:esDomingo, fecha:r.inicio_real||r.inicio_programado||r.fecha_creacion});
     });
   });
+  // Incapacidades y permisos médicos de la bitácora (Mariana, 21-dic-2026:
+  // "elimina las incapacidades de la ocupación"): se restan de las horas
+  // disponibles de cada técnico, así no le bajan el % de ocupación.
+  const noTrabajo = horasNoTrabajoPorTecnico(desde, hasta);
   const capRowsAll = [...capMap.entries()].map(([tecnico,c])=>{
-    const ocupacion = horasDisponibles? (c.horas/horasDisponibles*100) : null;
+    const horasIncap = noTrabajo.get(tecnico) || 0;
+    const horasDisp = Math.max(0, horasDisponibles - horasIncap);
+    const ocupacion = horasDisp? (c.horas/horasDisp*100) : null;
     const otsList = [...c.otsList].sort((a,b)=> new Date(b.fecha||0) - new Date(a.fecha||0));
     // Sin tope, un técnico puede pasar lo programado: libres no baja de 0.
-    return {tecnico, ot:c.ot, horasDisp:horasDisponibles, horasTrab:c.horas, ocupacion, libres:Math.max(0, horasDisponibles-c.horas), otsList};
+    return {tecnico, ot:c.ot, horasDisp, horasIncap, horasTrab:c.horas, ocupacion, libres:Math.max(0, horasDisp-c.horas), otsList};
   });
   // DATA.tecnicos_ocultos (p. ej. Oscar): internos que no se muestran en
   // ninguna tabla ni gráfica de técnicos.
@@ -2517,15 +2551,17 @@ function chartHorasTecnicos(rows, horasLab, inactivosSet){
   if(!rows.length) return '';
   const filas = rows.slice().sort((a,b)=>b.horasTrab-a.horasTrab);
   const escala = Math.max(horasLab, ...filas.map(r=>r.horasTrab)) || 1;
-  const pctLab = (horasLab/escala*100).toFixed(1);
   const n0 = h => Math.round(h).toLocaleString('es-CO');
   const html = filas.map(r=>{
-    const p = horasLab ? r.horasTrab/horasLab*100 : null;
+    // Laborales del técnico: sin sus incapacidades/permisos médicos.
+    const lab = r.horasDisp != null ? r.horasDisp : horasLab;
+    const pctLab = (lab/escala*100).toFixed(1);
+    const p = lab ? r.horasTrab/lab*100 : null;
     const cls = p==null ? '' : p>110 ? 'bad' : p<50 ? 'warn' : 'good';
     return `<div class="ht-row">
       <div class="ht-name" title="${esc(r.tecnico)}">${esc(shortTecnico(r.tecnico))}${inactivosSet.has(r.tecnico)?' <span class="badge neutral">Inactivo</span>':''}</div>
       <div class="ht-track"><div class="ht-bar ${cls}" style="width:${(r.horasTrab/escala*100).toFixed(1)}%"></div><div class="ht-lab" style="left:${pctLab}%"></div></div>
-      <div class="ht-val"><b>${n0(r.horasTrab)}</b> / ${n0(horasLab)} h <span class="hs-pct ${cls}">${p==null?'—':fmtPct(p,0)}</span></div>
+      <div class="ht-val"><b>${n0(r.horasTrab)}</b> / ${n0(lab)} h <span class="hs-pct ${cls}">${p==null?'—':fmtPct(p,0)}</span></div>
     </div>`;
   }).join('');
   return `<div class="kpi-card hero tec-horas-card">
@@ -2769,7 +2805,7 @@ function renderTecnicos(el){
   <div class="callout info"><b>Horas disponibles</b> = suma de las horas hábiles de cada día del rango seleccionado: lunes a jueves 8 h, viernes 7 h, sábado 3 h (42 h/semana en total). El domingo no es laborable y no suma horas disponibles. <b>Horas trabajadas</b> = suma de la duración real completa (Fecha Fin Real − Fecha Inicio Real) de las OT del rango donde aparece el técnico en el campo Ejecutores, sin tope por jornada y domingos incluidos — por eso la ocupación puede pasar de 100%. <b>Nota:</b> cuando una OT tiene varios técnicos asignados, se cuenta la duración completa para cada uno — es una aproximación, no un reparto exacto del tiempo entre ellos.</div>
   <div class="card">
     <div class="card-head"><h3>Capacidad y ocupación por técnico</h3></div>
-    ${bitMap ? `<div class="section-note" style="margin:0 0 10px;"><b>Según OT</b> = duración real de las OT (Fecha Fin Real − Fecha Inicio Real); una OT abierta varios días suma también las noches. <b>Según bitácora</b> = bloques de trabajo que el técnico registró en la bitácora de Mantum con inicio en el rango (OT, capacitación, reunión, etc.; sin Incapacidad ni Permiso médico), sin contar dos veces la misma hora. % de ocupación = horas trabajadas / horas disponibles.</div>` : ''}
+    ${bitMap ? `<div class="section-note" style="margin:0 0 10px;"><b>Según OT</b> = duración real de las OT (Fecha Fin Real − Fecha Inicio Real); una OT abierta varios días suma también las noches. <b>Según bitácora</b> = bloques de trabajo que el técnico registró en la bitácora de Mantum con inicio en el rango (OT, capacitación, reunión, etc.; sin Incapacidad ni Permiso médico), sin contar dos veces la misma hora. % de ocupación = horas trabajadas / horas disponibles. <b>Horas disponibles</b> ya descuentan las incapacidades y permisos médicos registrados en la bitácora (hasta la jornada de ese día).</div>` : ''}
     <div id="capTecnicosWrap"></div>
   </div>
   ${bitMap ? `
