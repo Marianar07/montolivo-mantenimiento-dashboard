@@ -1151,6 +1151,12 @@ def main():
         carpeta = CARPETA_DATOS if any(CARPETA_DATOS.glob("*.xlsx")) else CARPETA_BASE
         ot_path, ss_path, disp_path, crit_path, tecnicos_path, proveedores_path, activos_path, paros_path, repuestos_path = encontrar_archivos(carpeta)
 
+    # Un export de Activos más viejo que Datos Generales de Equipos quitaría del
+    # directorio los equipos creados después (24-dic-2026): se ignora.
+    if activos_path and activos_path.stat().st_mtime < crit_path.stat().st_mtime:
+        print(f"AVISO: '{activos_path.name}' es más antiguo que '{crit_path.name}' -> no se usa")
+        activos_path = None
+
     print(f"OT:           {ot_path.name}")
     print(f"SS:           {ss_path.name}")
     print(f"Disponibilidad: {disp_path.name}")

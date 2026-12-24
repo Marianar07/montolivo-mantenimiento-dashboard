@@ -2582,39 +2582,33 @@ function inactivosSetOf(){ return new Set(DATA.tecnicos_inactivos || []); }
    se cargó la bitácora. */
 /* "Otras ocupaciones (bitácora)" (Mariana, 21-dic-2026): debajo de
    "Capacidad y ocupación", horas de la bitácora SIN OT por técnico y por
-   actividad (nombres de Mantum tal cual: Capacitación, Reunión, Incapacidad,
-   Permiso Médico...), con inicio en el rango. Las que no son trabajo
-   (b.trabajo=false: incapacidad, permiso médico) van primero con su total
-   aparte (sin etiqueta "No suma": Mariana la quitó). Suma simple de bloques por actividad. */
+   actividad (nombres de Mantum tal cual: Capacitación, Reunión...), con
+   inicio en el rango. Sin Incapacidad ni Permiso Médico (b.trabajo=false):
+   Mariana quitó esas columnas el 24-dic-2026. */
 function tablaOtrasOcupaciones(desde, hasta, tecnicos){
   if(!DATA.bitacora) return '';
   const incluir = new Set(tecnicos);
-  const porTec = new Map(), actividades = new Map(); // actividad -> trabajo?
+  const porTec = new Map(), actividades = new Set();
   DATA.bitacora.forEach(b=>{
-    if(b.ot || !incluir.has(b.tecnico) || !inRange(b.ini, desde, hasta)) return;
+    if(b.ot || !b.trabajo || !incluir.has(b.tecnico) || !inRange(b.ini, desde, hasta)) return;
     const h = (new Date(b.fin) - new Date(b.ini))/3600000;
-    actividades.set(b.actividad, b.trabajo);
+    actividades.add(b.actividad);
     if(!porTec.has(b.tecnico)) porTec.set(b.tecnico, {});
     const m = porTec.get(b.tecnico); m[b.actividad] = (m[b.actividad]||0) + h;
   });
   if(!porTec.size) return '<div class="empty">Sin otras ocupaciones registradas en la bitácora en el rango seleccionado</div>';
-  // primero incapacidad/permiso (lo que Mariana quiere ver), luego las que suman; cada grupo por horas
   const totAct = a => [...porTec.values()].reduce((s,m)=>s+(m[a]||0),0);
-  const acts = [...actividades.keys()].sort((a,b)=> (actividades.get(a)-actividades.get(b)) || (totAct(b)-totAct(a)));
+  const acts = [...actividades].sort((a,b)=> totAct(b)-totAct(a));
   const rows = [...porTec.entries()].map(([tecnico,m])=>{
     const r = {tecnico};
     acts.forEach(a=> r[a] = m[a]||0);
-    r._suma = acts.filter(a=>actividades.get(a)).reduce((s,a)=>s+r[a],0);
-    r._nosuma = acts.filter(a=>!actividades.get(a)).reduce((s,a)=>s+r[a],0);
+    r._suma = acts.reduce((s,a)=>s+r[a],0);
     return r;
-  }).sort((a,b)=>(b._suma+b._nosuma)-(a._suma+a._nosuma));
+  }).sort((a,b)=>b._suma-a._suma);
   const fmtHC = v=> v ? fmtH(v) : '<span style="color:var(--ink-3)">—</span>';
-  const nNoSuma = acts.filter(a=>!actividades.get(a)).length;
   const cols = [
     {key:'tecnico', label:'Técnico'},
-    ...acts.slice(0,nNoSuma).map(a=>({key:a, num:true, fmt:fmtHC, label: esc(a)})),
-    {key:'_nosuma', label:'Total incapacidades y permisos', num:true, fmt:fmtHC},
-    ...acts.slice(nNoSuma).map(a=>({key:a, num:true, fmt:fmtHC, label: esc(a)})),
+    ...acts.map(a=>({key:a, num:true, fmt:fmtHC, label: esc(a)})),
     {key:'_suma', label:'Total que suma al trabajo', num:true, fmt:fmtHC},
   ];
   return `<div id="otrasOcupWrap">${simpleTable(rows, cols)}</div>`;
@@ -2811,7 +2805,7 @@ function renderTecnicos(el){
   ${bitMap ? `
   <div class="card">
     <div class="card-head"><h3>Otras ocupaciones (bitácora)</h3></div>
-    <div class="section-note" style="margin:0 0 10px;">Horas registradas en la bitácora de Mantum que no son de una OT, por técnico y actividad, con inicio en el rango seleccionado. Capacitaciones, reuniones y demás <b>sí suman</b> a "Horas trabajadas según bitácora"; incapacidades y permisos no cuentan como tiempo trabajado.</div>
+    <div class="section-note" style="margin:0 0 10px;">Horas registradas en la bitácora de Mantum que no son de una OT, por técnico y actividad, con inicio en el rango seleccionado. Capacitaciones, reuniones y demás <b>sí suman</b> a "Horas trabajadas según bitácora".</div>
     ${tablaOtrasOcupaciones(desde, hasta, capRows.map(r=>r.tecnico))}
   </div>` : ''}
   <!-- "Horas laborales vs. horas trabajadas por semana": quitada de esta pestaña (Mariana, 21-dic-2026) -->
