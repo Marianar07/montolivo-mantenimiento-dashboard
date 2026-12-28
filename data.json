@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T07:21:07",
+  "generado": "2026-12-28T07:25:19",
   "periodo_datos": "Periodo: Desde 2026-01-01 Hasta 2026-12-21",
   "ot": [
     {
@@ -71726,6 +71726,630 @@
   ],
   "bitacora": [
     {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-12-24T14:10:00",
+      "fin": "2026-12-24T16:20:00",
+      "ot": "001554",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-12-24T13:40:00",
+      "fin": "2026-12-24T14:00:00",
+      "ot": "001553",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "ini": "2026-12-24T13:30:00",
+      "fin": "2026-12-24T15:30:00",
+      "ot": "001555",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-12-24T13:25:00",
+      "fin": "2026-12-24T13:35:00",
+      "ot": "001523",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-12-24T13:00:00",
+      "fin": "2026-12-24T13:20:00",
+      "ot": "001550",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "ini": "2026-12-24T09:20:00",
+      "fin": "2026-12-24T10:55:00",
+      "ot": "001544",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "ini": "2026-12-24T09:15:00",
+      "fin": "2026-12-24T11:00:00",
+      "ot": "001545",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-12-24T09:00:00",
+      "fin": "2026-12-24T11:30:00",
+      "ot": "001547",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-12-24T08:30:00",
+      "fin": "2026-12-24T10:15:00",
+      "ot": "001548",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-12-24T08:20:00",
+      "fin": "2026-12-24T11:25:00",
+      "ot": "001514",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "ini": "2026-12-24T07:30:00",
+      "fin": "2026-12-24T09:15:00",
+      "ot": "001545",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-12-24T07:15:00",
+      "fin": "2026-12-24T07:30:00",
+      "ot": "001549",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "ini": "2026-12-24T07:00:00",
+      "fin": "2026-12-24T09:10:00",
+      "ot": "001543",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "ini": "2026-12-24T07:00:00",
+      "fin": "2026-12-24T09:00:00",
+      "ot": "001546",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-12-24T07:00:00",
+      "fin": "2026-12-24T09:00:00",
+      "ot": "001546",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "ini": "2026-12-23T13:00:00",
+      "fin": "2026-12-23T16:00:00",
+      "ot": "001531",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-12-23T13:00:00",
+      "fin": "2026-12-23T16:00:00",
+      "ot": "001532",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "ini": "2026-12-23T13:00:00",
+      "fin": "2026-12-23T16:00:00",
+      "ot": "001532",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "ini": "2026-12-23T13:00:00",
+      "fin": "2026-12-23T16:00:00",
+      "ot": "001532",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-12-23T13:00:00",
+      "fin": "2026-12-23T16:00:00",
+      "ot": "001532",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-12-23T11:50:00",
+      "fin": "2026-12-23T16:30:00",
+      "ot": "001530",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-12-23T10:42:00",
+      "fin": "2026-12-23T11:30:00",
+      "ot": "001470",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "ini": "2026-12-23T10:30:00",
+      "fin": "2026-12-23T12:06:00",
+      "ot": "001527",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "ini": "2026-12-23T10:00:00",
+      "fin": "2026-12-23T12:00:00",
+      "ot": "001529",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-12-23T10:00:00",
+      "fin": "2026-12-23T11:20:00",
+      "ot": "001522",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-12-23T09:54:00",
+      "fin": "2026-12-23T10:42:00",
+      "ot": "001470",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
+      "ini": "2026-12-23T09:30:00",
+      "fin": "2026-12-23T13:00:00",
+      "ot": "001495",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-12-23T09:06:00",
+      "fin": "2026-12-23T09:54:00",
+      "ot": "001470",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "ini": "2026-12-23T08:45:00",
+      "fin": "2026-12-23T10:30:00",
+      "ot": "001516",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-12-23T08:20:00",
+      "fin": "2026-12-23T11:00:00",
+      "ot": "001489",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-12-23T08:18:00",
+      "fin": "2026-12-23T09:06:00",
+      "ot": "001470",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
+      "ini": "2026-12-23T08:00:00",
+      "fin": "2026-12-23T09:00:00",
+      "ot": "001377",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-12-23T07:30:00",
+      "fin": "2026-12-23T09:00:00",
+      "ot": "001517",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "ini": "2026-12-23T07:30:00",
+      "fin": "2026-12-23T09:00:00",
+      "ot": "001517",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-12-23T07:30:00",
+      "fin": "2026-12-23T08:18:00",
+      "ot": "001470",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "ini": "2026-12-23T07:00:00",
+      "fin": "2026-12-23T11:00:00",
+      "ot": "001515",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "PEDRO PABLO LOZADA PINEDA",
+      "ini": "2026-12-23T07:00:00",
+      "fin": "2026-12-23T10:30:00",
+      "ot": "001511",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
+      "ini": "2026-12-23T07:00:00",
+      "fin": "2026-12-23T10:30:00",
+      "ot": "001511",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "ini": "2026-12-23T07:00:00",
+      "fin": "2026-12-23T08:45:00",
+      "ot": "001516",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-12-23T07:00:00",
+      "fin": "2026-12-23T07:25:00",
+      "ot": "001518",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "ini": "2026-12-22T15:30:00",
+      "fin": "2026-12-22T16:00:00",
+      "ot": "001504",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-12-22T15:10:00",
+      "fin": "2026-12-22T16:00:00",
+      "ot": "001500",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "ini": "2026-12-22T15:00:00",
+      "fin": "2026-12-22T15:30:00",
+      "ot": "001504",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "ini": "2026-12-22T14:30:00",
+      "fin": "2026-12-22T15:00:00",
+      "ot": "001504",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-12-22T14:25:00",
+      "fin": "2026-12-22T15:00:00",
+      "ot": "001499",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-12-22T14:00:00",
+      "fin": "2026-12-22T16:00:00",
+      "ot": "001505",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "ini": "2026-12-22T14:00:00",
+      "fin": "2026-12-22T16:00:00",
+      "ot": "001505",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "ini": "2026-12-22T14:00:00",
+      "fin": "2026-12-22T16:00:00",
+      "ot": "001508",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-12-22T13:00:00",
+      "fin": "2026-12-22T16:00:00",
+      "ot": "001502",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-12-22T13:00:00",
+      "fin": "2026-12-22T14:20:00",
+      "ot": "001498",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "ini": "2026-12-22T10:20:00",
+      "fin": "2026-12-22T12:00:00",
+      "ot": "001496",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-12-22T10:02:00",
+      "fin": "2026-12-22T11:20:00",
+      "ot": "001481",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-12-22T09:17:00",
+      "fin": "2026-12-22T11:35:00",
+      "ot": "001480",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "PEDRO PABLO LOZADA PINEDA",
+      "ini": "2026-12-22T09:00:00",
+      "fin": "2026-12-22T13:00:00",
+      "ot": "001494",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
+      "ini": "2026-12-22T09:00:00",
+      "fin": "2026-12-22T13:00:00",
+      "ot": "001495",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
+      "ini": "2026-12-22T09:00:00",
+      "fin": "2026-12-22T13:00:00",
+      "ot": "001494",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-12-22T08:46:00",
+      "fin": "2026-12-22T10:02:00",
+      "ot": "001481",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "ini": "2026-12-22T08:20:00",
+      "fin": "2026-12-22T10:00:00",
+      "ot": "001484",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-12-22T08:15:00",
+      "fin": "2026-12-22T10:50:00",
+      "ot": "001468",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-12-22T07:30:00",
+      "fin": "2026-12-22T08:46:00",
+      "ot": "001481",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
+      "ini": "2026-12-22T07:30:00",
+      "fin": "2026-12-22T08:30:00",
+      "ot": "001340",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "ini": "2026-12-22T07:25:00",
+      "fin": "2026-12-22T08:15:00",
+      "ot": "001483",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "ini": "2026-12-22T07:00:00",
+      "fin": "2026-12-22T12:15:00",
+      "ot": "001478",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-12-22T07:00:00",
+      "fin": "2026-12-22T09:17:00",
+      "ot": "001480",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
+      "ini": "2026-12-22T07:00:00",
+      "fin": "2026-12-22T09:00:00",
+      "ot": "001485",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
+      "ini": "2026-12-22T07:00:00",
+      "fin": "2026-12-22T08:30:00",
+      "ot": "001341",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "ini": "2026-12-22T07:00:00",
+      "fin": "2026-12-22T07:20:00",
+      "ot": "001479",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "ini": "2026-12-21T13:00:00",
+      "fin": "2026-12-21T16:00:00",
+      "ot": "001477",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ANDRÉS LEGARDA CANO",
+      "ini": "2026-12-21T13:00:00",
+      "fin": "2026-12-21T16:00:00",
+      "ot": "001477",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-12-21T13:00:00",
+      "fin": "2026-12-21T16:00:00",
+      "ot": "001476",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-12-21T13:00:00",
+      "fin": "2026-12-21T16:00:00",
+      "ot": "001477",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "ini": "2026-12-21T13:00:00",
+      "fin": "2026-12-21T16:00:00",
+      "ot": "001477",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-12-21T13:00:00",
+      "fin": "2026-12-21T16:00:00",
+      "ot": "001477",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-12-21T11:25:00",
+      "fin": "2026-12-21T11:30:00",
+      "ot": "001463",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "ini": "2026-12-21T09:00:00",
+      "fin": "2026-12-21T12:30:00",
+      "ot": "001466",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-12-21T09:00:00",
+      "fin": "2026-12-21T11:20:00",
+      "ot": "001463",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "ini": "2026-12-21T09:00:00",
+      "fin": "2026-12-21T11:00:00",
+      "ot": "001465",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-12-21T09:00:00",
+      "fin": "2026-12-21T11:00:00",
+      "ot": "001465",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
       "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-12-21T09:00:00",
       "fin": "2026-12-21T11:00:00",
@@ -71742,9 +72366,33 @@
       "trabajo": true
     },
     {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-12-21T07:00:00",
+      "fin": "2026-12-21T08:30:00",
+      "ot": null,
+      "actividad": "Reunión",
+      "trabajo": true
+    },
+    {
       "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-12-21T07:00:00",
       "fin": "2026-12-21T08:30:00",
+      "ot": null,
+      "actividad": "Reunión",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "ini": "2026-12-21T07:00:00",
+      "fin": "2026-12-21T08:30:00",
+      "ot": null,
+      "actividad": "Reunión",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-12-21T07:00:00",
+      "fin": "2026-12-21T08:00:00",
       "ot": null,
       "actividad": "Reunión",
       "trabajo": true
@@ -71790,30 +72438,6 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
-      "ini": "2026-12-18T14:00:00",
-      "fin": "2026-12-18T15:10:00",
-      "ot": "001459",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
-      "ini": "2026-12-18T14:00:00",
-      "fin": "2026-12-18T15:10:00",
-      "ot": "001459",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
-      "ini": "2026-12-18T14:00:00",
-      "fin": "2026-12-18T15:10:00",
-      "ot": "001459",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-12-18T14:00:00",
       "fin": "2026-12-18T15:10:00",
@@ -71822,71 +72446,95 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
-      "ini": "2026-12-18T12:05:00",
-      "fin": "2026-12-18T13:00:00",
-      "ot": "001455",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
-      "ini": "2026-12-18T12:05:00",
-      "fin": "2026-12-18T13:00:00",
-      "ot": "001455",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
-      "ini": "2026-12-18T11:10:00",
-      "fin": "2026-12-18T12:05:00",
-      "ot": "001455",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
-      "ini": "2026-12-18T11:10:00",
-      "fin": "2026-12-18T12:05:00",
-      "ot": "001455",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
-      "ini": "2026-12-18T10:15:00",
-      "fin": "2026-12-18T11:10:00",
-      "ot": "001455",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
-      "ini": "2026-12-18T10:15:00",
-      "fin": "2026-12-18T11:10:00",
-      "ot": "001455",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
-      "ini": "2026-12-18T09:20:00",
-      "fin": "2026-12-18T10:15:00",
-      "ot": "001455",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
-      "ini": "2026-12-18T09:20:00",
-      "fin": "2026-12-18T10:15:00",
-      "ot": "001455",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-12-18T14:00:00",
+      "fin": "2026-12-18T15:10:00",
+      "ot": "001459",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-12-18T14:00:00",
+      "fin": "2026-12-18T15:10:00",
+      "ot": "001459",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "ini": "2026-12-18T14:00:00",
+      "fin": "2026-12-18T15:10:00",
+      "ot": "001459",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "ini": "2026-12-18T12:05:00",
+      "fin": "2026-12-18T13:00:00",
+      "ot": "001455",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-12-18T12:05:00",
+      "fin": "2026-12-18T13:00:00",
+      "ot": "001455",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-12-18T11:10:00",
+      "fin": "2026-12-18T12:05:00",
+      "ot": "001455",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "ini": "2026-12-18T11:10:00",
+      "fin": "2026-12-18T12:05:00",
+      "ot": "001455",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "ini": "2026-12-18T10:15:00",
+      "fin": "2026-12-18T11:10:00",
+      "ot": "001455",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-12-18T10:15:00",
+      "fin": "2026-12-18T11:10:00",
+      "ot": "001455",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-12-18T09:20:00",
+      "fin": "2026-12-18T10:15:00",
+      "ot": "001455",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "ini": "2026-12-18T09:20:00",
+      "fin": "2026-12-18T10:15:00",
+      "ot": "001455",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-12-18T09:17:00",
       "fin": "2026-12-18T11:35:00",
       "ot": "001454",
@@ -71894,7 +72542,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-12-18T09:17:00",
       "fin": "2026-12-18T11:35:00",
       "ot": "001454",
@@ -71950,14 +72598,6 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
-      "ini": "2026-12-18T07:00:00",
-      "fin": "2026-12-18T09:17:00",
-      "ot": "001454",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-12-18T07:00:00",
       "fin": "2026-12-18T09:17:00",
@@ -71966,6 +72606,14 @@
       "trabajo": true
     },
     {
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "ini": "2026-12-18T07:00:00",
+      "fin": "2026-12-18T09:17:00",
+      "ot": "001454",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
       "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
       "ini": "2026-12-18T00:01:00",
       "fin": "2026-12-18T05:00:00",
@@ -71983,22 +72631,6 @@
     },
     {
       "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
-      "ini": "2026-12-17T21:00:00",
-      "fin": "2026-12-17T23:59:00",
-      "ot": "000892",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
-      "ini": "2026-12-17T21:00:00",
-      "fin": "2026-12-17T23:59:00",
-      "ot": "000894",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "PEDRO PABLO LOZADA PINEDA",
       "ini": "2026-12-17T21:00:00",
       "fin": "2026-12-17T23:59:00",
       "ot": "000894",
@@ -72022,10 +72654,26 @@
       "trabajo": true
     },
     {
+      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
+      "ini": "2026-12-17T21:00:00",
+      "fin": "2026-12-17T23:59:00",
+      "ot": "000892",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
       "tecnico": "PEDRO PABLO LOZADA PINEDA",
       "ini": "2026-12-17T21:00:00",
       "fin": "2026-12-17T23:59:00",
       "ot": "000892",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "PEDRO PABLO LOZADA PINEDA",
+      "ini": "2026-12-17T21:00:00",
+      "fin": "2026-12-17T23:59:00",
+      "ot": "000894",
       "actividad": "OT",
       "trabajo": true
     },
@@ -72094,7 +72742,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-12-17T09:30:00",
       "fin": "2026-12-17T12:00:00",
       "ot": "001447",
@@ -72102,7 +72750,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-12-17T09:30:00",
       "fin": "2026-12-17T12:00:00",
       "ot": "001447",
@@ -72185,7 +72833,7 @@
       "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
       "ini": "2026-12-16T13:00:00",
       "fin": "2026-12-16T13:10:00",
-      "ot": "001423",
+      "ot": "001350",
       "actividad": "OT",
       "trabajo": true
     },
@@ -72193,7 +72841,7 @@
       "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
       "ini": "2026-12-16T13:00:00",
       "fin": "2026-12-16T13:10:00",
-      "ot": "001350",
+      "ot": "001423",
       "actividad": "OT",
       "trabajo": true
     },
@@ -72214,14 +72862,6 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
-      "ini": "2026-12-16T07:30:00",
-      "fin": "2026-12-16T13:00:00",
-      "ot": "001433",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-12-16T07:30:00",
       "fin": "2026-12-16T13:00:00",
@@ -72230,6 +72870,14 @@
       "trabajo": true
     },
     {
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "ini": "2026-12-16T07:30:00",
+      "fin": "2026-12-16T13:00:00",
+      "ot": "001433",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
       "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-12-16T03:14:00",
       "fin": "2026-12-16T04:00:00",
@@ -72310,7 +72958,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "PEDRO PABLO LOZADA PINEDA",
+      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
       "ini": "2026-12-15T21:00:00",
       "fin": "2026-12-15T23:59:00",
       "ot": "001419",
@@ -72318,7 +72966,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
+      "tecnico": "PEDRO PABLO LOZADA PINEDA",
       "ini": "2026-12-15T21:00:00",
       "fin": "2026-12-15T23:59:00",
       "ot": "001419",
@@ -72406,22 +73054,6 @@
       "trabajo": true
     },
     {
-      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
-      "ini": "2026-12-15T09:00:00",
-      "fin": "2026-12-15T10:00:00",
-      "ot": "001189",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
-      "ini": "2026-12-15T09:00:00",
-      "fin": "2026-12-15T10:00:00",
-      "ot": "001188",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-12-15T09:00:00",
       "fin": "2026-12-15T10:00:00",
@@ -72434,6 +73066,22 @@
       "ini": "2026-12-15T09:00:00",
       "fin": "2026-12-15T10:00:00",
       "ot": "001431",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
+      "ini": "2026-12-15T09:00:00",
+      "fin": "2026-12-15T10:00:00",
+      "ot": "001189",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
+      "ini": "2026-12-15T09:00:00",
+      "fin": "2026-12-15T10:00:00",
+      "ot": "001188",
       "actividad": "OT",
       "trabajo": true
     },
@@ -72470,14 +73118,6 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
-      "ini": "2026-12-15T08:00:00",
-      "fin": "2026-12-15T09:00:00",
-      "ot": "001431",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
       "ini": "2026-12-15T08:00:00",
       "fin": "2026-12-15T09:00:00",
@@ -72486,10 +73126,10 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
-      "ini": "2026-12-15T07:30:00",
-      "fin": "2026-12-15T12:00:00",
-      "ot": "001412",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-12-15T08:00:00",
+      "fin": "2026-12-15T09:00:00",
+      "ot": "001431",
       "actividad": "OT",
       "trabajo": true
     },
@@ -72502,10 +73142,10 @@
       "trabajo": true
     },
     {
-      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
-      "ini": "2026-12-15T07:00:00",
-      "fin": "2026-12-15T08:00:00",
-      "ot": "001186",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "ini": "2026-12-15T07:30:00",
+      "fin": "2026-12-15T12:00:00",
+      "ot": "001412",
       "actividad": "OT",
       "trabajo": true
     },
@@ -72514,6 +73154,14 @@
       "ini": "2026-12-15T07:00:00",
       "fin": "2026-12-15T08:00:00",
       "ot": "001402",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
+      "ini": "2026-12-15T07:00:00",
+      "fin": "2026-12-15T08:00:00",
+      "ot": "001186",
       "actividad": "OT",
       "trabajo": true
     },
@@ -72630,7 +73278,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-12-14T08:00:00",
       "fin": "2026-12-14T12:59:00",
       "ot": "001408",
@@ -72638,7 +73286,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-12-14T08:00:00",
       "fin": "2026-12-14T12:59:00",
       "ot": "001408",
@@ -72662,7 +73310,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-12-14T07:00:00",
       "fin": "2026-12-14T11:20:00",
       "ot": "001401",
@@ -72670,7 +73318,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-12-14T07:00:00",
       "fin": "2026-12-14T11:20:00",
       "ot": "001401",
@@ -72710,18 +73358,18 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
-      "ini": "2026-12-12T08:30:00",
-      "fin": "2026-12-12T10:00:00",
-      "ot": "001385",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-12-12T08:30:00",
       "fin": "2026-12-12T10:00:00",
       "ot": "001399",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "ini": "2026-12-12T08:30:00",
+      "fin": "2026-12-12T10:00:00",
+      "ot": "001385",
       "actividad": "OT",
       "trabajo": true
     },
@@ -72774,7 +73422,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-12-11T13:00:00",
       "fin": "2026-12-11T17:25:00",
       "ot": "001391",
@@ -72782,7 +73430,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-12-11T13:00:00",
       "fin": "2026-12-11T17:25:00",
       "ot": "001391",
@@ -72830,7 +73478,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-12-11T10:40:00",
       "fin": "2026-12-11T12:30:00",
       "ot": "001382",
@@ -72838,7 +73486,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-12-11T10:40:00",
       "fin": "2026-12-11T12:30:00",
       "ot": "001382",
@@ -72854,7 +73502,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-12-11T09:00:00",
       "fin": "2026-12-11T12:15:00",
       "ot": "001381",
@@ -72862,7 +73510,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-12-11T09:00:00",
       "fin": "2026-12-11T12:15:00",
       "ot": "001381",
@@ -72878,7 +73526,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-12-11T08:50:00",
       "fin": "2026-12-11T10:40:00",
       "ot": "001382",
@@ -72886,7 +73534,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-12-11T08:50:00",
       "fin": "2026-12-11T10:40:00",
       "ot": "001382",
@@ -72918,7 +73566,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-12-11T07:00:00",
       "fin": "2026-12-11T08:50:00",
       "ot": "001382",
@@ -72926,7 +73574,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-12-11T07:00:00",
       "fin": "2026-12-11T08:50:00",
       "ot": "001382",
@@ -72966,7 +73614,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-12-10T13:00:00",
       "fin": "2026-12-10T16:00:00",
       "ot": "001372",
@@ -72974,7 +73622,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-12-10T13:00:00",
       "fin": "2026-12-10T16:00:00",
       "ot": "001372",
@@ -73070,7 +73718,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-12-10T07:30:00",
       "fin": "2026-12-10T12:00:00",
       "ot": "001363",
@@ -73078,7 +73726,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-12-10T07:30:00",
       "fin": "2026-12-10T12:00:00",
       "ot": "001363",
@@ -73102,7 +73750,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-12-10T07:00:00",
       "fin": "2026-12-10T09:37:00",
       "ot": "001366",
@@ -73110,7 +73758,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-12-10T07:00:00",
       "fin": "2026-12-10T09:37:00",
       "ot": "001366",
@@ -73122,6 +73770,14 @@
       "ini": "2026-12-09T14:00:00",
       "fin": "2026-12-09T16:00:00",
       "ot": "001362",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-12-09T13:30:00",
+      "fin": "2026-12-09T16:00:00",
+      "ot": "001364",
       "actividad": "OT",
       "trabajo": true
     },
@@ -73138,14 +73794,6 @@
       "ini": "2026-12-09T13:30:00",
       "fin": "2026-12-09T16:00:00",
       "ot": "001361",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
-      "ini": "2026-12-09T13:30:00",
-      "fin": "2026-12-09T16:00:00",
-      "ot": "001364",
       "actividad": "OT",
       "trabajo": true
     },
@@ -73174,7 +73822,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-12-09T10:40:00",
       "fin": "2026-12-09T12:30:00",
       "ot": "001337",
@@ -73182,7 +73830,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-12-09T10:40:00",
       "fin": "2026-12-09T12:30:00",
       "ot": "001337",
@@ -73294,7 +73942,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-12-09T07:00:00",
       "fin": "2026-12-09T08:50:00",
       "ot": "001337",
@@ -73302,7 +73950,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-12-09T07:00:00",
       "fin": "2026-12-09T08:50:00",
       "ot": "001337",
@@ -73358,22 +74006,6 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
-      "ini": "2026-12-07T13:00:00",
-      "fin": "2026-12-07T16:00:00",
-      "ot": "001326",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
-      "ini": "2026-12-07T13:00:00",
-      "fin": "2026-12-07T16:00:00",
-      "ot": "001325",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-12-07T13:00:00",
       "fin": "2026-12-07T16:00:00",
@@ -73390,7 +74022,23 @@
       "trabajo": true
     },
     {
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "ini": "2026-12-07T13:00:00",
+      "fin": "2026-12-07T16:00:00",
+      "ot": "001325",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
       "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "ini": "2026-12-07T13:00:00",
+      "fin": "2026-12-07T16:00:00",
+      "ot": "001326",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-12-07T13:00:00",
       "fin": "2026-12-07T16:00:00",
       "ot": "001326",
@@ -73502,7 +74150,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "PEDRO PABLO LOZADA PINEDA",
+      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
       "ini": "2026-12-07T06:45:00",
       "fin": "2026-12-07T11:30:00",
       "ot": "001288",
@@ -73510,7 +74158,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
+      "tecnico": "PEDRO PABLO LOZADA PINEDA",
       "ini": "2026-12-07T06:45:00",
       "fin": "2026-12-07T11:30:00",
       "ot": "001288",
@@ -73582,18 +74230,18 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
-      "ini": "2026-12-05T08:30:00",
-      "fin": "2026-12-05T10:00:00",
-      "ot": "001291",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-12-05T08:30:00",
       "fin": "2026-12-05T10:00:00",
       "ot": "001292",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "ini": "2026-12-05T08:30:00",
+      "fin": "2026-12-05T10:00:00",
+      "ot": "001291",
       "actividad": "OT",
       "trabajo": true
     },
@@ -73678,7 +74326,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-12-04T13:30:00",
       "fin": "2026-12-04T15:30:00",
       "ot": "001281",
@@ -73694,7 +74342,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-12-04T13:30:00",
       "fin": "2026-12-04T15:30:00",
       "ot": "001281",
@@ -73742,7 +74390,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-12-04T09:45:00",
       "fin": "2026-12-04T12:30:00",
       "ot": "001220",
@@ -73750,7 +74398,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-12-04T09:45:00",
       "fin": "2026-12-04T12:30:00",
       "ot": "001220",
@@ -73782,6 +74430,14 @@
       "trabajo": true
     },
     {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-12-04T07:00:00",
+      "fin": "2026-12-04T10:59:00",
+      "ot": "001275",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
       "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-12-04T07:00:00",
       "fin": "2026-12-04T10:59:00",
@@ -73798,15 +74454,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
-      "ini": "2026-12-04T07:00:00",
-      "fin": "2026-12-04T10:59:00",
-      "ot": "001275",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-12-04T07:00:00",
       "fin": "2026-12-04T09:45:00",
       "ot": "001220",
@@ -73814,7 +74462,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-12-04T07:00:00",
       "fin": "2026-12-04T09:45:00",
       "ot": "001220",
@@ -73894,7 +74542,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-12-03T13:30:00",
       "fin": "2026-12-03T16:00:00",
       "ot": "001081",
@@ -73902,7 +74550,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-12-03T13:30:00",
       "fin": "2026-12-03T16:00:00",
       "ot": "001081",
@@ -74014,7 +74662,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-12-03T00:01:00",
       "fin": "2026-12-03T05:00:00",
       "ot": "001249",
@@ -74022,7 +74670,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-12-03T00:01:00",
       "fin": "2026-12-03T05:00:00",
       "ot": "001249",
@@ -74302,7 +74950,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-12-01T13:00:00",
       "fin": "2026-12-01T16:00:00",
       "ot": "001207",
@@ -74310,7 +74958,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-12-01T13:00:00",
       "fin": "2026-12-01T16:00:00",
       "ot": "001207",
@@ -74350,14 +74998,6 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
-      "ini": "2026-12-01T09:00:00",
-      "fin": "2026-12-01T11:30:00",
-      "ot": "001203",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-12-01T09:00:00",
       "fin": "2026-12-01T11:30:00",
@@ -74366,7 +75006,15 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "ini": "2026-12-01T09:00:00",
+      "fin": "2026-12-01T11:30:00",
+      "ot": "001203",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-12-01T09:00:00",
       "fin": "2026-12-01T10:15:00",
       "ot": "001159",
@@ -74374,7 +75022,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-12-01T09:00:00",
       "fin": "2026-12-01T10:15:00",
       "ot": "001159",
@@ -74390,7 +75038,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-12-01T08:00:00",
       "fin": "2026-12-01T11:59:00",
       "ot": "001227",
@@ -74398,7 +75046,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-12-01T08:00:00",
       "fin": "2026-12-01T11:59:00",
       "ot": "001227",
@@ -74430,19 +75078,19 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
-      "ini": "2026-12-01T07:00:00",
-      "fin": "2026-12-01T08:00:00",
-      "ot": null,
-      "actividad": "Reunión",
-      "trabajo": true
-    },
-    {
       "tecnico": "PEDRO PABLO LOZADA PINEDA",
       "ini": "2026-12-01T07:00:00",
       "fin": "2026-12-01T08:00:00",
       "ot": "001173",
       "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-12-01T07:00:00",
+      "fin": "2026-12-01T08:00:00",
+      "ot": null,
+      "actividad": "Reunión",
       "trabajo": true
     },
     {
@@ -74502,10 +75150,10 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
-      "ini": "2026-11-30T15:00:00",
-      "fin": "2026-11-30T16:00:00",
-      "ot": "001149",
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-11-30T15:30:00",
+      "fin": "2026-11-30T15:45:00",
+      "ot": "001535",
       "actividad": "OT",
       "trabajo": true
     },
@@ -74514,6 +75162,46 @@
       "ini": "2026-11-30T15:00:00",
       "fin": "2026-11-30T16:00:00",
       "ot": "001149",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "ini": "2026-11-30T15:00:00",
+      "fin": "2026-11-30T16:00:00",
+      "ot": "001149",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-11-30T15:00:00",
+      "fin": "2026-11-30T15:15:00",
+      "ot": "001542",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-11-30T14:45:00",
+      "fin": "2026-11-30T15:00:00",
+      "ot": "001541",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-11-30T14:30:00",
+      "fin": "2026-11-30T14:45:00",
+      "ot": "001540",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-11-30T14:10:00",
+      "fin": "2026-11-30T14:25:00",
+      "ot": "001538",
       "actividad": "OT",
       "trabajo": true
     },
@@ -74530,6 +75218,22 @@
       "ini": "2026-11-30T14:00:00",
       "fin": "2026-11-30T15:00:00",
       "ot": "001149",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-11-30T14:00:00",
+      "fin": "2026-11-30T14:05:00",
+      "ot": "001537",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-11-30T13:45:00",
+      "fin": "2026-11-30T14:00:00",
+      "ot": "001536",
       "actividad": "OT",
       "trabajo": true
     },
@@ -74538,6 +75242,14 @@
       "ini": "2026-11-30T13:30:00",
       "fin": "2026-11-30T14:00:00",
       "ot": "001148",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-11-30T13:12:00",
+      "fin": "2026-11-30T13:15:00",
+      "ot": "001534",
       "actividad": "OT",
       "trabajo": true
     },
@@ -74554,6 +75266,14 @@
       "ini": "2026-11-30T13:00:00",
       "fin": "2026-11-30T13:30:00",
       "ot": "001148",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-11-30T13:00:00",
+      "fin": "2026-11-30T13:10:00",
+      "ot": "001533",
       "actividad": "OT",
       "trabajo": true
     },
@@ -74686,7 +75406,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-28T08:30:00",
       "fin": "2026-11-28T09:15:00",
       "ot": "001129",
@@ -74694,7 +75414,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-11-28T08:30:00",
       "fin": "2026-11-28T09:15:00",
       "ot": "001129",
@@ -74710,7 +75430,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-11-28T07:45:00",
       "fin": "2026-11-28T08:30:00",
       "ot": "001129",
@@ -74718,7 +75438,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-28T07:45:00",
       "fin": "2026-11-28T08:30:00",
       "ot": "001129",
@@ -74801,7 +75521,7 @@
       "tecnico": "JHONIER ALEXANDER MENESES RUIZ",
       "ini": "2026-11-27T08:00:00",
       "fin": "2026-11-27T12:10:00",
-      "ot": "000615",
+      "ot": "000925",
       "actividad": "OT",
       "trabajo": true
     },
@@ -74817,7 +75537,7 @@
       "tecnico": "JHONIER ALEXANDER MENESES RUIZ",
       "ini": "2026-11-27T08:00:00",
       "fin": "2026-11-27T12:10:00",
-      "ot": "000925",
+      "ot": "000615",
       "actividad": "OT",
       "trabajo": true
     },
@@ -74830,14 +75550,6 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
-      "ini": "2026-11-27T07:00:00",
-      "fin": "2026-11-27T10:30:00",
-      "ot": "001120",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-27T07:00:00",
       "fin": "2026-11-27T10:30:00",
@@ -74846,10 +75558,10 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-11-27T07:00:00",
-      "fin": "2026-11-27T09:30:00",
-      "ot": "001121",
+      "fin": "2026-11-27T10:30:00",
+      "ot": "001120",
       "actividad": "OT",
       "trabajo": true
     },
@@ -74862,6 +75574,14 @@
       "trabajo": true
     },
     {
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "ini": "2026-11-27T07:00:00",
+      "fin": "2026-11-27T09:30:00",
+      "ot": "001121",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
       "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-27T00:01:00",
       "fin": "2026-11-27T05:00:00",
@@ -74878,7 +75598,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-26T20:30:00",
       "fin": "2026-11-26T23:59:00",
       "ot": "001119",
@@ -74886,7 +75606,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-11-26T20:30:00",
       "fin": "2026-11-26T23:59:00",
       "ot": "001119",
@@ -74945,7 +75665,7 @@
       "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
       "ini": "2026-11-26T08:15:00",
       "fin": "2026-11-26T10:15:00",
-      "ot": "001114",
+      "ot": "001118",
       "actividad": "OT",
       "trabajo": true
     },
@@ -74953,12 +75673,12 @@
       "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
       "ini": "2026-11-26T08:15:00",
       "fin": "2026-11-26T10:15:00",
-      "ot": "001118",
+      "ot": "001114",
       "actividad": "OT",
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-11-26T07:30:00",
       "fin": "2026-11-26T12:00:00",
       "ot": "001115",
@@ -74966,7 +75686,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-11-26T07:30:00",
       "fin": "2026-11-26T12:00:00",
       "ot": "001115",
@@ -74990,7 +75710,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-11-26T02:30:00",
       "fin": "2026-11-26T05:00:00",
       "ot": "001113",
@@ -74998,7 +75718,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-26T02:30:00",
       "fin": "2026-11-26T05:00:00",
       "ot": "001113",
@@ -75022,14 +75742,6 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
-      "ini": "2026-11-26T00:01:00",
-      "fin": "2026-11-26T02:30:00",
-      "ot": "001113",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-11-26T00:01:00",
       "fin": "2026-11-26T02:30:00",
@@ -75039,8 +75751,8 @@
     },
     {
       "tecnico": "JUAN JOSE MOSQUERA VARGAS",
-      "ini": "2026-11-25T22:14:00",
-      "fin": "2026-11-25T23:59:00",
+      "ini": "2026-11-26T00:01:00",
+      "fin": "2026-11-26T02:30:00",
       "ot": "001113",
       "actividad": "OT",
       "trabajo": true
@@ -75054,7 +75766,15 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "ini": "2026-11-25T22:14:00",
+      "fin": "2026-11-25T23:59:00",
+      "ot": "001113",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-25T20:30:00",
       "fin": "2026-11-25T22:14:00",
       "ot": "001113",
@@ -75062,7 +75782,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-11-25T20:30:00",
       "fin": "2026-11-25T22:14:00",
       "ot": "001113",
@@ -75118,7 +75838,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-11-25T08:30:00",
       "fin": "2026-11-25T16:00:00",
       "ot": "001090",
@@ -75126,7 +75846,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-11-25T08:30:00",
       "fin": "2026-11-25T16:00:00",
       "ot": "001090",
@@ -75182,6 +75902,14 @@
       "trabajo": true
     },
     {
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "ini": "2026-11-25T03:57:00",
+      "fin": "2026-11-25T05:00:00",
+      "ot": "001087",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
       "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-25T03:57:00",
       "fin": "2026-11-25T05:00:00",
@@ -75190,15 +75918,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
-      "ini": "2026-11-25T03:57:00",
-      "fin": "2026-11-25T05:00:00",
-      "ot": "001087",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-25T02:58:00",
       "fin": "2026-11-25T03:57:00",
       "ot": "001087",
@@ -75206,7 +75926,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-11-25T02:58:00",
       "fin": "2026-11-25T03:57:00",
       "ot": "001087",
@@ -75230,14 +75950,6 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
-      "ini": "2026-11-25T01:00:00",
-      "fin": "2026-11-25T01:59:00",
-      "ot": "001087",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-25T01:00:00",
       "fin": "2026-11-25T01:59:00",
@@ -75247,6 +75959,14 @@
     },
     {
       "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "ini": "2026-11-25T01:00:00",
+      "fin": "2026-11-25T01:59:00",
+      "ot": "001087",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-25T00:01:00",
       "fin": "2026-11-25T01:00:00",
       "ot": "001087",
@@ -75254,7 +75974,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-11-25T00:01:00",
       "fin": "2026-11-25T01:00:00",
       "ot": "001087",
@@ -75278,6 +75998,14 @@
       "trabajo": true
     },
     {
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "ini": "2026-11-24T22:21:00",
+      "fin": "2026-11-24T23:08:00",
+      "ot": "001087",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
       "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-24T22:21:00",
       "fin": "2026-11-24T23:08:00",
@@ -75286,15 +76014,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
-      "ini": "2026-11-24T22:21:00",
-      "fin": "2026-11-24T23:08:00",
-      "ot": "001087",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-24T21:34:00",
       "fin": "2026-11-24T22:21:00",
       "ot": "001087",
@@ -75302,7 +76022,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-11-24T21:34:00",
       "fin": "2026-11-24T22:21:00",
       "ot": "001087",
@@ -75390,14 +76110,6 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
-      "ini": "2026-11-24T14:22:00",
-      "fin": "2026-11-24T15:00:00",
-      "ot": "001085",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-11-24T14:22:00",
       "fin": "2026-11-24T15:00:00",
@@ -75406,10 +76118,10 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
-      "ini": "2026-11-24T14:01:00",
-      "fin": "2026-11-24T14:20:00",
-      "ot": "001083",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-11-24T14:22:00",
+      "fin": "2026-11-24T15:00:00",
+      "ot": "001085",
       "actividad": "OT",
       "trabajo": true
     },
@@ -75422,7 +76134,15 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "ini": "2026-11-24T14:01:00",
+      "fin": "2026-11-24T14:20:00",
+      "ot": "001083",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-24T13:45:00",
       "fin": "2026-11-24T14:22:00",
       "ot": "001085",
@@ -75430,7 +76150,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-11-24T13:45:00",
       "fin": "2026-11-24T14:22:00",
       "ot": "001085",
@@ -75454,7 +76174,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-11-24T13:00:00",
       "fin": "2026-11-24T15:20:00",
       "ot": "001084",
@@ -75462,7 +76182,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-11-24T13:00:00",
       "fin": "2026-11-24T15:20:00",
       "ot": "001084",
@@ -75510,7 +76230,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-11-24T10:30:00",
       "fin": "2026-11-24T12:30:00",
       "ot": "001080",
@@ -75518,7 +76238,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-11-24T10:30:00",
       "fin": "2026-11-24T12:30:00",
       "ot": "001080",
@@ -75606,6 +76326,22 @@
       "trabajo": true
     },
     {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-11-24T06:00:00",
+      "fin": "2026-11-24T09:10:00",
+      "ot": "001058",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-11-24T06:00:00",
+      "fin": "2026-11-24T09:10:00",
+      "ot": "001058",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
       "tecnico": "ANDRÉS LEGARDA CANO",
       "ini": "2026-11-24T06:00:00",
       "fin": "2026-11-24T09:10:00",
@@ -75614,23 +76350,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
-      "ini": "2026-11-24T06:00:00",
-      "fin": "2026-11-24T09:10:00",
-      "ot": "001058",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
-      "ini": "2026-11-24T06:00:00",
-      "fin": "2026-11-24T09:10:00",
-      "ot": "001058",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-24T06:00:00",
       "fin": "2026-11-24T09:10:00",
       "ot": "001058",
@@ -75774,7 +76494,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRÉS LEGARDA CANO",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-23T09:30:00",
       "fin": "2026-11-23T12:00:00",
       "ot": "001030",
@@ -75782,7 +76502,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "ANDRÉS LEGARDA CANO",
       "ini": "2026-11-23T09:30:00",
       "fin": "2026-11-23T12:00:00",
       "ot": "001030",
@@ -75806,7 +76526,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-11-23T08:18:00",
       "fin": "2026-11-23T09:36:00",
       "ot": "001024",
@@ -75814,7 +76534,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-23T08:18:00",
       "fin": "2026-11-23T09:36:00",
       "ot": "001024",
@@ -75894,7 +76614,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-11-23T03:00:00",
       "fin": "2026-11-23T04:00:00",
       "ot": "001047",
@@ -75902,7 +76622,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-23T03:00:00",
       "fin": "2026-11-23T04:00:00",
       "ot": "001047",
@@ -75982,7 +76702,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-21T09:00:00",
       "fin": "2026-11-21T10:00:00",
       "ot": "001020",
@@ -75990,7 +76710,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-21T09:00:00",
       "fin": "2026-11-21T10:00:00",
       "ot": "001020",
@@ -76062,7 +76782,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-21T07:00:00",
       "fin": "2026-11-21T08:00:00",
       "ot": "001020",
@@ -76070,7 +76790,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-21T07:00:00",
       "fin": "2026-11-21T08:00:00",
       "ot": "001020",
@@ -76094,7 +76814,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-11-20T12:30:00",
       "fin": "2026-11-20T14:05:00",
       "ot": "001015",
@@ -76102,7 +76822,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-11-20T12:30:00",
       "fin": "2026-11-20T14:05:00",
       "ot": "001015",
@@ -76174,7 +76894,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "PEDRO PABLO LOZADA PINEDA",
+      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
       "ini": "2026-11-20T07:30:00",
       "fin": "2026-11-20T11:30:00",
       "ot": "000772",
@@ -76182,7 +76902,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
+      "tecnico": "PEDRO PABLO LOZADA PINEDA",
       "ini": "2026-11-20T07:30:00",
       "fin": "2026-11-20T11:30:00",
       "ot": "000772",
@@ -76278,7 +76998,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-11-19T11:30:00",
       "fin": "2026-11-19T12:15:00",
       "ot": "001001",
@@ -76286,7 +77006,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-19T11:30:00",
       "fin": "2026-11-19T12:15:00",
       "ot": "001001",
@@ -76342,7 +77062,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-11-19T07:00:00",
       "fin": "2026-11-19T11:00:00",
       "ot": "000987",
@@ -76350,7 +77070,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-19T07:00:00",
       "fin": "2026-11-19T11:00:00",
       "ot": "000987",
@@ -76374,14 +77094,6 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
-      "ini": "2026-11-19T06:00:00",
-      "fin": "2026-11-19T15:00:00",
-      "ot": "000985",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-11-19T06:00:00",
       "fin": "2026-11-19T15:00:00",
@@ -76391,9 +77103,9 @@
     },
     {
       "tecnico": "JUAN JOSE MOSQUERA VARGAS",
-      "ini": "2026-11-18T15:05:00",
-      "fin": "2026-11-18T16:00:00",
-      "ot": "000977",
+      "ini": "2026-11-19T06:00:00",
+      "fin": "2026-11-19T15:00:00",
+      "ot": "000985",
       "actividad": "OT",
       "trabajo": true
     },
@@ -76402,6 +77114,22 @@
       "ini": "2026-11-18T15:05:00",
       "fin": "2026-11-18T16:00:00",
       "ot": "000977",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "ini": "2026-11-18T15:05:00",
+      "fin": "2026-11-18T16:00:00",
+      "ot": "000977",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "ini": "2026-11-18T15:00:00",
+      "fin": "2026-11-18T16:00:00",
+      "ot": "000979",
       "actividad": "OT",
       "trabajo": true
     },
@@ -76422,15 +77150,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
-      "ini": "2026-11-18T15:00:00",
-      "fin": "2026-11-18T16:00:00",
-      "ot": "000979",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-18T14:00:00",
       "fin": "2026-11-18T15:00:00",
       "ot": "000977",
@@ -76438,7 +77158,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-18T14:00:00",
       "fin": "2026-11-18T15:00:00",
       "ot": "000977",
@@ -76454,7 +77174,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-11-18T13:30:00",
       "fin": "2026-11-18T14:30:00",
       "ot": "000973",
@@ -76462,7 +77182,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-11-18T13:30:00",
       "fin": "2026-11-18T14:30:00",
       "ot": "000973",
@@ -76478,18 +77198,18 @@
       "trabajo": true
     },
     {
-      "tecnico": "PEDRO PABLO LOZADA PINEDA",
-      "ini": "2026-11-18T13:00:00",
-      "fin": "2026-11-18T16:00:00",
-      "ot": "000590",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-11-18T13:00:00",
       "fin": "2026-11-18T16:00:00",
       "ot": "000976",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "PEDRO PABLO LOZADA PINEDA",
+      "ini": "2026-11-18T13:00:00",
+      "fin": "2026-11-18T16:00:00",
+      "ot": "000590",
       "actividad": "OT",
       "trabajo": true
     },
@@ -76534,14 +77254,6 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
-      "ini": "2026-11-18T09:30:00",
-      "fin": "2026-11-18T10:30:00",
-      "ot": "000953",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-11-18T09:30:00",
       "fin": "2026-11-18T10:30:00",
@@ -76550,7 +77262,15 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-11-18T09:30:00",
+      "fin": "2026-11-18T10:30:00",
+      "ot": "000953",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-18T09:00:00",
       "fin": "2026-11-18T12:00:00",
       "ot": "000948",
@@ -76558,7 +77278,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-18T09:00:00",
       "fin": "2026-11-18T12:00:00",
       "ot": "000948",
@@ -76574,7 +77294,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-11-18T08:30:00",
       "fin": "2026-11-18T09:30:00",
       "ot": "000953",
@@ -76582,7 +77302,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-11-18T08:30:00",
       "fin": "2026-11-18T09:30:00",
       "ot": "000953",
@@ -76614,7 +77334,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-11-18T07:30:00",
       "fin": "2026-11-18T08:30:00",
       "ot": "000953",
@@ -76622,7 +77342,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-11-18T07:30:00",
       "fin": "2026-11-18T08:30:00",
       "ot": "000953",
@@ -76670,7 +77390,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-18T06:00:00",
       "fin": "2026-11-18T09:00:00",
       "ot": "000948",
@@ -76678,7 +77398,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-18T06:00:00",
       "fin": "2026-11-18T09:00:00",
       "ot": "000948",
@@ -76766,18 +77486,18 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
-      "ini": "2026-11-17T13:00:00",
-      "fin": "2026-11-17T16:00:00",
-      "ot": "000944",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-17T13:00:00",
       "fin": "2026-11-17T16:00:00",
       "ot": "000934",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "ini": "2026-11-17T13:00:00",
+      "fin": "2026-11-17T16:00:00",
+      "ot": "000944",
       "actividad": "OT",
       "trabajo": true
     },
@@ -76910,7 +77630,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
       "ini": "2026-11-17T07:00:00",
       "fin": "2026-11-17T08:00:00",
       "ot": null,
@@ -76918,7 +77638,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-17T07:00:00",
       "fin": "2026-11-17T08:00:00",
       "ot": null,
@@ -76966,6 +77686,14 @@
       "trabajo": true
     },
     {
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "ini": "2026-11-14T08:30:00",
+      "fin": "2026-11-14T10:00:00",
+      "ot": "000887",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
       "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-11-14T08:30:00",
       "fin": "2026-11-14T10:00:00",
@@ -76978,14 +77706,6 @@
       "ini": "2026-11-14T08:30:00",
       "fin": "2026-11-14T10:00:00",
       "ot": "000886",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
-      "ini": "2026-11-14T08:30:00",
-      "fin": "2026-11-14T10:00:00",
-      "ot": "000887",
       "actividad": "OT",
       "trabajo": true
     },
@@ -77014,7 +77734,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-11-14T07:00:00",
       "fin": "2026-11-14T08:30:00",
       "ot": "000886",
@@ -77022,7 +77742,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-11-14T07:00:00",
       "fin": "2026-11-14T08:30:00",
       "ot": "000886",
@@ -77062,7 +77782,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-13T13:00:00",
       "fin": "2026-11-13T15:00:00",
       "ot": "000876",
@@ -77070,15 +77790,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
-      "ini": "2026-11-13T13:00:00",
-      "fin": "2026-11-13T15:00:00",
-      "ot": "000874",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-13T13:00:00",
       "fin": "2026-11-13T15:00:00",
       "ot": "000876",
@@ -77090,6 +77802,14 @@
       "ini": "2026-11-13T13:00:00",
       "fin": "2026-11-13T15:00:00",
       "ot": "000875",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-11-13T13:00:00",
+      "fin": "2026-11-13T15:00:00",
+      "ot": "000874",
       "actividad": "OT",
       "trabajo": true
     },
@@ -77129,14 +77849,6 @@
       "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
       "ini": "2026-11-13T08:20:00",
       "fin": "2026-11-13T09:20:00",
-      "ot": "000645",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
-      "ini": "2026-11-13T08:20:00",
-      "fin": "2026-11-13T09:20:00",
       "ot": "000749",
       "actividad": "OT",
       "trabajo": true
@@ -77146,6 +77858,14 @@
       "ini": "2026-11-13T08:20:00",
       "fin": "2026-11-13T09:20:00",
       "ot": "000644",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
+      "ini": "2026-11-13T08:20:00",
+      "fin": "2026-11-13T09:20:00",
+      "ot": "000645",
       "actividad": "OT",
       "trabajo": true
     },
@@ -77174,7 +77894,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-13T07:00:00",
       "fin": "2026-11-13T11:57:00",
       "ot": "000868",
@@ -77182,7 +77902,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-13T07:00:00",
       "fin": "2026-11-13T11:57:00",
       "ot": "000868",
@@ -77198,18 +77918,18 @@
       "trabajo": true
     },
     {
-      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
-      "ini": "2026-11-13T07:00:00",
-      "fin": "2026-11-13T08:00:00",
-      "ot": "000646",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "PEDRO PABLO LOZADA PINEDA",
       "ini": "2026-11-13T07:00:00",
       "fin": "2026-11-13T08:00:00",
       "ot": "000766",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
+      "ini": "2026-11-13T07:00:00",
+      "fin": "2026-11-13T08:00:00",
+      "ot": "000646",
       "actividad": "OT",
       "trabajo": true
     },
@@ -77230,7 +77950,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-12T13:30:00",
       "fin": "2026-11-12T16:00:00",
       "ot": "000870",
@@ -77238,7 +77958,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-12T13:30:00",
       "fin": "2026-11-12T16:00:00",
       "ot": "000870",
@@ -77294,7 +78014,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-12T09:15:00",
       "fin": "2026-11-12T11:30:00",
       "ot": "000861",
@@ -77302,7 +78022,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-12T09:15:00",
       "fin": "2026-11-12T11:30:00",
       "ot": "000861",
@@ -77446,6 +78166,14 @@
       "trabajo": true
     },
     {
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "ini": "2026-11-12T00:00:00",
+      "fin": "2026-11-12T01:30:00",
+      "ot": "000859",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
       "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-11-12T00:00:00",
       "fin": "2026-11-12T01:30:00",
@@ -77462,22 +78190,6 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
-      "ini": "2026-11-12T00:00:00",
-      "fin": "2026-11-12T01:30:00",
-      "ot": "000859",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
-      "ini": "2026-11-11T23:12:00",
-      "fin": "2026-11-11T23:59:00",
-      "ot": "000859",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-11-11T23:12:00",
       "fin": "2026-11-11T23:59:00",
@@ -77494,7 +78206,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-11-11T23:12:00",
       "fin": "2026-11-11T23:59:00",
       "ot": "000859",
@@ -77503,16 +78215,8 @@
     },
     {
       "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
-      "ini": "2026-11-11T22:28:00",
-      "fin": "2026-11-11T23:12:00",
-      "ot": "000859",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
-      "ini": "2026-11-11T22:28:00",
-      "fin": "2026-11-11T23:12:00",
+      "ini": "2026-11-11T23:12:00",
+      "fin": "2026-11-11T23:59:00",
       "ot": "000859",
       "actividad": "OT",
       "trabajo": true
@@ -77535,8 +78239,16 @@
     },
     {
       "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
-      "ini": "2026-11-11T21:44:00",
-      "fin": "2026-11-11T22:28:00",
+      "ini": "2026-11-11T22:28:00",
+      "fin": "2026-11-11T23:12:00",
+      "ot": "000859",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "ini": "2026-11-11T22:28:00",
+      "fin": "2026-11-11T23:12:00",
       "ot": "000859",
       "actividad": "OT",
       "trabajo": true
@@ -77567,6 +78279,14 @@
     },
     {
       "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "ini": "2026-11-11T21:44:00",
+      "fin": "2026-11-11T22:28:00",
+      "ot": "000859",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-11-11T21:00:00",
       "fin": "2026-11-11T21:44:00",
       "ot": "000859",
@@ -77590,7 +78310,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-11-11T21:00:00",
       "fin": "2026-11-11T21:44:00",
       "ot": "000859",
@@ -77598,7 +78318,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-11-11T20:00:00",
       "fin": "2026-11-11T23:58:00",
       "ot": "000841",
@@ -77606,7 +78326,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-11-11T20:00:00",
       "fin": "2026-11-11T23:58:00",
       "ot": "000841",
@@ -77630,7 +78350,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-11T13:00:00",
       "fin": "2026-11-11T16:00:00",
       "ot": "000857",
@@ -77638,7 +78358,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-11-11T13:00:00",
       "fin": "2026-11-11T16:00:00",
       "ot": "000857",
@@ -77854,6 +78574,14 @@
       "trabajo": true
     },
     {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-11-11T00:00:00",
+      "fin": "2026-11-11T01:30:00",
+      "ot": "000859",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
       "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-11-11T00:00:00",
       "fin": "2026-11-11T01:30:00",
@@ -77862,15 +78590,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
-      "ini": "2026-11-11T00:00:00",
-      "fin": "2026-11-11T01:30:00",
-      "ot": "000859",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-11-10T20:30:00",
       "fin": "2026-11-10T23:59:00",
       "ot": "000841",
@@ -77878,7 +78598,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-11-10T20:30:00",
       "fin": "2026-11-10T23:59:00",
       "ot": "000841",
@@ -77894,7 +78614,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-10T14:00:00",
       "fin": "2026-11-10T16:00:00",
       "ot": "000840",
@@ -77902,7 +78622,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-10T14:00:00",
       "fin": "2026-11-10T16:00:00",
       "ot": "000840",
@@ -77934,7 +78654,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-11-10T12:00:00",
       "fin": "2026-11-10T14:00:00",
       "ot": "000840",
@@ -77950,7 +78670,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-10T12:00:00",
       "fin": "2026-11-10T14:00:00",
       "ot": "000840",
@@ -77990,7 +78710,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
       "ini": "2026-11-10T10:40:00",
       "fin": "2026-11-10T12:30:00",
       "ot": "000806",
@@ -77998,7 +78718,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-11-10T10:40:00",
       "fin": "2026-11-10T12:30:00",
       "ot": "000806",
@@ -78022,7 +78742,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-10T10:12:00",
       "fin": "2026-11-10T11:50:00",
       "ot": "000808",
@@ -78030,7 +78750,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-10T10:12:00",
       "fin": "2026-11-10T11:50:00",
       "ot": "000808",
@@ -78054,7 +78774,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-11-10T08:50:00",
       "fin": "2026-11-10T10:40:00",
       "ot": "000806",
@@ -78070,7 +78790,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-11-10T08:50:00",
       "fin": "2026-11-10T10:40:00",
       "ot": "000806",
@@ -78078,7 +78798,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-10T08:36:00",
       "fin": "2026-11-10T10:12:00",
       "ot": "000808",
@@ -78086,7 +78806,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-10T08:36:00",
       "fin": "2026-11-10T10:12:00",
       "ot": "000808",
@@ -78118,7 +78838,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-10T07:00:00",
       "fin": "2026-11-10T11:30:00",
       "ot": "000823",
@@ -78126,7 +78846,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-10T07:00:00",
       "fin": "2026-11-10T11:30:00",
       "ot": "000823",
@@ -78138,14 +78858,6 @@
       "ini": "2026-11-10T07:00:00",
       "fin": "2026-11-10T09:00:00",
       "ot": "000649",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "ARLEY  ECHAVARRIA CALLE",
-      "ini": "2026-11-10T07:00:00",
-      "fin": "2026-11-10T08:50:00",
-      "ot": "000806",
       "actividad": "OT",
       "trabajo": true
     },
@@ -78166,7 +78878,15 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "ARLEY  ECHAVARRIA CALLE",
+      "ini": "2026-11-10T07:00:00",
+      "fin": "2026-11-10T08:50:00",
+      "ot": "000806",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-10T07:00:00",
       "fin": "2026-11-10T08:36:00",
       "ot": "000808",
@@ -78174,7 +78894,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-10T07:00:00",
       "fin": "2026-11-10T08:36:00",
       "ot": "000808",
@@ -78206,10 +78926,10 @@
       "trabajo": true
     },
     {
-      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-11-09T13:00:00",
       "fin": "2026-11-09T16:00:00",
-      "ot": "000781",
+      "ot": "000785",
       "actividad": "OT",
       "trabajo": true
     },
@@ -78222,10 +78942,10 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
       "ini": "2026-11-09T13:00:00",
       "fin": "2026-11-09T16:00:00",
-      "ot": "000785",
+      "ot": "000781",
       "actividad": "OT",
       "trabajo": true
     },
@@ -78254,6 +78974,14 @@
       "trabajo": true
     },
     {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-11-09T11:00:00",
+      "fin": "2026-11-09T12:00:00",
+      "ot": "000775",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
       "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-11-09T11:00:00",
       "fin": "2026-11-09T12:00:00",
@@ -78266,14 +78994,6 @@
       "ini": "2026-11-09T11:00:00",
       "fin": "2026-11-09T12:00:00",
       "ot": "000776",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
-      "ini": "2026-11-09T11:00:00",
-      "fin": "2026-11-09T12:00:00",
-      "ot": "000775",
       "actividad": "OT",
       "trabajo": true
     },
@@ -78294,7 +79014,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-11-09T10:00:00",
       "fin": "2026-11-09T11:00:00",
       "ot": "000776",
@@ -78302,7 +79022,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-09T10:00:00",
       "fin": "2026-11-09T11:00:00",
       "ot": "000776",
@@ -78318,7 +79038,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-09T09:00:00",
       "fin": "2026-11-09T10:00:00",
       "ot": "000776",
@@ -78326,7 +79046,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-11-09T09:00:00",
       "fin": "2026-11-09T10:00:00",
       "ot": "000776",
@@ -78518,18 +79238,18 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
-      "ini": "2026-11-07T07:00:00",
-      "fin": "2026-11-07T09:00:00",
-      "ot": "000740",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-11-07T07:00:00",
       "fin": "2026-11-07T09:00:00",
       "ot": "000742",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-11-07T07:00:00",
+      "fin": "2026-11-07T09:00:00",
+      "ot": "000740",
       "actividad": "OT",
       "trabajo": true
     },
@@ -78550,6 +79270,14 @@
       "trabajo": true
     },
     {
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "ini": "2026-11-06T13:00:00",
+      "fin": "2026-11-06T15:00:00",
+      "ot": "000736",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
       "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-06T13:00:00",
       "fin": "2026-11-06T15:00:00",
@@ -78562,14 +79290,6 @@
       "ini": "2026-11-06T13:00:00",
       "fin": "2026-11-06T15:00:00",
       "ot": "000738",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
-      "ini": "2026-11-06T13:00:00",
-      "fin": "2026-11-06T15:00:00",
-      "ot": "000736",
       "actividad": "OT",
       "trabajo": true
     },
@@ -78814,7 +79534,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-11-05T07:00:00",
       "fin": "2026-11-05T10:30:00",
       "ot": "000688",
@@ -78822,7 +79542,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-05T07:00:00",
       "fin": "2026-11-05T10:30:00",
       "ot": "000688",
@@ -78838,7 +79558,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-11-04T20:30:00",
       "fin": "2026-11-04T23:00:00",
       "ot": "000682",
@@ -78846,7 +79566,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-11-04T20:30:00",
       "fin": "2026-11-04T23:00:00",
       "ot": "000682",
@@ -78905,7 +79625,7 @@
       "tecnico": "JHONIER ALEXANDER MENESES RUIZ",
       "ini": "2026-11-04T09:00:00",
       "fin": "2026-11-04T12:30:00",
-      "ot": "000638",
+      "ot": "000639",
       "actividad": "OT",
       "trabajo": true
     },
@@ -78913,12 +79633,12 @@
       "tecnico": "JHONIER ALEXANDER MENESES RUIZ",
       "ini": "2026-11-04T09:00:00",
       "fin": "2026-11-04T12:30:00",
-      "ot": "000639",
+      "ot": "000638",
       "actividad": "OT",
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-04T09:00:00",
       "fin": "2026-11-04T12:00:00",
       "ot": "000667",
@@ -78926,7 +79646,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-04T09:00:00",
       "fin": "2026-11-04T12:00:00",
       "ot": "000667",
@@ -78974,7 +79694,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-04T06:00:00",
       "fin": "2026-11-04T09:00:00",
       "ot": "000667",
@@ -78982,7 +79702,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-11-04T06:00:00",
       "fin": "2026-11-04T09:00:00",
       "ot": "000667",
@@ -79030,7 +79750,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-11-03T20:15:00",
       "fin": "2026-11-03T23:59:00",
       "ot": "000665",
@@ -79038,7 +79758,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-11-03T20:15:00",
       "fin": "2026-11-03T23:59:00",
       "ot": "000665",
@@ -79070,7 +79790,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-11-03T12:00:00",
       "fin": "2026-11-03T16:00:00",
       "ot": "000654",
@@ -79078,7 +79798,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-11-03T12:00:00",
       "fin": "2026-11-03T16:00:00",
       "ot": "000654",
@@ -79142,7 +79862,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-11-03T07:00:00",
       "fin": "2026-11-03T13:10:00",
       "ot": "000628",
@@ -79150,7 +79870,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-11-03T07:00:00",
       "fin": "2026-11-03T13:10:00",
       "ot": "000628",
@@ -79310,6 +80030,14 @@
       "trabajo": true
     },
     {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-10-31T07:00:00",
+      "fin": "2026-10-31T10:00:00",
+      "ot": "000626",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
       "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-10-31T07:00:00",
       "fin": "2026-10-31T10:00:00",
@@ -79318,7 +80046,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-10-31T07:00:00",
       "fin": "2026-10-31T10:00:00",
       "ot": "000626",
@@ -79330,14 +80058,6 @@
       "ini": "2026-10-31T07:00:00",
       "fin": "2026-10-31T10:00:00",
       "ot": "000625",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
-      "ini": "2026-10-31T07:00:00",
-      "fin": "2026-10-31T10:00:00",
-      "ot": "000626",
       "actividad": "OT",
       "trabajo": true
     },
@@ -79806,6 +80526,14 @@
       "trabajo": true
     },
     {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-10-29T13:00:00",
+      "fin": "2026-10-29T16:00:00",
+      "ot": "000583",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
       "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-10-29T13:00:00",
       "fin": "2026-10-29T16:00:00",
@@ -79826,14 +80554,6 @@
       "ini": "2026-10-29T13:00:00",
       "fin": "2026-10-29T16:00:00",
       "ot": "000589",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
-      "ini": "2026-10-29T13:00:00",
-      "fin": "2026-10-29T16:00:00",
-      "ot": "000583",
       "actividad": "OT",
       "trabajo": true
     },
@@ -80110,7 +80830,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-10-28T09:00:00",
       "fin": "2026-10-28T10:00:00",
       "ot": "000554",
@@ -80118,7 +80838,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-10-28T09:00:00",
       "fin": "2026-10-28T10:00:00",
       "ot": "000554",
@@ -80222,7 +80942,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-10-28T06:00:00",
       "fin": "2026-10-28T08:30:00",
       "ot": "000552",
@@ -80230,7 +80950,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-10-28T06:00:00",
       "fin": "2026-10-28T08:30:00",
       "ot": "000552",
@@ -80262,14 +80982,6 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
-      "ini": "2026-10-28T01:40:00",
-      "fin": "2026-10-28T03:19:00",
-      "ot": "000539",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-10-28T01:40:00",
       "fin": "2026-10-28T03:19:00",
@@ -80279,6 +80991,14 @@
     },
     {
       "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-10-28T01:40:00",
+      "fin": "2026-10-28T03:19:00",
+      "ot": "000539",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-10-28T00:01:00",
       "fin": "2026-10-28T01:40:00",
       "ot": "000539",
@@ -80286,7 +81006,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-10-28T00:01:00",
       "fin": "2026-10-28T01:40:00",
       "ot": "000539",
@@ -80342,7 +81062,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-10-27T13:00:00",
       "fin": "2026-10-27T15:00:00",
       "ot": "000549",
@@ -80350,7 +81070,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-10-27T13:00:00",
       "fin": "2026-10-27T15:00:00",
       "ot": "000549",
@@ -80430,7 +81150,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-10-27T06:00:00",
       "fin": "2026-10-27T09:29:00",
       "ot": "000495",
@@ -80438,7 +81158,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-10-27T06:00:00",
       "fin": "2026-10-27T09:29:00",
       "ot": "000495",
@@ -80478,7 +81198,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-10-26T21:00:00",
       "fin": "2026-10-26T22:29:00",
       "ot": "000408",
@@ -80486,7 +81206,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-10-26T21:00:00",
       "fin": "2026-10-26T22:29:00",
       "ot": "000408",
@@ -80582,7 +81302,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-10-26T12:00:00",
       "fin": "2026-10-26T12:02:00",
       "ot": "000521",
@@ -80590,7 +81310,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-10-26T12:00:00",
       "fin": "2026-10-26T12:02:00",
       "ot": "000521",
@@ -80694,19 +81414,19 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
-      "ini": "2026-10-26T07:00:00",
-      "fin": "2026-10-26T08:30:00",
-      "ot": null,
-      "actividad": "Reunión",
-      "trabajo": true
-    },
-    {
       "tecnico": "JHONIER ALEXANDER MENESES RUIZ",
       "ini": "2026-10-26T07:00:00",
       "fin": "2026-10-26T08:30:00",
       "ot": null,
       "actividad": "Atención a proveedor",
+      "trabajo": true
+    },
+    {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-10-26T07:00:00",
+      "fin": "2026-10-26T08:30:00",
+      "ot": null,
+      "actividad": "Otro",
       "trabajo": true
     },
     {
@@ -80718,11 +81438,11 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-10-26T07:00:00",
       "fin": "2026-10-26T08:30:00",
       "ot": null,
-      "actividad": "Otro",
+      "actividad": "Reunión",
       "trabajo": true
     },
     {
@@ -80782,7 +81502,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-10-24T07:00:00",
       "fin": "2026-10-24T13:00:00",
       "ot": "000512",
@@ -80806,7 +81526,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-10-24T07:00:00",
       "fin": "2026-10-24T13:00:00",
       "ot": "000512",
@@ -80838,10 +81558,10 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-10-23T13:00:00",
       "fin": "2026-10-23T15:00:00",
-      "ot": "000517",
+      "ot": "000514",
       "actividad": "OT",
       "trabajo": true
     },
@@ -80854,26 +81574,10 @@
       "trabajo": true
     },
     {
-      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
-      "ini": "2026-10-23T13:00:00",
-      "fin": "2026-10-23T15:00:00",
-      "ot": "000513",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-10-23T13:00:00",
       "fin": "2026-10-23T15:00:00",
       "ot": "000517",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
-      "ini": "2026-10-23T13:00:00",
-      "fin": "2026-10-23T15:00:00",
-      "ot": "000514",
       "actividad": "OT",
       "trabajo": true
     },
@@ -80890,6 +81594,22 @@
       "ini": "2026-10-23T13:00:00",
       "fin": "2026-10-23T15:00:00",
       "ot": "000517",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "ini": "2026-10-23T13:00:00",
+      "fin": "2026-10-23T15:00:00",
+      "ot": "000517",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-10-23T13:00:00",
+      "fin": "2026-10-23T15:00:00",
+      "ot": "000513",
       "actividad": "OT",
       "trabajo": true
     },
@@ -81406,7 +82126,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-10-21T06:30:00",
       "fin": "2026-10-21T09:15:00",
       "ot": "000464",
@@ -81414,7 +82134,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-10-21T06:30:00",
       "fin": "2026-10-21T09:15:00",
       "ot": "000464",
@@ -81446,7 +82166,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-10-20T13:00:00",
       "fin": "2026-10-20T16:08:00",
       "ot": "000463",
@@ -81454,7 +82174,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-10-20T13:00:00",
       "fin": "2026-10-20T16:08:00",
       "ot": "000463",
@@ -81574,7 +82294,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
+      "tecnico": "PEDRO PABLO LOZADA PINEDA",
       "ini": "2026-10-20T07:00:00",
       "fin": "2026-10-20T11:30:00",
       "ot": "000454",
@@ -81582,7 +82302,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "PEDRO PABLO LOZADA PINEDA",
+      "tecnico": "DIEGO MAURICIO OCAMPO HERRERA",
       "ini": "2026-10-20T07:00:00",
       "fin": "2026-10-20T11:30:00",
       "ot": "000454",
@@ -81654,7 +82374,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-10-19T20:40:00",
       "fin": "2026-10-19T22:19:00",
       "ot": "000408",
@@ -81662,7 +82382,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-10-19T20:40:00",
       "fin": "2026-10-19T22:19:00",
       "ot": "000408",
@@ -81686,7 +82406,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "SEBASTIAN BUITRAGO GRACIANO",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-10-19T15:10:00",
       "fin": "2026-10-19T15:15:00",
       "ot": "000442",
@@ -81694,7 +82414,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "SEBASTIAN BUITRAGO GRACIANO",
       "ini": "2026-10-19T15:10:00",
       "fin": "2026-10-19T15:15:00",
       "ot": "000442",
@@ -81982,14 +82702,6 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
-      "ini": "2026-10-16T13:00:00",
-      "fin": "2026-10-16T15:00:00",
-      "ot": "000416",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-10-16T13:00:00",
       "fin": "2026-10-16T15:00:00",
@@ -82007,6 +82719,14 @@
     },
     {
       "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "ini": "2026-10-16T13:00:00",
+      "fin": "2026-10-16T15:00:00",
+      "ot": "000416",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-10-16T13:00:00",
       "fin": "2026-10-16T15:00:00",
       "ot": "000416",
@@ -82214,14 +82934,6 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
-      "ini": "2026-10-15T06:00:00",
-      "fin": "2026-10-15T11:40:00",
-      "ot": "000394",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-10-15T06:00:00",
       "fin": "2026-10-15T11:40:00",
@@ -82230,6 +82942,14 @@
       "trabajo": true
     },
     {
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "ini": "2026-10-15T06:00:00",
+      "fin": "2026-10-15T11:40:00",
+      "ot": "000394",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
       "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-10-15T02:20:00",
       "fin": "2026-10-15T03:30:00",
@@ -82262,7 +82982,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-10-15T00:00:00",
       "fin": "2026-10-15T01:10:00",
       "ot": "000392",
@@ -82270,7 +82990,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-10-15T00:00:00",
       "fin": "2026-10-15T01:10:00",
       "ot": "000392",
@@ -82294,14 +83014,6 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
-      "ini": "2026-10-14T21:39:00",
-      "fin": "2026-10-14T22:48:00",
-      "ot": "000392",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-10-14T21:39:00",
       "fin": "2026-10-14T22:48:00",
@@ -82311,6 +83023,14 @@
     },
     {
       "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-10-14T21:39:00",
+      "fin": "2026-10-14T22:48:00",
+      "ot": "000392",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-10-14T20:30:00",
       "fin": "2026-10-14T21:39:00",
       "ot": "000392",
@@ -82318,7 +83038,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-10-14T20:30:00",
       "fin": "2026-10-14T21:39:00",
       "ot": "000392",
@@ -82334,18 +83054,18 @@
       "trabajo": true
     },
     {
-      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
-      "ini": "2026-10-14T13:00:00",
-      "fin": "2026-10-14T16:00:00",
-      "ot": "000396",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-10-14T13:00:00",
       "fin": "2026-10-14T16:00:00",
       "ot": "000391",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-10-14T13:00:00",
+      "fin": "2026-10-14T16:00:00",
+      "ot": "000396",
       "actividad": "OT",
       "trabajo": true
     },
@@ -82430,7 +83150,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-10-14T09:00:00",
       "fin": "2026-10-14T10:30:00",
       "ot": "000385",
@@ -82438,7 +83158,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-10-14T09:00:00",
       "fin": "2026-10-14T10:30:00",
       "ot": "000385",
@@ -82542,26 +83262,26 @@
       "trabajo": true
     },
     {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-10-13T10:30:00",
+      "fin": "2026-10-13T12:00:00",
+      "ot": "000371",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-10-13T10:30:00",
+      "fin": "2026-10-13T12:00:00",
+      "ot": "000371",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
       "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-10-13T10:30:00",
       "fin": "2026-10-13T12:00:00",
       "ot": "000367",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
-      "ini": "2026-10-13T10:30:00",
-      "fin": "2026-10-13T12:00:00",
-      "ot": "000371",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
-      "ini": "2026-10-13T10:30:00",
-      "fin": "2026-10-13T12:00:00",
-      "ot": "000371",
       "actividad": "OT",
       "trabajo": true
     },
@@ -82574,14 +83294,6 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
-      "ini": "2026-10-13T09:04:00",
-      "fin": "2026-10-13T12:04:00",
-      "ot": "000378",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-10-13T09:04:00",
       "fin": "2026-10-13T12:04:00",
@@ -82590,10 +83302,10 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
-      "ini": "2026-10-13T09:00:00",
-      "fin": "2026-10-13T10:30:00",
-      "ot": "000371",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-10-13T09:04:00",
+      "fin": "2026-10-13T12:04:00",
+      "ot": "000378",
       "actividad": "OT",
       "trabajo": true
     },
@@ -82614,11 +83326,27 @@
       "trabajo": true
     },
     {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-10-13T09:00:00",
+      "fin": "2026-10-13T10:30:00",
+      "ot": "000371",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
       "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-10-13T07:00:00",
       "fin": "2026-10-13T16:30:00",
       "ot": null,
       "actividad": "Capacitación",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "ini": "2026-10-13T07:00:00",
+      "fin": "2026-10-13T08:30:00",
+      "ot": "000366",
+      "actividad": "OT",
       "trabajo": true
     },
     {
@@ -82639,14 +83367,6 @@
     },
     {
       "tecnico": "JONATHAN RESTREPO RAMIREZ",
-      "ini": "2026-10-13T07:00:00",
-      "fin": "2026-10-13T08:30:00",
-      "ot": "000366",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-10-13T07:00:00",
       "fin": "2026-10-13T08:30:00",
       "ot": "000366",
@@ -82718,14 +83438,6 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
-      "ini": "2026-10-10T09:00:00",
-      "fin": "2026-10-10T10:00:00",
-      "ot": "000364",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-10-10T09:00:00",
       "fin": "2026-10-10T10:00:00",
@@ -82734,10 +83446,10 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
-      "ini": "2026-10-10T07:30:00",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-10-10T09:00:00",
       "fin": "2026-10-10T10:00:00",
-      "ot": "000362",
+      "ot": "000364",
       "actividad": "OT",
       "trabajo": true
     },
@@ -82754,6 +83466,14 @@
       "ini": "2026-10-10T07:30:00",
       "fin": "2026-10-10T10:00:00",
       "ot": "000361",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "ini": "2026-10-10T07:30:00",
+      "fin": "2026-10-10T10:00:00",
+      "ot": "000362",
       "actividad": "OT",
       "trabajo": true
     },
@@ -82846,6 +83566,14 @@
       "trabajo": true
     },
     {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-10-09T11:14:00",
+      "fin": "2026-10-09T12:30:00",
+      "ot": "000355",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
       "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-10-09T11:14:00",
       "fin": "2026-10-09T12:30:00",
@@ -82854,15 +83582,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
-      "ini": "2026-10-09T11:14:00",
-      "fin": "2026-10-09T12:30:00",
-      "ot": "000355",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-10-09T10:01:00",
       "fin": "2026-10-09T11:14:00",
       "ot": "000355",
@@ -82870,7 +83590,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-10-09T10:01:00",
       "fin": "2026-10-09T11:14:00",
       "ot": "000355",
@@ -82918,7 +83638,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-10-09T07:35:00",
       "fin": "2026-10-09T08:48:00",
       "ot": "000355",
@@ -82926,7 +83646,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-10-09T07:35:00",
       "fin": "2026-10-09T08:48:00",
       "ot": "000355",
@@ -82966,7 +83686,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-10-08T21:00:00",
       "fin": "2026-10-08T23:57:00",
       "ot": "000334",
@@ -82974,7 +83694,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-10-08T21:00:00",
       "fin": "2026-10-08T23:57:00",
       "ot": "000334",
@@ -82998,18 +83718,18 @@
       "trabajo": true
     },
     {
-      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
-      "ini": "2026-10-08T13:00:00",
-      "fin": "2026-10-08T16:00:00",
-      "ot": "000352",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-10-08T13:00:00",
       "fin": "2026-10-08T16:00:00",
       "ot": "000348",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-10-08T13:00:00",
+      "fin": "2026-10-08T16:00:00",
+      "ot": "000352",
       "actividad": "OT",
       "trabajo": true
     },
@@ -83222,7 +83942,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-10-06T09:30:00",
       "fin": "2026-10-06T11:30:00",
       "ot": "000327",
@@ -83230,7 +83950,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-10-06T09:30:00",
       "fin": "2026-10-06T11:30:00",
       "ot": "000327",
@@ -83270,7 +83990,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-10-06T07:30:00",
       "fin": "2026-10-06T09:30:00",
       "ot": "000327",
@@ -83278,7 +83998,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-10-06T07:30:00",
       "fin": "2026-10-06T09:30:00",
       "ot": "000327",
@@ -83382,7 +84102,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-10-05T11:30:00",
       "fin": "2026-10-05T16:00:00",
       "ot": "000319",
@@ -83390,7 +84110,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-10-05T11:30:00",
       "fin": "2026-10-05T16:00:00",
       "ot": "000319",
@@ -83566,6 +84286,14 @@
       "trabajo": true
     },
     {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-10-02T10:50:00",
+      "fin": "2026-10-02T12:30:00",
+      "ot": "000295",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
       "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-10-02T10:50:00",
       "fin": "2026-10-02T12:30:00",
@@ -83574,15 +84302,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
-      "ini": "2026-10-02T10:50:00",
-      "fin": "2026-10-02T12:30:00",
-      "ot": "000295",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-10-02T09:10:00",
       "fin": "2026-10-02T10:50:00",
       "ot": "000295",
@@ -83590,7 +84310,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-10-02T09:10:00",
       "fin": "2026-10-02T10:50:00",
       "ot": "000295",
@@ -83702,7 +84422,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-10-01T07:30:00",
       "fin": "2026-10-01T11:00:00",
       "ot": "000285",
@@ -83710,7 +84430,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-10-01T07:30:00",
       "fin": "2026-10-01T11:00:00",
       "ot": "000285",
@@ -83870,6 +84590,14 @@
       "trabajo": true
     },
     {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-09-29T13:00:00",
+      "fin": "2026-09-29T16:00:00",
+      "ot": "000268",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
       "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-09-29T13:00:00",
       "fin": "2026-09-29T16:00:00",
@@ -83882,14 +84610,6 @@
       "ini": "2026-09-29T13:00:00",
       "fin": "2026-09-29T16:00:00",
       "ot": "000271",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
-      "ini": "2026-09-29T13:00:00",
-      "fin": "2026-09-29T16:00:00",
-      "ot": "000268",
       "actividad": "OT",
       "trabajo": true
     },
@@ -83918,7 +84638,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-09-29T07:00:00",
       "fin": "2026-09-29T11:30:00",
       "ot": "000260",
@@ -83926,7 +84646,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-09-29T07:00:00",
       "fin": "2026-09-29T11:30:00",
       "ot": "000260",
@@ -83982,22 +84702,6 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
-      "ini": "2026-09-28T13:00:00",
-      "fin": "2026-09-28T16:00:00",
-      "ot": "000254",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
-      "ini": "2026-09-28T13:00:00",
-      "fin": "2026-09-28T16:00:00",
-      "ot": "000255",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-09-28T13:00:00",
       "fin": "2026-09-28T16:00:00",
@@ -84010,6 +84714,22 @@
       "ini": "2026-09-28T13:00:00",
       "fin": "2026-09-28T16:00:00",
       "ot": "000257",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "ini": "2026-09-28T13:00:00",
+      "fin": "2026-09-28T16:00:00",
+      "ot": "000254",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "ini": "2026-09-28T13:00:00",
+      "fin": "2026-09-28T16:00:00",
+      "ot": "000255",
       "actividad": "OT",
       "trabajo": true
     },
@@ -84038,7 +84758,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-09-28T10:18:00",
       "fin": "2026-09-28T11:06:00",
       "ot": "000247",
@@ -84046,7 +84766,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-09-28T10:18:00",
       "fin": "2026-09-28T11:06:00",
       "ot": "000247",
@@ -84174,7 +84894,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-09-26T00:00:00",
       "fin": "2026-09-26T04:00:00",
       "ot": "000239",
@@ -84182,7 +84902,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-09-26T00:00:00",
       "fin": "2026-09-26T04:00:00",
       "ot": "000239",
@@ -84374,7 +85094,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-09-24T07:30:00",
       "fin": "2026-09-24T11:30:00",
       "ot": "000222",
@@ -84382,7 +85102,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-09-24T07:30:00",
       "fin": "2026-09-24T11:30:00",
       "ot": "000222",
@@ -84414,18 +85134,18 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
-      "ini": "2026-09-23T13:30:00",
-      "fin": "2026-09-23T16:00:00",
-      "ot": "000221",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-09-23T13:30:00",
       "fin": "2026-09-23T16:00:00",
       "ot": "000214",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-09-23T13:30:00",
+      "fin": "2026-09-23T16:00:00",
+      "ot": "000221",
       "actividad": "OT",
       "trabajo": true
     },
@@ -84590,7 +85310,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-09-22T07:30:00",
       "fin": "2026-09-22T10:30:00",
       "ot": "000205",
@@ -84598,7 +85318,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-09-22T07:30:00",
       "fin": "2026-09-22T10:30:00",
       "ot": "000205",
@@ -84662,7 +85382,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-09-21T09:00:00",
       "fin": "2026-09-21T17:00:00",
       "ot": "000192",
@@ -84670,7 +85390,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-09-21T09:00:00",
       "fin": "2026-09-21T17:00:00",
       "ot": "000192",
@@ -84758,7 +85478,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "OSCAR DARIO CASTAÑEDA GARAY",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-09-19T07:30:00",
       "fin": "2026-09-19T10:00:00",
       "ot": "000188",
@@ -84766,7 +85486,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "OSCAR DARIO CASTAÑEDA GARAY",
       "ini": "2026-09-19T07:30:00",
       "fin": "2026-09-19T10:00:00",
       "ot": "000188",
@@ -84798,14 +85518,6 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
-      "ini": "2026-09-18T13:24:00",
-      "fin": "2026-09-18T15:00:00",
-      "ot": "000182",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-09-18T13:24:00",
       "fin": "2026-09-18T15:00:00",
@@ -84814,10 +85526,10 @@
       "trabajo": true
     },
     {
-      "tecnico": "OSCAR DARIO CASTAÑEDA GARAY",
-      "ini": "2026-09-18T13:00:00",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "ini": "2026-09-18T13:24:00",
       "fin": "2026-09-18T15:00:00",
-      "ot": "000184",
+      "ot": "000182",
       "actividad": "OT",
       "trabajo": true
     },
@@ -84826,6 +85538,14 @@
       "ini": "2026-09-18T13:00:00",
       "fin": "2026-09-18T15:00:00",
       "ot": "000180",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "OSCAR DARIO CASTAÑEDA GARAY",
+      "ini": "2026-09-18T13:00:00",
+      "fin": "2026-09-18T15:00:00",
+      "ot": "000184",
       "actividad": "OT",
       "trabajo": true
     },
@@ -84878,7 +85598,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-09-18T08:36:00",
       "fin": "2026-09-18T10:12:00",
       "ot": "000182",
@@ -84886,7 +85606,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-09-18T08:36:00",
       "fin": "2026-09-18T10:12:00",
       "ot": "000182",
@@ -84902,7 +85622,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-09-18T07:30:00",
       "fin": "2026-09-18T12:01:00",
       "ot": "000183",
@@ -84910,7 +85630,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-09-18T07:30:00",
       "fin": "2026-09-18T12:01:00",
       "ot": "000183",
@@ -84934,6 +85654,14 @@
       "trabajo": true
     },
     {
+      "tecnico": "OSCAR DARIO CASTAÑEDA GARAY",
+      "ini": "2026-09-17T14:45:00",
+      "fin": "2026-09-17T16:30:00",
+      "ot": "000178",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
       "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-09-17T14:45:00",
       "fin": "2026-09-17T16:30:00",
@@ -84943,14 +85671,6 @@
     },
     {
       "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
-      "ini": "2026-09-17T14:45:00",
-      "fin": "2026-09-17T16:30:00",
-      "ot": "000178",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "OSCAR DARIO CASTAÑEDA GARAY",
       "ini": "2026-09-17T14:45:00",
       "fin": "2026-09-17T16:30:00",
       "ot": "000178",
@@ -85134,18 +85854,18 @@
       "trabajo": true
     },
     {
-      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
-      "ini": "2026-09-15T13:00:00",
-      "fin": "2026-09-15T16:00:00",
-      "ot": "000159",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "OSCAR DARIO CASTAÑEDA GARAY",
       "ini": "2026-09-15T13:00:00",
       "fin": "2026-09-15T16:00:00",
       "ot": "000161",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "ini": "2026-09-15T13:00:00",
+      "fin": "2026-09-15T16:00:00",
+      "ot": "000159",
       "actividad": "OT",
       "trabajo": true
     },
@@ -85302,6 +86022,14 @@
       "trabajo": true
     },
     {
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "ini": "2026-09-14T07:35:00",
+      "fin": "2026-09-14T07:56:00",
+      "ot": "000132",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
       "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-09-14T07:35:00",
       "fin": "2026-09-14T07:56:00",
@@ -85310,15 +86038,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
-      "ini": "2026-09-14T07:35:00",
-      "fin": "2026-09-14T07:56:00",
-      "ot": "000132",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-09-14T07:15:00",
       "fin": "2026-09-14T07:30:00",
       "ot": "000131",
@@ -85326,7 +86046,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-09-14T07:15:00",
       "fin": "2026-09-14T07:30:00",
       "ot": "000131",
@@ -85446,7 +86166,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "OSCAR DARIO CASTAÑEDA GARAY",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-09-11T11:00:00",
       "fin": "2026-09-11T12:30:00",
       "ot": "000109",
@@ -85454,7 +86174,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "OSCAR DARIO CASTAÑEDA GARAY",
       "ini": "2026-09-11T11:00:00",
       "fin": "2026-09-11T12:30:00",
       "ot": "000109",
@@ -85590,7 +86310,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-09-09T07:00:00",
       "fin": "2026-09-09T10:00:00",
       "ot": "000092",
@@ -85598,7 +86318,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-09-09T07:00:00",
       "fin": "2026-09-09T10:00:00",
       "ot": "000092",
@@ -85670,7 +86390,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "OSCAR DARIO CASTAÑEDA GARAY",
       "ini": "2026-09-08T07:00:00",
       "fin": "2026-09-08T11:20:00",
       "ot": "000079",
@@ -85678,7 +86398,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "OSCAR DARIO CASTAÑEDA GARAY",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-09-08T07:00:00",
       "fin": "2026-09-08T11:20:00",
       "ot": "000079",
@@ -85766,7 +86486,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "OSCAR DARIO CASTAÑEDA GARAY",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-09-07T07:00:00",
       "fin": "2026-09-07T11:42:00",
       "ot": "000036",
@@ -85774,7 +86494,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "OSCAR DARIO CASTAÑEDA GARAY",
       "ini": "2026-09-07T07:00:00",
       "fin": "2026-09-07T11:42:00",
       "ot": "000036",
@@ -85830,7 +86550,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
       "ini": "2026-09-05T08:25:00",
       "fin": "2026-09-05T10:00:00",
       "ot": "000065",
@@ -85838,7 +86558,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-09-05T08:25:00",
       "fin": "2026-09-05T10:00:00",
       "ot": "000065",
@@ -85950,7 +86670,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-09-03T07:00:00",
       "fin": "2026-09-03T08:30:00",
       "ot": "000055",
@@ -85958,7 +86678,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-09-03T07:00:00",
       "fin": "2026-09-03T08:30:00",
       "ot": "000055",
@@ -85982,18 +86702,18 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
-      "ini": "2026-09-02T13:00:00",
-      "fin": "2026-09-02T16:00:00",
-      "ot": "000046",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "ALEJANDRO DE JESUS CARDONA CARMONA",
       "ini": "2026-09-02T13:00:00",
       "fin": "2026-09-02T16:00:00",
       "ot": "000050",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "ini": "2026-09-02T13:00:00",
+      "fin": "2026-09-02T16:00:00",
+      "ot": "000046",
       "actividad": "OT",
       "trabajo": true
     },
@@ -86006,18 +86726,18 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
-      "ini": "2026-09-02T07:00:00",
-      "fin": "2026-09-02T12:15:00",
-      "ot": "000034",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "OSCAR DARIO CASTAÑEDA GARAY",
       "ini": "2026-09-02T07:00:00",
       "fin": "2026-09-02T12:15:00",
       "ot": "000038",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "ini": "2026-09-02T07:00:00",
+      "fin": "2026-09-02T12:15:00",
+      "ot": "000034",
       "actividad": "OT",
       "trabajo": true
     },
@@ -86054,14 +86774,6 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
-      "ini": "2026-09-02T03:00:00",
-      "fin": "2026-09-02T04:00:00",
-      "ot": "000047",
-      "actividad": "OT",
-      "trabajo": true
-    },
-    {
       "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-09-02T03:00:00",
       "fin": "2026-09-02T04:00:00",
@@ -86070,7 +86782,15 @@
       "trabajo": true
     },
     {
-      "tecnico": "OSCAR DARIO CASTAÑEDA GARAY",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "ini": "2026-09-02T03:00:00",
+      "fin": "2026-09-02T04:00:00",
+      "ot": "000047",
+      "actividad": "OT",
+      "trabajo": true
+    },
+    {
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-09-02T02:00:00",
       "fin": "2026-09-02T04:00:00",
       "ot": "000044",
@@ -86078,7 +86798,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "OSCAR DARIO CASTAÑEDA GARAY",
       "ini": "2026-09-02T02:00:00",
       "fin": "2026-09-02T04:00:00",
       "ot": "000044",
@@ -86102,10 +86822,10 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-09-01T07:00:00",
       "fin": "2026-09-01T12:00:00",
-      "ot": "000039",
+      "ot": "000037",
       "actividad": "OT",
       "trabajo": true
     },
@@ -86134,10 +86854,10 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-09-01T07:00:00",
       "fin": "2026-09-01T12:00:00",
-      "ot": "000037",
+      "ot": "000039",
       "actividad": "OT",
       "trabajo": true
     },
@@ -86190,7 +86910,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-08-31T07:00:00",
       "fin": "2026-08-31T13:00:00",
       "ot": "000028",
@@ -86198,7 +86918,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-08-31T07:00:00",
       "fin": "2026-08-31T13:00:00",
       "ot": "000028",
@@ -86214,7 +86934,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "OSCAR DARIO CASTAÑEDA GARAY",
       "ini": "2026-08-29T08:00:00",
       "fin": "2026-08-29T09:40:00",
       "ot": "000025",
@@ -86222,7 +86942,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "OSCAR DARIO CASTAÑEDA GARAY",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-08-29T08:00:00",
       "fin": "2026-08-29T09:40:00",
       "ot": "000025",
@@ -86238,7 +86958,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-08-29T07:00:00",
       "fin": "2026-08-29T10:30:00",
       "ot": "000024",
@@ -86246,7 +86966,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-08-29T07:00:00",
       "fin": "2026-08-29T10:30:00",
       "ot": "000024",
@@ -86270,7 +86990,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
+      "tecnico": "JONATHAN RESTREPO RAMIREZ",
       "ini": "2026-08-28T07:30:00",
       "fin": "2026-08-28T12:15:00",
       "ot": "000020",
@@ -86278,7 +86998,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JONATHAN RESTREPO RAMIREZ",
+      "tecnico": "YOHAN ESTIBEN SANCHEZ NARANJO",
       "ini": "2026-08-28T07:30:00",
       "fin": "2026-08-28T12:15:00",
       "ot": "000020",
@@ -86302,7 +87022,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
+      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
       "ini": "2026-08-28T06:00:00",
       "fin": "2026-08-28T09:00:00",
       "ot": "000021",
@@ -86310,7 +87030,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JEFFERSON ANDRES OSORIO BUSTAMANTE",
+      "tecnico": "ANDRES FELIPE LONDOÑO GUERRA",
       "ini": "2026-08-28T06:00:00",
       "fin": "2026-08-28T09:00:00",
       "ot": "000021",
@@ -86334,7 +87054,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
+      "tecnico": "OSCAR DARIO CASTAÑEDA GARAY",
       "ini": "2026-08-27T08:00:00",
       "fin": "2026-08-27T12:00:00",
       "ot": "000019",
@@ -86342,7 +87062,7 @@
       "trabajo": true
     },
     {
-      "tecnico": "OSCAR DARIO CASTAÑEDA GARAY",
+      "tecnico": "JUAN JOSE MOSQUERA VARGAS",
       "ini": "2026-08-27T08:00:00",
       "fin": "2026-08-27T12:00:00",
       "ot": "000019",
