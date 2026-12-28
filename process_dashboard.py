@@ -962,6 +962,39 @@ def construir_criticidad_totales(crit):
 # ENSAMBLAJE FINAL
 # ============================================================
 
+def corregir_total_real(ot_df, rep_por_ot, bitacora):
+    """El "Total Real" del informe de OT a veces deja por fuera repuestos que
+    Mantum sí suma en pantalla (Mariana, 28-dic-2026: OT 000974 = 1.337.315,16
+    en Mantum y 3.627,73 en el informe). En las OT con repuestos se calcula
+    personal (horas de bitácora x tarifa del técnico) + repuestos; si el
+    informe trae menos que eso, se usa lo calculado. Nunca baja un costo.
+    La tarifa sale de los datos: mediana de Total Real / horas en las OT de un
+    solo técnico sin repuestos. Devuelve [(ot, informe, corregido)]."""
+    horas = {}
+    for b in bitacora or []:
+        if b["ot"]:
+            h = (pd.Timestamp(b["fin"]) - pd.Timestamp(b["ini"])).total_seconds() / 3600
+            horas.setdefault(b["ot"], []).append((b["tecnico"], h))
+    muestras = {}
+    for ot, costo, tecnico in zip(ot_df["ot"], ot_df["costo_real"], ot_df["tecnico"]):
+        bloques = horas.get(ot, [])
+        total_h = sum(h for _, h in bloques)
+        if (ot not in rep_por_ot and costo > 0 and total_h > 0.2
+                and len({t for t, _ in bloques}) == 1 and "," not in str(tecnico)):
+            muestras.setdefault(bloques[0][0], []).append(costo / total_h)
+    tarifa = {t: float(np.median(v)) for t, v in muestras.items()}
+    cambios = []
+    for i, ot, costo in zip(ot_df.index, ot_df["ot"], ot_df["costo_real"]):
+        bloques = horas.get(ot, [])
+        if ot not in rep_por_ot or not bloques or any(t not in tarifa for t, _ in bloques):
+            continue
+        calculado = round(sum(h * tarifa[t] for t, h in bloques) + rep_por_ot[ot], 2)
+        if calculado - costo > 100:
+            ot_df.at[i, "costo_real"] = calculado
+            cambios.append((ot, costo, calculado))
+    return cambios
+
+
 def construir_data_json(ot_path, ss_path, disp_path, crit_path, tecnicos_path=None, proveedores_path=None, activos_path=None, paros_path=None, repuestos_path=None, bitacora_path=None):
     ot_raw = cargar_ot(ot_path)
     ss_raw = cargar_ss(ss_path)
@@ -989,11 +1022,16 @@ def construir_data_json(ot_path, ss_path, disp_path, crit_path, tecnicos_path=No
     # OT incluye los repuestos; mano de obra = Total Real - repuestos.
     rep_por_ot = cargar_repuestos(repuestos_path) if repuestos_path else {}
     ot_df["costo_repuestos"] = ot_df["ot"].map(rep_por_ot).fillna(0.0).astype(float)
+    bitacora = cargar_bitacora(bitacora_path) if bitacora_path else None
+    corregidas = corregir_total_real(ot_df, rep_por_ot, bitacora)
     ot_df["costo_mano_obra"] = ot_df["costo_real"] - ot_df["costo_repuestos"]
     if repuestos_path:
         sin_ot = sorted(set(rep_por_ot) - set(ot_df["ot"]))
         negativos = ot_df[ot_df["costo_mano_obra"] < -0.5]
         print(f"Repuestos: {len(rep_por_ot)} OT con repuestos, total ${sum(rep_por_ot.values()):,.0f}")
+        print(f"  Total Real corregido (el informe no sumó todos los repuestos): {len(corregidas)} OT, +${sum(n - v for _, v, n in corregidas):,.0f}")
+        for ot, v, n in corregidas:
+            print(f"    OT {ot}: {v:,.2f} -> {n:,.2f}")
         if sin_ot:
             print(f"  AVISO: OT del archivo de repuestos que no están en el export de OT: {sin_ot}")
         if len(negativos):
@@ -1006,7 +1044,6 @@ def construir_data_json(ot_path, ss_path, disp_path, crit_path, tecnicos_path=No
     criticidad_totales = construir_criticidad_totales(crit)
 
     ot_records = ot_df.drop(columns=["_tipo_match"]).to_dict(orient="records")
-    bitacora = cargar_bitacora(bitacora_path) if bitacora_path else None
     if tecnicos_internos is not None:
         nombres_ot = {n.strip() for r in ot_records if isinstance(r.get("tecnico"), str)
                       for n in r["tecnico"].split(",") if n.strip()}

@@ -262,6 +262,16 @@ en la 000040, Total Real 15.187.886,07 vs. 15.163.567 en Mantum (diferencia
 export de OT no trae Personal ni Consumos; pendiente entender con Mariana /
 conseguir un export con el costo por OT desglosado.
 
+**Corrección del Total Real (Mariana, 28-dic-2026):** el informe de OT a
+veces no suma todos los repuestos; Mantum en pantalla sí (OT 000974:
+1.337.315,16 en Mantum, 3.627,73 en el informe). `corregir_total_real()`: en
+las OT con repuestos calcula personal (horas de bitácora × tarifa del
+técnico) + repuestos (ExpoDataCostOT) y lo usa si el informe trae **menos**;
+nunca baja un costo. El script lista las OT corregidas. Pendiente: hay OT
+donde el informe trae **más** que eso (000531, 001111, 000939…: la cantidad
+de repuestos de la OT es mayor que la que salió); no se tocan hasta que
+Mariana confirme el valor de Mantum.
+
 ### Enlace SS -> OT
 
 El campo `Descripción` de la OT a veces contiene una referencia de texto
