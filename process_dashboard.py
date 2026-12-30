@@ -837,6 +837,13 @@ def cargar_repuestos(path):
     = 27.781,78 = "Personal"). Devuelve {ot: costo_repuestos}."""
     df = pd.read_excel(path, sheet_name=0, header=1, dtype={"OT": str})
     df = df[df["OT"].notna()]
+    # Desde el 30-dic-2026 el export trae también filas Tipo = "Servicio"
+    # (facturas de proveedores): no son repuestos, solo cuentan las "Salida".
+    if "Tipo" in df.columns:
+        servicio = df["Tipo"].astype(str).str.strip().str.lower() == "servicio"
+        if servicio.any():
+            print(f"Repuestos: se excluyen {int(servicio.sum())} filas Tipo 'Servicio' (facturas de proveedores)")
+        df = df[~servicio].copy()
     df["OT"] = df["OT"].str.strip().str.zfill(6)
     costo = pd.to_numeric(df["Costo"], errors="coerce").fillna(0.0)
     return costo.groupby(df["OT"]).sum().to_dict()

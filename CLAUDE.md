@@ -429,7 +429,11 @@ O.T.` (`estado==='Abierta'`).
   servicios** = Total Real − repuestos (sin / con proveedores). Mano de obra +
   Repuestos + Servicios = Costo total. 17-nov-2026: 19 OT, $31,6 M; OT 000260 =
   1.328.836,41 − 1.191.727,08 = 137.109,33 de mano de obra. Opcional: si no
-  está, repuestos = 0. *Lo que sigue es la historia anterior:*
+  está, repuestos = 0. **Solo filas Tipo "Salida"** (Mariana, 30-dic-2026:
+  "sube solo lo que dice salidas"): ese día el export empezó a traer también
+  1.899 filas Tipo "Servicio" (facturas de proveedores, repetidas por equipo;
+  $375 M) que `cargar_repuestos()` excluye. *Lo que sigue es la historia
+  anterior:*
 - **Desglose del costo** ("Lo más importante", junto a "Costo total"): el
   export de OT solo trae `Total Real` por OT. **Costo servicios
   (proveedores)** = Total Real de las OT de proveedores (clicable).
